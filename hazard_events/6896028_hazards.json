@@ -1,0 +1,255 @@
+{
+  "video_id": 6896028,
+  "video_title": "a busy downtown intersection",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6896028_960x540_sd.mp4",
+  "duration": 46,
+  "hazard_count": 41,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle approaching from the right side of the frame, potentially obstructing the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven and potentially icy pavement, which can cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Snow and ice on the crosswalk, which can make it slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles are present and may be turning or moving through the intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A pedestrian crossing with a red traffic light indicating that vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A vehicle is turning right at the intersection, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A bus is approaching from the left, which could pose a risk if it stops suddenly or turns.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the street in the background, which may distract or obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A bus is turning right at the intersection, which may obstruct the pedestrian's path or create a blind spot.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The traffic light is red, indicating that vehicles may proceed, posing a risk to pedestrians crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "Snow and slush on the sidewalk and street can make the path slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The traffic light is red, indicating that vehicles may be approaching and pedestrians should not cross.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven and wet pavement, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians crossing the street in the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians crossing the street, which may pose a risk if not fully visible to low vision individuals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "A car is turning right at the intersection, potentially obstructing the pedestrian crossing path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Snow and ice on the road surface, which can make it slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Uneven pavement with tram tracks, which can be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Pedestrians are crossing the street in the background, which could create confusion or distraction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 28.0,
+      "description": "A blue car is crossing the intersection, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Uneven pavement with tram tracks may be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 34.0,
+      "description": "Snow patches on the sidewalk and street may cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 30.0,
+      "description": "Uneven and wet pavement, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A tram is approaching from the right side of the frame, potentially obstructing the pedestrian's path or causing a hazard if it stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A tram is approaching on the right side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Uneven pavement with tram tracks, which can be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "The pedestrian crossing signal is green, but caution is needed as vehicles and the tram may still be in motion.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "A tram is approaching on the tracks, which could pose a risk if it moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "A tram is approaching on the tracks, which may obstruct the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "The pedestrian signal is green, but the tram traffic light is about to turn yellow, indicating a potential change in tram movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "A tram is moving across the street, which could pose a risk if it suddenly stops or if a door opens unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 42.0,
+      "description": "The traffic light is showing an orange signal, indicating that the light is about to change, and caution should be exercised.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "A tram is moving along the tracks, which may obstruct the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "A car is approaching from the opposite direction on the wet road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "The pedestrian signal is red, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "Snow is present on the sidewalks, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 46.0,
+      "description": "A car is approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 46.3,
+      "description": "The street is wet, which could make the surface slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 46.0,
+      "description": "The red traffic light is currently illuminated, indicating that vehicles may proceed, increasing the risk of crossing traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 46.0,
+      "time_end": 46.3,
+      "description": "Red traffic light indicating that vehicles may be approaching, requiring caution when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 46.0,
+      "time_end": 46.3,
+      "description": "Uneven and potentially slippery pavement due to wet conditions.",
+      "risk_level": "middle"
+    }
+  ]
+}

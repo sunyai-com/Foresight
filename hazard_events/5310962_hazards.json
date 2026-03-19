@@ -1,0 +1,45 @@
+{
+  "video_id": 5310962,
+  "video_title": "person running on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5310962_540x960_sd.mp4",
+  "duration": 18,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A pedestrian crossing with a runner approaching from the left side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle is visible in the distance on the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A vehicle is approaching from the left side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 10.0,
+      "description": "The road surface appears wet, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "A person running in the pedestrian lane, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Vehicles parked on the right side of the street, which could pose a risk if they start moving.",
+      "risk_level": "middle"
+    }
+  ]
+}

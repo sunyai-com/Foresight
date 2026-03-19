@@ -1,0 +1,57 @@
+{
+  "video_id": 15964635,
+  "video_title": "walking along a city street on a winter day",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/15964635_960x540_sd.mp4",
+  "duration": 5,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles parked along the street and moving traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian walking in the distance, potential for sudden movement.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven or wet pavement near the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles on the road, including a red car and a motorcycle, which could pose a risk if they suddenly stop or turn.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Steps leading up to the building entrance on the right, which need to be navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.933333333333334,
+      "description": "Vehicles parked along the street and moving traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.933333333333334,
+      "description": "Snow patches on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.933333333333334,
+      "description": "Uneven sidewalk near the street.",
+      "risk_level": "middle"
+    }
+  ]
+}

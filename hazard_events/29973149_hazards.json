@@ -1,0 +1,63 @@
+{
+  "video_id": 29973149,
+  "video_title": "moody urban street scene with snow",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/29973149_1080x1920_na.mp4",
+  "duration": 33,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A person walking in the pedestrian's path, which could require the pedestrian to adjust their route to avoid a collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 10.0,
+      "description": "A parked car on the side of the road, which could obstruct the pedestrian's path or be an obstacle if a vehicle approaches.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Snow falling, which can make the path slippery and reduce visibility.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Two pedestrians walking in front, which could obstruct the path and require navigating around them.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A car parked on the side of the road, which could be a hazard if vehicles are moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Two pedestrians walking in front of the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 24.0,
+      "description": "A car is parked on the side of the road, and pedestrians are walking close to it. A low vision person should be cautious of the car's edge and ensure they do not trip or get too close.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person walking in front of the pedestrian, which could require the pedestrian to slow down or change direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "A person sitting on the curb, which could be an unexpected obstacle in the pedestrian's path.",
+      "risk_level": "middle"
+    }
+  ]
+}

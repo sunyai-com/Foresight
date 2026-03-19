@@ -1,0 +1,81 @@
+{
+  "video_id": 8996464,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8996464_540x960_sd.mp4",
+  "duration": 16,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven or wet pavement, which can cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Crowded area with many people walking, increasing risk of tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Presence of a stroller, which could obstruct the path or tip over.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Feet and legs of various people are visible, indicating a crowded area that may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Wet surface, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person is walking with a blue umbrella, which could obscure their path or create a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person is wearing red socks, which could be a tripping hazard if they come loose.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person is wearing black boots, which could be a tripping hazard if they are unstable or if the person stumbles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "A person wearing sandals is walking in the crowd, which could pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Wet surface, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Presence of various footwear, including flip-flops and sandals, which may indicate uneven or unstable walking surfaces.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 16.1,
+      "description": "Crowded pedestrian area with uneven foot traffic, increasing risk of tripping or collision.",
+      "risk_level": "middle"
+    }
+  ]
+}

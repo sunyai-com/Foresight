@@ -1,0 +1,39 @@
+{
+  "video_id": 5699988,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5699988_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person standing on the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A curb or edge of a platform is visible, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is standing on a blue tactile paving strip labeled \"PLEASE STOP HERE,\" indicating a potential hazard zone or a place where stopping is required for safety.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person wearing high heels is walking on the path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A blue sign on the ground reads \"PLEASE WAIT HERE,\" indicating a potential area where pedestrians should pause, possibly near a crosswalk or intersection.",
+      "risk_level": "middle"
+    }
+  ]
+}

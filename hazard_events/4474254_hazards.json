@@ -1,0 +1,21 @@
+{
+  "video_id": 4474254,
+  "video_title": "point of view of a person walking towards the texas sate capitol",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4474254_960x540_sd.mp4",
+  "duration": 27,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A vehicle (golf cart) is approaching from a distance on the road ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A golf cart is approaching from the left side of the path.",
+      "risk_level": "high"
+    }
+  ]
+}

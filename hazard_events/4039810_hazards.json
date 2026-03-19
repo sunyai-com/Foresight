@@ -1,0 +1,27 @@
+{
+  "video_id": 4039810,
+  "video_title": "person walking over the brook with her dog",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4039810_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Wet and muddy path with loose rocks and uneven surface",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Presence of a dog on the path, which may suddenly move and cause a collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.333333333333334,
+      "description": "Uneven gravel path with small rocks and debris, which can be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

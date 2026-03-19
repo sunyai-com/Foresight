@@ -1,0 +1,21 @@
+{
+  "video_id": 15211027,
+  "video_title": "point of view of a person walking along a forest path",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/15211027_960x540_sd.mp4",
+  "duration": 30,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Uneven and potentially slippery path with patches of water.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Narrow path with trees close to the walking area.",
+      "risk_level": "low"
+    }
+  ]
+}

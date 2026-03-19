@@ -1,0 +1,171 @@
+{
+  "video_id": 6566209,
+  "video_title": "two women looking thru a glass outside the store",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6566209_540x960_sd.mp4",
+  "duration": 10.01,
+  "hazard_count": 27,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "car unexpectedly crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "person on scooter moving rapidly towards pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "bus approaching from left, potentially blocking the path",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "person blocking the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "car unexpectedly crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "person stepping into the path of the car",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "person blocking the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "car unexpectedly crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "car unexpectedly crossing into pedestrian path from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "person stepping into the path of a moving obstacle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "person blocking the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    }
+  ]
+}

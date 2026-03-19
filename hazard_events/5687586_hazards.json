@@ -1,0 +1,165 @@
+{
+  "video_id": 5687586,
+  "video_title": "street in a city on a rainy night",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5687586_960x540_sd.mp4",
+  "duration": 30,
+  "hazard_count": 26,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from multiple directions at an intersection with red traffic lights",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Puddles on the road, which can conceal hazards or create slipping risks",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 29.863166666666668,
+      "description": "Wet and reflective pavement, which can be slippery",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles crossing the intersection, including a red car and a white car, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red bus is stationary at the intersection, which could obstruct visibility or require caution when crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Pedestrian with an umbrella entering the frame, indicating potential for sudden movement or obstruction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles approaching from multiple directions at an intersection with red traffic lights, including a bus and several cars.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A pedestrian crossing with a person holding an umbrella, and multiple vehicles approaching the intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Vehicles approaching from multiple directions at an intersection with red traffic lights.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Pedestrian crossing signal not visible, requiring caution when crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Vehicles, including a bus, are present and may be moving or stopped near the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrian signal showing a red hand, indicating that it is not safe to cross yet.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles approaching from multiple directions at an intersection with red traffic lights.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrian crossing signal not visible, requiring caution when crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A red bus is visible in the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A white car is parked near the crosswalk, which could pose a risk if it moves suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A scooter is moving across the intersection, which could pose a collision risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A pedestrian crossing the street from right to left, potentially obstructing the walker's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Multiple vehicles, including a bus and cars, stopped at the intersection, posing a risk if they start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Pedestrian crossing the street with vehicles approaching",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A pedestrian crossing with a red traffic light indicating that vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Multiple vehicles, including cars and a bus, which could pose a risk if they move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Puddles on the road which can obscure hazards or cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "Pedestrian crossing in front of oncoming traffic, including buses and cars.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 29.863166666666668,
+      "description": "A red bus is stopped at the intersection, and vehicles are present, posing a risk of sudden movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 29.863166666666668,
+      "description": "A pedestrian crossing with a red light, indicating that vehicles may have the right of way.",
+      "risk_level": "high"
+    }
+  ]
+}

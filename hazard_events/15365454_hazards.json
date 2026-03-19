@@ -1,0 +1,57 @@
+{
+  "video_id": 15365454,
+  "video_title": "walking in a winter forest on a sunny day",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/15365454_540x960_sd.mp4",
+  "duration": 33,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Snow-covered path with potential for slipping or uneven footing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Low visibility due to bright sunlight causing glare.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 26.0,
+      "description": "Snow-covered path with potential for slipping or uneven footing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Low sun glare, which may affect visibility.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Snow-covered path with potential for slipping or uneven footing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Low sun causing glare, which may affect visibility.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 33.767066666666665,
+      "description": "Snow-covered path with potential for slipping or uneven footing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 33.767066666666665,
+      "description": "Low sun glare, which may affect visibility.",
+      "risk_level": "low"
+    }
+  ]
+}

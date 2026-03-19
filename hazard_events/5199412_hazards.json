@@ -1,0 +1,135 @@
+{
+  "video_id": 5199412,
+  "video_title": "people walking and jogging on sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5199412_960x540_sd.mp4",
+  "duration": 28,
+  "hazard_count": 21,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles parked along the street and moving traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrians walking on the sidewalk near the road, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Roadwork signs and barriers indicating construction ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Road narrowing and traffic cones indicating possible vehicle maneuvering.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles parked along the road, which could pose a risk if they start moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles approaching and parked on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement near the construction area.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 27.861166666666666,
+      "description": "Construction area with workers and barriers on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A blue car is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians are crossing near the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A blue car is driving on the road, approaching the pedestrian crossing area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrian crossing signs and bollards are present, indicating a potential crossing area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A pedestrian crossing the street from right to left, potentially obstructing the path of oncoming vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Vehicles, including a blue car, moving along the road, posing a risk of collision if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians crossing the street from the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians walking on the sidewalk near a road with moving vehicles, requiring attention to avoid accidents.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A motorcyclist is approaching from the right side of the frame, potentially posing a risk if the pedestrian is not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Pedestrians are crossing near a road sign and construction area, which could be hazardous if not observed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Roadwork and construction barriers on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 27.861166666666666,
+      "description": "A motorcyclist is approaching from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 27.861166666666666,
+      "description": "Pedestrians are crossing the road near the sidewalk.",
+      "risk_level": "middle"
+    }
+  ]
+}

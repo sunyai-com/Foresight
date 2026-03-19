@@ -1,0 +1,15 @@
+{
+  "video_id": 27639261,
+  "video_title": "penyeberangan jalan di jakarta road crossing in jakarta 2",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27639261_1920x1080_na.mp4",
+  "duration": 6,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.566666666666666,
+      "description": "The traffic light is red, indicating that pedestrians should not cross. A low vision person should wait for the light to turn green before proceeding.",
+      "risk_level": "high"
+    }
+  ]
+}

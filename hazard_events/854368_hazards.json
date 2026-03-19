@@ -1,0 +1,129 @@
+{
+  "video_id": 854368,
+  "video_title": "woman walking around in the rain",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/854368_960x540_sd.mp4",
+  "duration": 22,
+  "hazard_count": 20,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A pedestrian with an umbrella crossing the street, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Wet pavement, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A vehicle approaching from the left side of the frame, potentially obstructing the pedestrian's view.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "A person with an orange umbrella crossing the street in front of the pedestrian.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A vehicle (truck) is passing by on the street, posing a risk of collision if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A wet and potentially slippery sidewalk near the storefronts, increasing the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A parked vehicle close to the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A moving vehicle (white van) passing by, which could pose a risk if not noticed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "Wet pavement, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The curb and steps at the entrance of the Snow Goose Restaurant could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles approaching from both directions, which pose a risk if not properly timed at the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrian crossing without a visible crosswalk signal, which can lead to confusion about when it is safe to cross.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Construction area with covered structures on the left, which may have uneven or unstable surfaces.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A pedestrian crossing the street with a red umbrella in a busy urban area with vehicles approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A pedestrian approaching a building entrance with steps, which could be a tripping hazard, especially in wet conditions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A car passing by the pedestrian near the building entrance, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A moving vehicle (white SUV) passing by, which could obstruct the pedestrian's view or path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Wet pavement, which could make the surface slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "A person with an orange umbrella crossing the street in front of the pedestrian.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A black pickup truck is parked on the side of the road, which could obstruct the pedestrian's path or be a hazard if it starts moving.",
+      "risk_level": "high"
+    }
+  ]
+}

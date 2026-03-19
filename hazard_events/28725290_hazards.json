@@ -1,0 +1,27 @@
+{
+  "video_id": 28725290,
+  "video_title": "busy urban crosswalk scene with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/28725290_1440x2560_na.mp4",
+  "duration": 7,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black vehicle is approaching from the right side, which could pose a risk if it moves into the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A large bus is present on the left side of the crosswalk, which could obstruct the view or pose a risk if it moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "The crosswalk is crowded with pedestrians, increasing the risk of collisions or sudden movements.",
+      "risk_level": "middle"
+    }
+  ]
+}

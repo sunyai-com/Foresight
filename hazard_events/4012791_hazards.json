@@ -1,0 +1,27 @@
+{
+  "video_id": 4012791,
+  "video_title": "point of view of a person walking on a boat",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4012791_540x960_sd.mp4",
+  "duration": 39,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 20.0,
+      "time_end": 26.0,
+      "description": "The edge of the deck is close to the railing, and there is a sign indicating \"DO NOT STAND HERE,\" suggesting a potential risk of falling overboard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The open railing area near the edge of the boat, which could pose a risk of falling overboard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 32.0,
+      "description": "The edge of the boat is close to the walking path, and there is a sign that reads \"PLEASE DO NOT\" which may indicate a restricted area or a warning.",
+      "risk_level": "high"
+    }
+  ]
+}

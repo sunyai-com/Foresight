@@ -1,0 +1,69 @@
+{
+  "video_id": 5921060,
+  "video_title": "a view of the metro station while walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5921060_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Escalator steps with potential tripping risk",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Sudden drop at the end of the escalator",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven transition from escalator to flat surface",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Person sitting on the right side of the escalator, potentially obstructing the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Stairs at the end of the escalator",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Person sitting on the right side near the escalator",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The escalator has a yellow line indicating the edge, which is important for low vision individuals to avoid tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The area in front of the glass doors has a raised platform, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The floor near the glass doors appears to be a different texture or material, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The floor inside the terminal is smooth and reflective, which could be slippery, especially if wet.",
+      "risk_level": "low"
+    }
+  ]
+}

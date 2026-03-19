@@ -1,0 +1,21 @@
+{
+  "video_id": 12185606,
+  "video_title": "man walking in montreal downtown",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/12185606_960x540_sd.mp4",
+  "duration": 10.427083333333332,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: bicycle, person on scooter, person on bicycle, car",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle, car, bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

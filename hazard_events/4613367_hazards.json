@@ -1,0 +1,15 @@
+{
+  "video_id": 4613367,
+  "video_title": "Person in black and white sneakers walking on a sunlit sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4613367_960x506_sd.mp4",
+  "duration": 46,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian is walking on a bicycle lane, which may increase the risk of being passed by cyclists.",
+      "risk_level": "middle"
+    }
+  ]
+}

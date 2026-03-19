@@ -1,0 +1,39 @@
+{
+  "video_id": 3785820,
+  "video_title": "fixed shot of an intersection in montreal",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3785820_960x540_sd.mp4",
+  "duration": 40.00663333333333,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 21.0,
+      "description": "High-risk objects detected: bus, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 35.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.00663333333333,
+      "description": "High-risk objects detected: bus, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

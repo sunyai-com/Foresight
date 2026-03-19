@@ -1,0 +1,45 @@
+{
+  "video_id": 8089012,
+  "video_title": "walking through the forest",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8089012_960x540_sd.mp4",
+  "duration": 37,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Uneven and potentially slippery forest path with tree stumps and roots.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Dense vegetation and narrow path, which may obstruct vision and movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Stumps along the path that could cause tripping or difficulty navigating.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Uneven and potentially slippery forest floor with dense vegetation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Uneven and narrow forest path with potential tripping hazards from tree roots and uneven ground.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Low visibility due to dense foliage, making it difficult to see obstacles or changes in the path ahead.",
+      "risk_level": "middle"
+    }
+  ]
+}

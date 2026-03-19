@@ -1,0 +1,117 @@
+{
+  "video_id": 8275531,
+  "video_title": "people walking in a busy street at hongdae",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8275531_960x540_sd.mp4",
+  "duration": 46,
+  "hazard_count": 18,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Narrow walking path with close proximity to storefronts and displays, limiting maneuverability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 22.0,
+      "description": "Crowded pedestrian area with people walking in various directions, which may obstruct the path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with potential tripping hazards due to debris or irregularities.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Steps leading into a building on the right side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A person bending down to tie their shoe, which could be an obstacle in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A menu stand is placed near the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Presence of outdoor seating and tables close to the walking path, which could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "Narrow walking path with limited space, making it difficult to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "Poster stand on the right side of the path, could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 44.0,
+      "description": "Narrow walking path with people on both sides, increasing risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 34.0,
+      "description": "Store displays and racks on the left side of the path, which could be obstacles if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Bicycles parked on the right side, which could be a tripping hazard or block the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "A person on the right side using a phone, potentially distracted and less aware of surroundings.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "A person with a red backpack is walking close to the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Potential for sudden movements or obstructions from people standing near the edge of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "Storefronts with hanging clothes and displays that could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 46.41303333333333,
+      "description": "Steps leading into a store on the right side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 46.41303333333333,
+      "description": "Crowded pedestrian area with people walking in various directions.",
+      "risk_level": "middle"
+    }
+  ]
+}

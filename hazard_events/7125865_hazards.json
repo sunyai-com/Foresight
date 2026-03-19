@@ -1,0 +1,51 @@
+{
+  "video_id": 7125865,
+  "video_title": "a man crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7125865_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A bicycle is parked near the stop sign, which could obstruct the pedestrian's path or be dislodged.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is crossing the street, and vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A bicycle is parked near the curb, which could be an obstacle if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.01,
+      "description": "A STOP sign is present, indicating a need to be cautious of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A cyclist is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Bicycles are parked near the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.01,
+      "description": "A bicycle is parked on the right side of the crosswalk, which could obstruct the pedestrian's path or be knocked over.",
+      "risk_level": "middle"
+    }
+  ]
+}

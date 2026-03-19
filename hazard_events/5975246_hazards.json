@@ -1,0 +1,39 @@
+{
+  "video_id": 5975246,
+  "video_title": "back view of a woman standing and waiting on a pedestrian crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5975246_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing in front of the walker, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Metal scaffolding structure overhead, which could be a tripping hazard or obstruct vision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A vehicle approaching from the left side of the frame, which could pose a collision risk if the pedestrian does not complete crossing in time.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A pedestrian crossing the street, potentially obstructing the path of oncoming vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is near a bus stop, which may have obstacles or uneven surfaces.",
+      "risk_level": "middle"
+    }
+  ]
+}

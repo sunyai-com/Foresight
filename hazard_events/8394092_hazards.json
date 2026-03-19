@@ -1,0 +1,33 @@
+{
+  "video_id": 8394092,
+  "video_title": "person walking on a pedestrian crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8394092_540x960_sd.mp4",
+  "duration": 7,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Approaching vehicle from the right side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 7.007,
+      "description": "Uneven curb at the edge of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Approaching vehicle in the crosswalk area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.007,
+      "description": "A pedestrian in a red outfit is crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

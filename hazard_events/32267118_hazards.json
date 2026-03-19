@@ -1,0 +1,75 @@
+{
+  "video_id": 32267118,
+  "video_title": "close up of busy pedestrian foot traffic",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32267118_1920x1080_na.mp4",
+  "duration": 23,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking nearby, potential tripping hazard",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with cracks and leaves",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Loose footwear on the ground",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Potential tripping hazard due to leaves on the ground.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A person on a scooter is approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person walking with a stroller is approaching from the right side of the frame.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 18.0,
+      "description": "Uneven pavement with visible cracks and leaves.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Puddles of liquid on the pavement, potentially slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A person walking past, potentially obstructing the path or causing distraction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.72,
+      "description": "Uneven pavement with cracks and leaves scattered on the ground.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.72,
+      "description": "Steps leading up to a building entrance in the background.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": 16424866,
+  "video_title": "cars and pedestrians on a city street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/16424866_960x540_sd.mp4",
+  "duration": 44,
+  "hazard_count": 17,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the right side of the road, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 26.0,
+      "description": "Pedestrian crossing sign indicating a designated crossing area ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red car is approaching from the left side of the pedestrian's path, potentially obstructing the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles approaching and crossing the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A speed limit sign indicating 40 km/h, suggesting the need for cautious driving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A red car is approaching from the opposite direction on a two-way road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A speed limit sign indicating 40 km/h is present, meaning drivers may be traveling at higher speeds than expected.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A red car is approaching from a distance on the road ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 26.0,
+      "description": "Speed limit sign indicating 40 km/h",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 28.0,
+      "description": "Vehicles approaching from the distance",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 40.0,
+      "description": "Pedestrian crossing sign indicating potential pedestrian activity.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 38.0,
+      "description": "A car is approaching from the left side of the frame, crossing the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A speed limit sign indicating a 40 km/h speed limit, requiring attention to vehicle speeds.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 40.0,
+      "description": "Speed limit sign indicating a 40 km/h speed limit, requiring attention to potential speeding vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "Pedestrian crossing ahead",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "Speed limit sign indicating 40 km/h",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "Possible vehicle approaching from the distance on the road",
+      "risk_level": "high"
+    }
+  ]
+}

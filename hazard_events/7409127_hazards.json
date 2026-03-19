@@ -1,0 +1,81 @@
+{
+  "video_id": 7409127,
+  "video_title": "people outside the restaurant in the city",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7409127_960x540_sd.mp4",
+  "duration": 19,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black pickup truck is driving past the group of people on the sidewalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 16.0,
+      "description": "A group of people standing on the sidewalk, which may obstruct the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles approaching from the left and right, including a white SUV and a red pickup truck, which pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A red pickup truck is driving past the group of people, posing a risk of collision or sudden movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "A white car is driving past the group of people, posing a risk of collision or sudden movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white car parked on the left side of the frame, close to the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A silver SUV is passing by, which could pose a risk if it doesn't yield properly at the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A white van is parked on the left side of the frame, partially obstructing the view of the crosswalk and potentially posing a risk if it moves suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A red vehicle is passing by on the street, which could pose a risk if it stops suddenly or if a pedestrian steps off the curb unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A red vehicle parked near the building, which could pose a risk if vehicles are moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.666666666666668,
+      "description": "A blue vehicle is passing by, which could obstruct the pedestrian's view and pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.666666666666668,
+      "description": "A group of people is gathered near the building entrance, which could cause crowding and potential tripping hazards.",
+      "risk_level": "middle"
+    }
+  ]
+}

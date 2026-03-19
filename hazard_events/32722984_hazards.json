@@ -1,0 +1,33 @@
+{
+  "video_id": 32722984,
+  "video_title": "charming paris street with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32722984_1080x1920_na.mp4",
+  "duration": 5,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the street ahead",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A cyclist approaching from the distance",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.333333333333333,
+      "description": "A dog is walking across the street in the pedestrian crossing area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.333333333333333,
+      "description": "A vehicle is approaching from the distance, getting closer in each frame.",
+      "risk_level": "high"
+    }
+  ]
+}

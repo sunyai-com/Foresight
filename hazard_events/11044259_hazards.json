@@ -1,0 +1,381 @@
+{
+  "video_id": 11044259,
+  "video_title": "hyperlapse of car driving along street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11044259_960x540_sd.mp4",
+  "duration": 40,
+  "hazard_count": 62,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Approaching vehicles at the intersection, including a motorcycle.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing the street near the camera's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Wet road surface, potentially reducing traction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Traffic lights showing red, indicating a stop is required.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with raised edges near the curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A cyclist is riding on the right side of the road, close to the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red double-decker bus is approaching from the opposite direction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing with a red signal indicating that pedestrians should not cross.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles approaching from the opposite direction, including a red double-decker bus and a white car.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing with a person waiting to cross.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Road markings and traffic lights ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Bicycles and scooters may be present, requiring attention.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement and potential obstacles on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Approaching vehicles, including a blue car and a motorcyclist, on the road ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing the street at a green light.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Cyclist riding on the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Approaching vehicles from both directions on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Cyclist on the left side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Potential for uneven or wet pavement due to weather conditions.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Road narrowing with parked cars on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles approaching from the opposite direction in the bike lane.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Pedestrians on the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A cyclist on the left side of the road, which could move unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Wet or uneven pavement, which could cause slipping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Approaching vehicles, including a red double-decker bus and several cars, in the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "Vehicles stopped at a red light, creating a potential hazard if they suddenly move.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "Uneven pavement on the sidewalk, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Bicycles and scooters approaching from the right, could enter the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Pedestrians crossing the street, could be in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Road narrowing and potential for vehicles merging from the right.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Road sign indicating a roundabout ahead, requiring attention to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Bicycles parked on the right side of the road, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Approaching vehicles from both directions on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Cyclist lane on the left side of the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Parked cars on the right side of the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Cyclist lane visible on the road, indicating potential for cyclists.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven pavement and potential for obstacles like bollards near the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "Vehicles approaching from the opposite direction and parked cars along the side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A police van is parked on the road, partially obstructing the path and potentially causing a traffic hazard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Pedestrians are present on the sidewalk, which could be a hazard if they suddenly step into the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "Heavy traffic with multiple vehicles, including a red bus, which could pose a risk if vehicles are moving unpredictably.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A red double-decker bus is parked on the right side of the road, potentially obstructing the path and posing a risk if it starts moving suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A police vehicle is parked on the side of the road, which could obstruct the pedestrian's path or indicate nearby activity that requires caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "The road appears to be wet, which could make the surface slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "The presence of a cyclist near the parked bus could pose a risk if the cyclist moves suddenly into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "The road has a slight slope, which could be challenging for a low vision person to navigate safely.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 30.0,
+      "description": "There are construction barriers and materials on the right side of the road, indicating potential uneven surfaces or obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Vehicles approaching from the opposite direction and parked cars along the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Pedestrians and cyclists on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Red traffic light indicating vehicles may proceed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A large truck is parked on the right side of the road, partially obstructing the sidewalk. This could pose a risk if the truck were to move or if pedestrians need to navigate around it.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Multiple vehicles are visible on the road, including cars and a truck. Low vision individuals should be cautious of moving vehicles, especially in busy areas.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A cyclist is present on the road. Low vision individuals should be aware of cyclists, especially in areas with mixed traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "The road appears to be wet, which could make it slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "The sidewalk is narrow and bordered by parked vehicles and bushes, which could make it difficult for low vision individuals to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Cyclist riding on the right side of the road near the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "Vehicles approaching from the opposite direction and parked cars along the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 39.96666666666667,
+      "description": "Uneven pavement and potential obstacles on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "Pedestrian crossing sign indicating a potential crossing area ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Heavy traffic with multiple vehicles, including cars and a bus, moving in both directions. Risk of vehicles turning or changing lanes unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.96666666666667,
+      "description": "Vehicles approaching from the opposite direction and parked cars along the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.96666666666667,
+      "description": "Pedestrian crossing with traffic lights, requiring attention to oncoming vehicles.",
+      "risk_level": "high"
+    }
+  ]
+}

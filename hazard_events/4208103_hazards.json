@@ -1,0 +1,27 @@
+{
+  "video_id": 4208103,
+  "video_title": "person walking by a road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4208103_960x540_sd.mp4",
+  "duration": 15,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The person is walking on the edge of the road near the curb, which could be a tripping hazard if not careful.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The road curves to the left, and the person should be cautious of oncoming traffic if it's a two-way road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The area is poorly lit, making it difficult to see obstacles or changes in the path ahead.",
+      "risk_level": "middle"
+    }
+  ]
+}

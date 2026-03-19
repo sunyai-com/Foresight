@@ -1,0 +1,15 @@
+{
+  "video_id": 32722984,
+  "video_title": "charming paris street with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32722984_1080x1920_na.mp4",
+  "duration": 5.333333333333333,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 5.333333333333333,
+      "description": "High-risk objects detected: bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

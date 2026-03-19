@@ -1,0 +1,105 @@
+{
+  "video_id": 18493152,
+  "video_title": "1",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/18493152_960x540_sd.mp4",
+  "duration": 32,
+  "hazard_count": 16,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 16.0,
+      "description": "A person is walking on the railway tracks, which is extremely dangerous as trains can approach without warning.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The railway tracks are uneven and could be slippery, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A car is approaching from the right side, which could pose a risk if it turns onto the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The pedestrian is carrying an umbrella, which could be a distraction or slip hazard if not handled carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A vehicle is visible in the background, indicating potential traffic near the railway crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The railway tracks are uneven and could be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 28.0,
+      "description": "A person is crossing the railway tracks, and a vehicle is approaching from the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A white car is approaching from the right side of the frame, potentially crossing the tracks.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "The railway tracks are uneven and could be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person is walking on train tracks, and a vehicle is approaching from the left side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A white car is approaching from the right side of the frame, potentially crossing the railway tracks.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 32.5325,
+      "description": "The person is not on a designated pedestrian path, increasing the risk of being hit by a train or vehicle.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A vehicle is approaching from the right side, which could pose a risk if it moves unpredictably.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "The area has multiple railway signals and equipment, which could be confusing or obstructive.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A vehicle is approaching from the right side, which could pose a risk if it stops suddenly or if the pedestrian is not fully aware of its presence.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 32.5325,
+      "description": "A vehicle is approaching on the road adjacent to the railway tracks, which could pose a risk if it were to veer off.",
+      "risk_level": "middle"
+    }
+  ]
+}

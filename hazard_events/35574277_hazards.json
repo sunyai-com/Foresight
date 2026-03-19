@@ -1,0 +1,33 @@
+{
+  "video_id": 35574277,
+  "video_title": "people walking in a sunny public square",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35574277_1920x1080_na.mp4",
+  "duration": 11,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles parked along the side of the path, which could pose a risk if they start moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Pedestrians walking in various directions, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Vehicles, including a bus and cars, visible on the left side of the frame, posing a risk if crossing.",
+      "risk_level": "high"
+    }
+  ]
+}

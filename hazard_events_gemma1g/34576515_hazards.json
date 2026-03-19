@@ -1,0 +1,267 @@
+{
+  "video_id": 34576515,
+  "video_title": "urban walk on modern pedestrian bridge",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34576515_1920x1080_na.mp4",
+  "duration": 40.72,
+  "hazard_count": 43,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: person on bicycle, car, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "potential for a fall due to obscured surroundings",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "raised curb in the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "car approaching from the right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "low branch at the",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 11.0,
+      "description": "High-risk objects detected: person on bicycle, car",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "car approaching from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 19.0,
+      "description": "A raised curb in the center of the walkway presents a tripping hazard, especially with reduced visual cues.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "car unexpectedly crossing the path of the person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "person on bicycle obstructing the path of the person on the scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "low branch at head height on the right, posing a risk of a head injury",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "raised curb in the center of the walkway, creating a tripping hazard",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "dog",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "car unexpectedly crossing the path of the pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "bicycle unexpectedly moving into the pedestrian\u2019s path",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "car unexpectedly crossing into the pedestrian\u2019s path",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "person blocking the path of the pedestrian",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "head",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 27.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 27.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 27.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 27.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 27.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 29.0,
+      "description": "car unexpectedly crossing the path of the person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 29.0,
+      "description": "person on bicycle obstructing the path of the person on the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 29.0,
+      "description": "low branch at",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 31.0,
+      "description": "The raised curb in the center of the walkway presents a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.0,
+      "description": "A person blocking the path of the pedestrian could impede their movement and create a hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "car unexpectedly crossing the path of the bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "uneven pavement with a noticeable drop in the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "low branch extending from the bridge structure, posing a risk of contact",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "dog running directly towards the pedestrian, creating a sudden and unpredictable movement",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "person blocking the path of the bicycle",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "a loose piece of debris on the bridge surface",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 40.72,
+      "description": "Raised curb in center of walking path, difficult to judge distance and stability",
+      "risk_level": "middle"
+    }
+  ]
+}

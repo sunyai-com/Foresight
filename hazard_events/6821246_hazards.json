@@ -1,0 +1,153 @@
+{
+  "video_id": 6821246,
+  "video_title": "a busy street in philippines",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6821246_960x540_sd.mp4",
+  "duration": 22,
+  "hazard_count": 24,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians with umbrellas, which may obstruct visibility or require navigating around them.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Potential for vehicles, such as motorcycles, entering the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 21.721700000000002,
+      "description": "Wet pavement due to rain, which can cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Motorcycles and scooters approaching from the right side of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians with umbrellas, which may obstruct visibility for low vision individuals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles including motorbikes and tuk-tuks moving in both directions on the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians with umbrellas, which may obstruct visibility and create uneven movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with potential for tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrians and vehicles, including a tuk-tuk and motorbikes, are present in the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Motorcycles parked along the sidewalk, which could be a tripping hazard or block the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A parked car on the right side of the path, which could obstruct the pedestrian's way or be a hazard if vehicles are moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians with umbrellas, indicating possible rain, which can reduce visibility and make the pavement more slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Motorcycles parked on the left side of the street, which could be a tripping hazard or be suddenly moved by someone.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Numerous overhead power lines, which could be a hazard if they are loose or if a person were to accidentally touch them.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A car is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "People standing close to the edge of the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles, including a white car and a white tricycle, are present on the road, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Power lines overhead, which could be a tripping hazard if they come down.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A white vehicle is approaching from the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 21.721700000000002,
+      "description": "A tricycle (motorized rickshaw) is visible on the right side of the frame, which could move into the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person with a blue umbrella walking in the pedestrian path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A white van approaching from the center of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.721700000000002,
+      "description": "Pedestrians with umbrellas and vendors on the left side may obstruct the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.721700000000002,
+      "description": "Multiple vehicles, including tricycles and cars, are present and may pose a risk if they move suddenly.",
+      "risk_level": "high"
+    }
+  ]
+}

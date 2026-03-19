@@ -1,0 +1,81 @@
+{
+  "video_id": 7138959,
+  "video_title": "people crossing the road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7138959_960x506_sd.mp4",
+  "duration": 22,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Tram tracks embedded in the crosswalk",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles, including a white van and a white car, are present and moving across the crosswalk, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A white car is approaching from the left side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A white van is parked on the right side of the crosswalk, potentially obstructing the view.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with tactile paving near the crosswalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Uneven and worn crosswalk surface with faded and peeling paint.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A white van is parked on the side of the road, potentially obstructing the pedestrian path or posing a risk if it starts moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A pedestrian crossing with white painted lines.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 21.76,
+      "description": "A curb with a metal chain barrier on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A curb is visible, which could be a tripping hazard or require stepping up or down.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.76,
+      "description": "Uneven pavement with a mix of tiles and bricks, which could cause tripping or difficulty in navigation.",
+      "risk_level": "low"
+    }
+  ]
+}

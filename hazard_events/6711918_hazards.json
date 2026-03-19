@@ -1,0 +1,39 @@
+{
+  "video_id": 6711918,
+  "video_title": "person walking down the stairs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6711918_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven wooden floor with visible gaps and protrusions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Metal railing with plants growing through it, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Wooden stairs with no visible handrail on one side, requiring careful stepping to avoid tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Striped socks may reduce grip on wooden steps, increasing the risk of slipping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.675333333333333,
+      "description": "Wooden steps ahead in the walking path",
+      "risk_level": "middle"
+    }
+  ]
+}

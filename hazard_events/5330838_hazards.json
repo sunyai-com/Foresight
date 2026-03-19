@@ -1,0 +1,129 @@
+{
+  "video_id": 5330838,
+  "video_title": "City street with pedestrians and vehicles",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5330838_960x540_sd.mp4",
+  "duration": 21,
+  "hazard_count": 20,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, including a person on a bicycle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle (white van) approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 14.0,
+      "description": "Construction barriers and traffic cones on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street ahead of the walker.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Bicycles parked on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with visible manhole covers on the left side of the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A blue truck is approaching from the distance, moving towards the pedestrian area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Bicycles parked on the sidewalk may be in the pedestrian's path, requiring caution when navigating.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Pedestrians are walking on the sidewalk, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "A blue truck is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A cyclist is riding on the sidewalk near the truck, which could pose a risk if the cyclist were to veer off the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A white car is visible further down the street, approaching the intersection, which could pose a risk if it moves quickly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A red double-decker bus is visible in the distance, which could pose a risk if it moves quickly or stops suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians are walking on the sidewalk, some close to the edge, which could pose a risk if they step off the curb unexpectedly.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A large blue and white truck is parked on the right side of the street, partially obstructing the path and potentially posing a risk if it starts moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians crossing the street may pose a risk if they do not follow traffic signals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A cyclist is riding on the sidewalk, potentially obstructing the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.854166666666668,
+      "description": "Construction barriers and cones are present on the sidewalk, which may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.854166666666668,
+      "description": "Pedestrians crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.854166666666668,
+      "description": "Bicycles parked on the right side of the path, which could be obstacles.",
+      "risk_level": "low"
+    }
+  ]
+}

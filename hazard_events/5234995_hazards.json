@@ -1,0 +1,75 @@
+{
+  "video_id": 5234995,
+  "video_title": "point of view of a person walking while showing the path",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5234995_960x540_sd.mp4",
+  "duration": 25,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Concrete steps leading down, with no handrail on one side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven and potentially slippery steps.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Concrete steps with no handrail on one side, leading to a platform with a wooden plank that appears unstable.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven and potentially unstable wooden plank at the top of the steps.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A set of concrete steps leading up to a door, which may be difficult to see for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven ground with a mix of pavement and gravel, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 22.0,
+      "description": "A large trash bin on the side of the path, which could obstruct movement or be knocked over.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Concrete steps leading up to a door",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "A narrow pathway with a low clearance between the wall and the fence, which could restrict movement or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.774749999999997,
+      "description": "A narrow gap between the fence and the ground, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.774749999999997,
+      "description": "Uneven pavement near the fence, which could cause difficulty in walking.",
+      "risk_level": "low"
+    }
+  ]
+}

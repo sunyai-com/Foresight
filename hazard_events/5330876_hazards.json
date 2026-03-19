@@ -1,0 +1,171 @@
+{
+  "video_id": 5330876,
+  "video_title": "London street scene with buses, pedestrians, and traffic",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5330876_960x540_sd.mp4",
+  "duration": 28,
+  "hazard_count": 27,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black taxi is moving in the pedestrian's path, requiring caution.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A red double-decker bus is stopped or moving slowly, posing a risk if it starts moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with yellow markings, which could be slippery or difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A cyclist is crossing the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red double-decker bus is moving across the pedestrian's path, potentially obstructing their crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian with a blue bag is walking near the crossing area, which could require the low vision person to be cautious of sudden movements.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A cyclist is riding on the left side of the path, which could pose a risk if the pedestrian is not aware of their presence.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "A red double-decker bus is parked on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A pedestrian with a blue bag and pink shoes is standing near the edge of the frame, which could be a distraction or obstacle in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Another red double-decker bus (number 113) is approaching from the right, which could create a hazard if it stops suddenly or merges into the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrian signal not visible, which may affect crossing timing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with yellow markings, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A black taxi is approaching from the left side of the frame, which could pose a risk if it moves quickly or stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with yellow markings at the pedestrian crossing, which could be difficult for a low vision person to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrian in pink shoes standing near the edge of the pedestrian crossing, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Approaching black cab from the right side of the frame, moving towards the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrian crossing signal is visible but not in use; watch for changes in signal status.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven pavement with yellow markings; be cautious of footing.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 28.0,
+      "description": "Pedestrian crossing the street from the left side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles, including a black van and yellow taxis, are approaching the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A cyclist riding a bicycle in the pedestrian crossing area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Vehicles, including black cabs and other cars, approaching or stopped at the intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "Vehicles, including a black car and a yellow taxi, are approaching and crossing the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Several vehicles, including black cabs and a yellow taxi, are stopped at the intersection, creating a busy traffic environment.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.4284,
+      "description": "A black SUV is turning right at the intersection, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 28.4284,
+      "description": "Pedestrians walking on the sidewalk, which could cause distractions or require the pedestrian to navigate around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 28.4284,
+      "description": "Uneven pavement with visible markings and potential tripping hazards near the crosswalk.",
+      "risk_level": "middle"
+    }
+  ]
+}

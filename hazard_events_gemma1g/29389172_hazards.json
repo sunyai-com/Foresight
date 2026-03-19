@@ -1,0 +1,15 @@
+{
+  "video_id": 29389172,
+  "video_title": "woman enters bakery through glass door",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/29389172_1440x2560_na.mp4",
+  "duration": 5.12,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "Obstacles in path: person",
+      "risk_level": "middle"
+    }
+  ]
+}

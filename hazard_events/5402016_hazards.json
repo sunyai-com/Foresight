@@ -1,0 +1,81 @@
+{
+  "video_id": 5402016,
+  "video_title": "riding a double decker bus",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5402016_960x540_sd.mp4",
+  "duration": 17,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking close to the edge of the sidewalk, which may require extra attention to avoid collisions.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 16.0,
+      "description": "Green construction barriers along the sidewalk edge, which may obstruct the path and require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A motorbike is approaching from the left side of the frame, traveling along the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A red scooter is moving along the road, potentially crossing the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A black taxi is driving on the road, which could pose a risk if it turns or stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking close to the edge of the sidewalk near the road may be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Vehicles, including cars and vans, passing by on the road, posing a risk if not paying attention to traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A black taxi is driving on the road, which could pose a risk if it suddenly stops or turns.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrians walking on the sidewalk may suddenly step into the path of the visually impaired person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A car is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 16.649966666666668,
+      "description": "Construction barriers and traffic cones along the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 16.649966666666668,
+      "description": "Approaching bus on the left side of the road.",
+      "risk_level": "high"
+    }
+  ]
+}

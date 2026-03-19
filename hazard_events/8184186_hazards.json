@@ -1,0 +1,33 @@
+{
+  "video_id": 8184186,
+  "video_title": "wooden trail pathway in a forest",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8184186_960x540_sd.mp4",
+  "duration": 15,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven wooden planks on the path, which could cause tripping or slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Dense vegetation on both sides of the path, which could obscure obstacles or make navigation difficult.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven wooden planks on the path, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Dense vegetation on both sides of the path, which could obscure obstacles or make navigation difficult.",
+      "risk_level": "low"
+    }
+  ]
+}

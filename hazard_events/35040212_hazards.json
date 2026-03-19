@@ -1,0 +1,39 @@
+{
+  "video_id": 35040212,
+  "video_title": "bustling city street with pedestrians and vendors",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35040212_1440x2560_na.mp4",
+  "duration": 8,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the path, which may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A small red kiosk with a canopy may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.341666666666667,
+      "description": "Uneven cobblestone pavement can be difficult to navigate for low vision individuals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.341666666666667,
+      "description": "Food cart with people gathered around, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

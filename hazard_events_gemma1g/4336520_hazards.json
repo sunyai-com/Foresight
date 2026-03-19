@@ -1,0 +1,27 @@
+{
+  "video_id": 4336520,
+  "video_title": "a timelapse shot of driving a car",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4336520_960x540_sd.mp4",
+  "duration": 49.983266666666665,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 30.0,
+      "time_end": 33.0,
+      "description": "High-risk objects detected: truck, bus, car",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 41.0,
+      "description": "High-risk objects detected: car",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 45.0,
+      "description": "car closing rapidly and unexpectedly",
+      "risk_level": "high"
+    }
+  ]
+}

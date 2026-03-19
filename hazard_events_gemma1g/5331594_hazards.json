@@ -1,0 +1,57 @@
+{
+  "video_id": 5331594,
+  "video_title": "people walking ok the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5331594_960x540_sd.mp4",
+  "duration": 11.778433333333334,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: skateboard, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    }
+  ]
+}

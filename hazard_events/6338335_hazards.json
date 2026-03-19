@@ -1,0 +1,33 @@
+{
+  "video_id": 6338335,
+  "video_title": "walking on an unpaved pathway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6338335_960x540_sd.mp4",
+  "duration": 42,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "Uneven and potentially slippery dirt path with grass and debris on the sides.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "A dog is present on the left side of the path, which may move suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 42.417375,
+      "description": "Uneven dirt path with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 42.417375,
+      "description": "A white animal (possibly a dog or sheep) grazing near the path, which could move suddenly.",
+      "risk_level": "middle"
+    }
+  ]
+}

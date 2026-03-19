@@ -1,0 +1,33 @@
+{
+  "video_id": 33632016,
+  "video_title": "casual stroll on urban sidewalk in daylight",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33632016_1920x1080_na.mp4",
+  "duration": 10.01,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 5.0,
+      "description": "A raised curb in the center of the walkway presents a tripping hazard, especially with reduced depth perception.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "pedestrian stepping into the path of a moving object from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "person stepping into the path of a moving object from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.01,
+      "description": "person blocking the center of the walkway",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "video_id": 5332763,
+  "video_title": "people standing outside a store",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5332763_960x540_sd.mp4",
+  "duration": 18,
+  "hazard_count": 19,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians and cyclists moving in the area, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A parked car on the left side of the frame, which could be a hazard if moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A curb is present at the edge of the grassy area, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Pedestrians and vehicles are present on the street, which could pose a risk if not navigated carefully.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven grassy area with a slight slope near the pedestrian's path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking near the edge of the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white van is parked on the street, which could obstruct the view or path of pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A pedestrian crossing with people walking across, which could pose a risk if not fully visible.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person walking on the grass near the path, which could be an obstacle if not noticed.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A white van is parked on the street, and vehicles are passing by, which could pose a risk if not cautious.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person on a scooter is moving quickly on the sidewalk, which could be a collision risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A black car is approaching from the right side of the frame, potentially obstructing the pedestrian's path or turning into the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A pedestrian is walking on the right side of the frame, potentially crossing the path of the low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A black car is parked on the street, and there may be moving vehicles in the vicinity.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians are walking on the sidewalk, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A curb is present at the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Vehicles approaching or parked near the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.385033333333332,
+      "description": "Pedestrians crossing the street in front of the walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.385033333333332,
+      "description": "A vehicle approaching from the right side of the frame.",
+      "risk_level": "high"
+    }
+  ]
+}

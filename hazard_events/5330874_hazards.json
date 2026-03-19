@@ -1,0 +1,153 @@
+{
+  "video_id": 5330874,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5330874_960x540_sd.mp4",
+  "duration": 23,
+  "hazard_count": 24,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A red double-decker bus is approaching from the right side of the frame, potentially obstructing the path or requiring caution when crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A bicycle is parked near the group of people on the left side, which could be a tripping hazard or require navigating around it.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A group of people is standing and walking on the left side of the frame, which could obstruct the path or require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with raised square sections, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Red double-decker bus stopped at the curb, posing a risk if it starts moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A cyclist is approaching from the right side, which could pose a risk if they enter the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A white truck is parked on the left side, and people are gathered around it, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A red double-decker bus approaching from the right side of the frame, potentially obstructing the view of oncoming traffic or pedestrians crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with raised square patterns, which could cause tripping or difficulty in navigation for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street ahead, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A man walking across the path while talking on the phone, which could cause a collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 18.0,
+      "description": "Vehicles, including a red double-decker bus, approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A large truck is parked on the left side of the sidewalk, potentially obstructing the path and posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A cyclist is approaching from the right side of the frame, which could pose a risk if the pedestrian is not cautious.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The pedestrian signal is red, indicating that it is not safe to cross the street yet.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A black car is stopped at the traffic light, but it may start moving suddenly when the light changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians are walking in various directions, which could lead to collisions if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "A cyclist is riding a bicycle in the pedestrian area, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A truck is parked on the left side of the path, and people are walking around it, which could obstruct the path and pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A red double-decker bus is stopped at the traffic light, which could obstruct the view or path if it starts moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Uneven pavement with raised square tiles.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.490133333333333,
+      "description": "Pedestrians crossing the street, including a person on a bicycle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.490133333333333,
+      "description": "Red double-decker bus approaching from the right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.490133333333333,
+      "description": "The pedestrian is walking near a busy street with multiple vehicles and people, increasing the risk of accidents.",
+      "risk_level": "middle"
+    }
+  ]
+}

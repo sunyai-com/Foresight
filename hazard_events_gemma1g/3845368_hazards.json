@@ -1,0 +1,21 @@
+{
+  "video_id": 3845368,
+  "video_title": "parked buses on the side of a street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3845368_960x540_sd.mp4",
+  "duration": 17.708333333333332,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: bus, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: bus, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

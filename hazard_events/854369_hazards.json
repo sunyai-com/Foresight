@@ -1,0 +1,63 @@
+{
+  "video_id": 854369,
+  "video_title": "woman with umbrella walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/854369_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Wet pavement, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A person holding an umbrella is standing near the entrance of a building, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A \"No Parking\" sign is present, indicating restricted parking areas nearby.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A parked car on the left side of the frame, which could obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A \"NO PARKING\" sign is present near the entrance, indicating restricted parking zones which pedestrians should be aware of to avoid accidents.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person wearing a red jacket is walking near the parked truck, which could pose a risk if they suddenly move into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "A white pickup truck with a livestock trailer is parked on the street, potentially obstructing the pedestrian's path and posing a risk if vehicles attempt to pass.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.0,
+      "description": "A person with an umbrella is crossing the street near the parked truck, which may pose a risk if they misjudge the distance or speed of oncoming vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.0,
+      "description": "Vehicles are passing by on the street, posing a risk of colliding with pedestrians or sudden stops.",
+      "risk_level": "high"
+    }
+  ]
+}

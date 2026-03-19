@@ -1,0 +1,39 @@
+{
+  "video_id": 19743471,
+  "video_title": "a crowded street with people walking and crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19743471_540x960_sd.mp4",
+  "duration": 20,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "description": "Vehicles approaching the crosswalk, including a taxi and a van, which pose a risk to pedestrians crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 20.366666666666667,
+      "description": "Crowded pedestrian area with many people crossing and walking, increasing the risk of collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Vehicles crossing the crosswalk, including cars and a motorcycle.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Vehicles, including a white van and cars, are present on the road and may pose a risk if they move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.366666666666667,
+      "description": "Vehicles, including cars, are present and may be moving, posing a risk if they attempt to cross the pedestrian crossing.",
+      "risk_level": "high"
+    }
+  ]
+}

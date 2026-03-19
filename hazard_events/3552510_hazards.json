@@ -1,0 +1,81 @@
+{
+  "video_id": 3552510,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3552510_960x540_sd.mp4",
+  "duration": 24,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with small debris, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the path, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A bicycle parked on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A stroller near the edge of the sidewalk, which could be in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with a small object (possibly a piece of litter) on the ground.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Blue van parked on the side of the road",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 23.757066666666667,
+      "description": "Pedestrian crossing the street in front of the camera",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement with a small debris item on the ground.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 20.0,
+      "description": "A parked truck on the left side of the frame, which could obstruct the view or path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Uneven pavement with a small object (possibly a piece of trash) on the ground",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A bus parked on the left side, which may have blind spots or sudden movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.757066666666667,
+      "description": "Blue van parked on the left side of the frame",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 32079242,
+  "video_title": "bustling city street with urban commuters",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32079242_1080x1920_na.mp4",
+  "duration": 6.066666666666666,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.066666666666666,
+      "description": "High-risk objects detected: bus, bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

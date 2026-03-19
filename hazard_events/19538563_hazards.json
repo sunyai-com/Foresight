@@ -1,0 +1,171 @@
+{
+  "video_id": 19538563,
+  "video_title": "a group of people walking across a street in front of a building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19538563_960x540_sd.mp4",
+  "duration": 30,
+  "hazard_count": 27,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Two people are standing near the edge of the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A black car is parked on the crosswalk, obstructing pedestrian movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement and potential obstacles near the crosswalk area.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 10.0,
+      "description": "A cyclist is approaching from the left side of the frame, potentially crossing the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with visible cracks on the crosswalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A car is visible on the right side of the frame, which could pose a risk if moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrians standing on the crosswalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A cyclist is crossing the crosswalk from left to right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A black car is approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A black car is approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with visible cracks on the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A cyclist is approaching from the opposite direction on the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 20.0,
+      "description": "Vehicles are present and may be moving, posing a risk at the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A cyclist is approaching from the right side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven or cracked pavement in the crosswalk area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The crosswalk markings may be difficult to see, especially for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "A black car is parked on the left side of the crosswalk, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The crosswalk markings are visible, but uneven or worn pavement could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 26.0,
+      "description": "A cyclist is approaching from the right side of the frame, which could pose a risk if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "The pedestrian crossing appears to be uneven or worn, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "A black car is approaching from the left side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A black car is parked on the crosswalk, obstructing pedestrian movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A no-entry sign is visible, indicating a potential dead-end or restricted area ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Pedestrians are standing close to the edge of the sidewalk, which may limit their ability to see approaching vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "The area is dimly lit, which can make it difficult for low vision individuals to see obstacles or changes in the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.655624999999997,
+      "description": "A black car is parked on the right side of the pedestrian crossing, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 30.655624999999997,
+      "description": "The pedestrian is approaching a crosswalk with a vehicle visible, indicating potential traffic.",
+      "risk_level": "high"
+    }
+  ]
+}

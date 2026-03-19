@@ -1,0 +1,39 @@
+{
+  "video_id": 6096738,
+  "video_title": "woman crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6096738_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Orange traffic barrels near the crosswalk, indicating potential construction or roadwork ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian signal showing a walking figure, indicating it is safe to cross, but be cautious of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is at a crosswalk with a red hand signal, indicating not to walk. Vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is close to a curb, which could be a tripping hazard, especially if the curb is raised.",
+      "risk_level": "middle"
+    }
+  ]
+}

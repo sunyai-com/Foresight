@@ -1,0 +1,51 @@
+{
+  "video_id": 6566214,
+  "video_title": "a woman crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6566214_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Construction scaffolding overhead, which may obstruct visibility.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street with a red hand signal indicating not to walk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Bicycles parked near the crosswalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Construction scaffolding and barriers on the sidewalk, which may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing the street with a red traffic light indicating vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A green motorized scooter is parked on the right side of the crosswalk, potentially obstructing the path or moving into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian crossing signal is visible but not clearly showing a walk signal, which could lead to confusion about when it's safe to cross.",
+      "risk_level": "middle"
+    }
+  ]
+}

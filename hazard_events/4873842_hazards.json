@@ -1,0 +1,45 @@
+{
+  "video_id": 4873842,
+  "video_title": "two women crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4873842_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Two pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Yellow taxis and other vehicles approaching or parked near the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A damaged motorcycle on the sidewalk near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Approaching vehicles, including a white car, from the right side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.76,
+      "description": "Approaching vehicles on the road ahead",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.76,
+      "description": "Curbs at the edge of the crosswalk",
+      "risk_level": "middle"
+    }
+  ]
+}

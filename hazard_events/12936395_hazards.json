@@ -1,0 +1,57 @@
+{
+  "video_id": 12936395,
+  "video_title": "walking by the sea on madeira island",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/12936395_960x540_sd.mp4",
+  "duration": 21,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven and potentially slippery surface near the rocky area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Rocks and debris along the edge of the path near the water.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Steep drop-off near the rocky area by the sea.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Large rocks near the edge of the path close to the water.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Steep cliffside adjacent to the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Uneven and potentially slippery rocky surface near the water.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 21.104416666666665,
+      "description": "Large rocks and pebbles near the edge of the path, close to the railing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 21.104416666666665,
+      "description": "Steep cliffside to the right of the path.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "video_id": 3779996,
+  "video_title": "an intersection in montreal canada",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3779996_960x540_sd.mp4",
+  "duration": 47,
+  "hazard_count": 22,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the street, which could obstruct the path or require caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven, possibly icy road surface, which can be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 47.113733333333336,
+      "description": "Snow piled on the sidewalk and curb, which can be slippery and obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A vehicle is approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicles approaching from the opposite direction, which could pose a risk if they run a red light or stop suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the street, which requires awareness to avoid collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A white SUV is turning right from the cross street, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Uneven, possibly icy pavement, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles approaching from the opposite direction, which could pose a risk if they run a red light or stop suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 24.0,
+      "description": "Pedestrian crossing the street, which could obstruct the walker's path or require additional caution.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 26.0,
+      "description": "Vehicles approaching from the opposite direction, which could pose a risk if they run a red light.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "Pedestrians with a stroller at the crosswalk, which may delay crossing and require caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Vehicles approaching from the opposite direction, which could pose a risk if they run a red light or stop suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 34.0,
+      "description": "A vehicle is approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 36.0,
+      "description": "Uneven pavement with patches of snow and ice, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "A vehicle is stopped at the intersection, and there is a pedestrian crossing the street. The traffic light is red, but the vehicle may start moving soon.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "A vehicle is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "A pedestrian is crossing the street from the right, which may require the walker to be cautious.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "A vehicle is approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 46.0,
+      "description": "A cyclist is present in the crosswalk, which may require the pedestrian to be cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "Uneven and possibly icy pavement, which could lead to slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 46.0,
+      "time_end": 47.113733333333336,
+      "description": "Vehicles approaching from the left, which could pose a risk if they turn or move unexpectedly.",
+      "risk_level": "high"
+    }
+  ]
+}

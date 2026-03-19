@@ -1,0 +1,21 @@
+{
+  "video_id": 20237398,
+  "video_title": "alking girl",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/20237398_960x540_sd.mp4",
+  "duration": 15.015,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Obstacles in path: person",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.015,
+      "description": "High-risk objects detected: person on bicycle, car, person on scooter, motorcycle",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "video_id": 3804984,
+  "video_title": "ground level shot of people walking on a ramp",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3804984_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black bag or object hanging close to the walking path, which could obstruct movement or be tripped over.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 11.083333333333334,
+      "description": "Uneven textured surface with raised patterns, potentially difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person standing close to the walking path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person is walking up a set of stairs with a bag and a handbag, which could obstruct the path or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Metal railing close to the walking path, which could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.083333333333334,
+      "description": "Steps with a metal railing ahead, which may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

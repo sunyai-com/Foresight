@@ -1,0 +1,21 @@
+{
+  "video_id": 32085391,
+  "video_title": "scenic walkway on modern suspension bridge",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32085391_1080x1920_na.mp4",
+  "duration": 23,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Approaching cyclist on the left side of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians walking on the right side of the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

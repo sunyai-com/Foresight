@@ -1,0 +1,99 @@
+{
+  "video_id": 10579761,
+  "video_title": "aerial view on couple walking on street in forest",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/10579761_960x540_sd.mp4",
+  "duration": 33,
+  "hazard_count": 15,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Two people walking ahead on the path, potentially obstructing the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person riding a scooter on a path to the right, potentially entering the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person on a scooter is approaching from a distance on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person is walking on the sidewalk to the right, potentially entering the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Two people on a scooter approaching from a distance on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Two people on bicycles approaching from the distance on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A person on a scooter approaching from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Uneven path on the right side of the road with a person walking on it.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A person on a bicycle is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A person is sitting on a bench near the road, which could be a distraction or obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven pavement with a curb on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person riding a bicycle approaching from the right side of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 28.0,
+      "description": "Uneven pavement with a pile of stones on the left side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A person is sitting on the path ahead, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "A person riding a scooter is approaching from the right side of the path.",
+      "risk_level": "high"
+    }
+  ]
+}

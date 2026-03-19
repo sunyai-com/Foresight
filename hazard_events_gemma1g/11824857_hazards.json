@@ -1,0 +1,15 @@
+{
+  "video_id": 11824857,
+  "video_title": "people walking down wardour street in london",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11824857_960x540_sd.mp4",
+  "duration": 20.24,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 20.24,
+      "description": "High-risk objects detected: person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

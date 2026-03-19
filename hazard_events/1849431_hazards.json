@@ -1,0 +1,81 @@
+{
+  "video_id": 1849431,
+  "video_title": "dog on leash",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/1849431_960x540_sd.mp4",
+  "duration": 20,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A white dog is sitting on the sidewalk, which could move suddenly and cause a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 14.0,
+      "description": "A bicycle is parked on the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A white dog is sitting on the sidewalk, which could move suddenly and cause a collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A dog is sitting on the sidewalk, which could move and cause a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A white dog sitting on the sidewalk, tethered to a bicycle, could obstruct the pedestrian's path or move suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A bicycle parked on the sidewalk, which could be knocked over or pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A white cat sitting on the sidewalk near a bicycle, which could obstruct the walking path or move suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Scattered leaves on the sidewalk, which could cause tripping or slipping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A bicycle is parked on the sidewalk, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.061708333333332,
+      "description": "A white dog is sitting on the sidewalk, which could move suddenly and cause a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.061708333333332,
+      "description": "A car is parked close to the sidewalk, reducing the available walking space and potentially posing a risk if the car moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.061708333333332,
+      "description": "A bicycle is parked on the sidewalk, which could obstruct the walking path or be knocked over, posing a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

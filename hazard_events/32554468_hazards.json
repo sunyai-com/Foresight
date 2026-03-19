@@ -1,0 +1,27 @@
+{
+  "video_id": 32554468,
+  "video_title": "Photographer capturing autumn leaves on a boardwalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32554468_1440x2560_na.mp4",
+  "duration": 8,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Overhanging branches and leaves close to the walkway, which could obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven wooden planks on the walkway, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Leaves and debris on the walkway, which could cause slipping.",
+      "risk_level": "low"
+    }
+  ]
+}

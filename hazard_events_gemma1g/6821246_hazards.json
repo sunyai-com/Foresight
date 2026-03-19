@@ -1,0 +1,33 @@
+{
+  "video_id": 6821246,
+  "video_title": "a busy street in philippines",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6821246_960x540_sd.mp4",
+  "duration": 21.721700000000002,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: motorcycle, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: motorcycle, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "Obstacles in path: person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.721700000000002,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

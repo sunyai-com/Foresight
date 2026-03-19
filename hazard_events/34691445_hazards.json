@@ -1,0 +1,63 @@
+{
+  "video_id": 34691445,
+  "video_title": "Urban crosswalk scene with diverse pedestrians and vehicles",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34691445_1920x1080_na.mp4",
+  "duration": 15,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A scooter is parked on the left side of the crosswalk, potentially obstructing the path for pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Multiple pedestrians are crossing the street, which may create a risk of collision if not navigated carefully.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 15.0,
+      "description": "A scooter with a rider is stopped at the crosswalk, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Multiple pedestrians are crossing the street, which may create a crowded area and potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A yellow vehicle is visible in the background, which may move suddenly and pose a risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Pedestrians are crossing the street, and a low vision person should be cautious of moving people.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrians crossing the street may pose a risk if they suddenly change direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "A yellow taxi is visible in the background, which could move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.0,
+      "description": "Pedestrians crossing the street may obstruct the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

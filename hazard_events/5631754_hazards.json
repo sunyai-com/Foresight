@@ -1,0 +1,45 @@
+{
+  "video_id": 5631754,
+  "video_title": "man crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5631754_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Bicycles lane markings on the road, indicating potential for cyclists to be present.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing the street from the left side, potentially obstructing the path of oncoming vehicles or cyclists.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Traffic lights ahead, need to be aware of changing signals.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Red traffic light indicating vehicles may proceed, increasing risk of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrian crossing the street from the right side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Red traffic light indicating that vehicles may be stopping or starting soon.",
+      "risk_level": "high"
+    }
+  ]
+}

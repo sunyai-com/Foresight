@@ -1,0 +1,75 @@
+{
+  "video_id": 3725902,
+  "video_title": "vehicles on the road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3725902_960x506_sd.mp4",
+  "duration": 17.125,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "Obstacles in path: person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: vehicle, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: vehicle, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "Obstacles in path: garbage bin, sign, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "Obstacles in path: garbage bin, sign, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.125,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, skateboard, truck",
+      "risk_level": "high"
+    }
+  ]
+}

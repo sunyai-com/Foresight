@@ -1,0 +1,51 @@
+{
+  "video_id": 19535589,
+  "video_title": "pov dive under off road beast",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19535589_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle approaching from the opposite direction on a narrow path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red Jeep is approaching and may drive over rocks in the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Large rocks in the path of the vehicle, which could pose a tripping hazard or obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The vehicle is very close to the ground, indicating a potential for uneven or unstable terrain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is walking under a vehicle, which poses a risk of being hit by falling objects or parts of the vehicle.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Large rocks in the path",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven and potentially slippery ground with grass and dirt",
+      "risk_level": "middle"
+    }
+  ]
+}

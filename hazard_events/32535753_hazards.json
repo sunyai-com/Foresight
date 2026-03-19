@@ -1,0 +1,75 @@
+{
+  "video_id": 32535753,
+  "video_title": "urban street view with modern architecture",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32535753_1440x2560_na.mp4",
+  "duration": 11,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black SUV is parked on the street, partially obstructing the view of the crosswalk and potentially posing a risk if it starts moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A maroon SUV is driving past, which could pose a risk if it stops suddenly or turns.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The area near the steps and the street may have uneven pavement or obstacles like curbs and planters.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 11.720041666666665,
+      "description": "Steps leading to the building entrance may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red convertible car is passing by the building entrance, potentially obstructing the view or path for pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A beige car is passing by on the street, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A blue car is passing by on the street, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A parked car on the left side of the frame, potentially obstructing the pedestrian's path or view.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A tree near the building entrance, which could obscure visibility or be a tripping hazard if branches or roots are uneven.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A street with potential vehicle traffic in front of the building.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.720041666666665,
+      "description": "A white vehicle is approaching from the right side of the frame, potentially obstructing the view of oncoming traffic or pedestrians.",
+      "risk_level": "high"
+    }
+  ]
+}

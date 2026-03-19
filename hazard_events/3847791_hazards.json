@@ -1,0 +1,51 @@
+{
+  "video_id": 3847791,
+  "video_title": "pedestrian signs in the corner of a street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3847791_960x540_sd.mp4",
+  "duration": 19,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Presence of construction scaffolding on the left side, which could pose a tripping hazard or obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 18.8188,
+      "description": "Crowded pedestrian area with people standing and walking in various directions, which may obstruct the path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Presence of yellow and blue umbrellas indicating possible food vendors or market stalls, which could be obstacles in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Presence of construction scaffolding on the left side, which may indicate uneven or unstable ground nearby.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Pedestrian Flow Zone signs indicating a need to keep moving, suggesting potential congestion or restricted movement areas.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Presence of yellow umbrellas indicating possible food stalls or market areas, which may have uneven surfaces or obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.8188,
+      "description": "Presence of construction scaffolding, which could pose a tripping hazard or block the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

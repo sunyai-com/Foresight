@@ -1,0 +1,63 @@
+{
+  "video_id": 7224715,
+  "video_title": "a woman in a phone call looking at her watch",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7224715_540x960_sd.mp4",
+  "duration": 21,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The sidewalk is narrow, with vehicles close to the walking path, increasing the risk of vehicles encroaching.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 16.0,
+      "description": "A person is standing in the walking path, holding an umbrella and looking at their phone, which may obstruct their awareness of surroundings.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The person is holding an umbrella, which could be an obstacle if not handled carefully, especially in crowded areas.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A parked car is visible on the street, which could pose a risk if the person is not attentive to moving vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The person is holding an umbrella, which could be an obstacle if not handled carefully, especially in crowded areas.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The sidewalk is wet, which could make it slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles are parked along the street, posing a risk if they move or if the person steps off the curb.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.96,
+      "description": "The person is looking at their phone while walking, which can distract them from their surroundings and increase the risk of not noticing obstacles or vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.96,
+      "description": "The person is holding an umbrella, which could be a tripping hazard if not handled carefully.",
+      "risk_level": "low"
+    }
+  ]
+}

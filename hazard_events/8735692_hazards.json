@@ -1,0 +1,39 @@
+{
+  "video_id": 8735692,
+  "video_title": "two persons walking on a colorful pedestrian crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8735692_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Two people walking ahead on a crosswalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian is crossing a street with a crosswalk, but there are no visible markings on the road to indicate the presence of a crosswalk, which could be a hazard if a vehicle approaches without noticing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian is walking on a multicolored painted surface, which might be slippery or uneven, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.666666666666666,
+      "description": "The pedestrian is crossing a street with a colorful painted surface, which may be visually confusing or disorienting for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.666666666666666,
+      "description": "The pedestrian is walking near the edge of the sidewalk, close to the curb, which could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

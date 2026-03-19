@@ -1,0 +1,33 @@
+{
+  "video_id": 5695519,
+  "video_title": "crowded crosswalk in sepia tones",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5695519_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A cyclist moving through the crowd, which can pose a collision risk if not noticed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.133333333333333,
+      "description": "A large crowd of pedestrians crossing the street, which can obstruct visibility and increase the risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Potential for vehicles entering the crosswalk area, as the crowd may block their view or movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.133333333333333,
+      "description": "A cyclist entering the pedestrian crossing area, which can pose a collision risk.",
+      "risk_level": "high"
+    }
+  ]
+}

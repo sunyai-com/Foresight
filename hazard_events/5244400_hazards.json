@@ -1,0 +1,75 @@
+{
+  "video_id": 5244400,
+  "video_title": "woman walking on the railing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5244400_540x960_sd.mp4",
+  "duration": 37,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 37.08,
+      "description": "The person is walking on a narrow, elevated metal beam, which could be unstable and pose a risk of falling.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "The area appears to be under construction or industrial, with potential for uneven or hazardous surfaces.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The area appears to be under construction or in a state of disrepair, with debris and uneven surfaces visible.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "There is a drop-off beside the beam, which could be dangerous if the person loses balance.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "The area appears to be under construction with potential debris on the ground, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "There are leaves and debris on the curb, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "There is a drop-off beside the rail, which could be dangerous if the person loses balance.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "There is a wet or muddy area on the ledge, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "The pedestrian is near the edge of a raised platform, which could be a tripping hazard if not careful.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "The area appears to be under construction or not fully secured, with visible gaps and exposed materials.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 37.08,
+      "description": "The area appears to be under construction or industrial, with potential for uneven or hazardous surfaces.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "video_id": 3999619,
+  "video_title": "person wearing shoes running",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3999619_960x540_sd.mp4",
+  "duration": 12,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven transition from pavement to dirt/grass area, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Metal grate on the ground near the edge of the path, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven transition from pavement to wooden deck",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Edge of a raised wooden deck with rocks nearby",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A narrow wooden plank bridge over a rocky area, which could be unstable or slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven transition from wooden deck to a textured ground surface, which could cause tripping.",
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "video_id": 34892787,
+  "video_title": "busy pedestrian crossing in urban city scene",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34892787_1920x1080_na.mp4",
+  "duration": 20.166666666666668,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: vehicle, truck, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Minor hazards: dog",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 20.166666666666668,
+      "description": "High-risk objects detected: vehicle, truck, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

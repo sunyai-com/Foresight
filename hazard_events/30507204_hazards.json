@@ -1,0 +1,81 @@
+{
+  "video_id": 30507204,
+  "video_title": "vibrant city street with people strolling",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30507204_1920x1080_na.mp4",
+  "duration": 16,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A child on a bicycle is moving in the walking path, which could pose a collision risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A small dog is walking among the pedestrians, which could potentially wander into the path of a walker.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person sitting on a bench may suddenly stand up, potentially causing a collision.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A small dog on a leash near the walking path, which could move unpredictably.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with raised tiles that could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "A child on a bicycle is riding in the pedestrian path, which could pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A small ramp or step near the right edge of the path that could be difficult to see and navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A dog is walking in the path, which could move unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A small dog is walking in the pedestrian path, which could move unpredictably and cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A bicycle is present near the right side of the path, which could move or be ridden by someone, posing a risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A group of people gathered on the right side, which could obstruct the walking path or cause sudden movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Bicycles and children playing on the right side of the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

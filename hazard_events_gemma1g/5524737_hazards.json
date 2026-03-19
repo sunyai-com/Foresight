@@ -1,0 +1,45 @@
+{
+  "video_id": 5524737,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5524737_960x540_sd.mp4",
+  "duration": 9.6096,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Minor hazards: dog",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "Minor hazards: dog",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Minor hazards: dog",
+      "risk_level": "low"
+    }
+  ]
+}

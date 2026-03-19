@@ -1,0 +1,81 @@
+{
+  "video_id": 4480306,
+  "video_title": "point of view of a person going up the stairs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4480306_540x960_sd.mp4",
+  "duration": 20,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Concrete steps with potential tripping hazards due to uneven surfaces and debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Metal handrail on the right side, which may be slippery.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Loose cables or wires near the steps, which could pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 20.4204,
+      "description": "Concrete steps with a handrail, uneven and potentially slippery due to debris and natural elements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Metal handrail that may be difficult to grip.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Large rock formations on the side, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person walking up the steps, which may obstruct the path or require additional caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Narrow path with a wooden railing on one side and foliage on the other.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Wooden handrails on both sides of the stairs, which may be slippery.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Concrete steps with no handrail on one side, requiring careful navigation to avoid tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Loose leaves and debris on the steps, which can cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Wooden handrail that may be slippery or unstable",
+      "risk_level": "middle"
+    }
+  ]
+}

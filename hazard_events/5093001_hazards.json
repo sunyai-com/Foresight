@@ -1,0 +1,129 @@
+{
+  "video_id": 5093001,
+  "video_title": "a person in a dense forest",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5093001_960x540_sd.mp4",
+  "duration": 42,
+  "hazard_count": 20,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven wooden planks on the bridge",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Narrow path with close proximity to tree trunks",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A set of wooden steps leading down a path, which may be difficult to see for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Wooden steps leading down a path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven wooden pathway with potential tripping hazards",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Narrow wooden bridge with low railings",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A signboard is present near the walking path, which could be an obstacle if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A trash can is located near the walking path, which could be an obstacle if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A wooden bench is positioned close to the walking path, which could be an obstacle if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The area is surrounded by dense foliage and tree branches, which could obstruct the path or be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A low wooden platform with a map display and a trash can, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A tree trunk is close to the pathway, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "The wooden pathway has a slight elevation change with steps or a small incline ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A set of wooden stairs leading upwards, which may be difficult to see for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Benches on the wooden platform, which could be obstacles if not noticed.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Information boards on the right side, which could be tripping hazards if not noticed.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Uneven wooden pathway with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Wooden railings that may obstruct the path or require careful navigation.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Uneven and potentially slippery ground covered with ferns and moss.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "A drop-off or steep incline ahead, partially obscured by vegetation.",
+      "risk_level": "high"
+    }
+  ]
+}

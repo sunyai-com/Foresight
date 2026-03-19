@@ -1,0 +1,21 @@
+{
+  "video_id": 7652287,
+  "video_title": "a group of people walking outside a building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7652287_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "People walking in the path, potentially obstructing the pedestrian's way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person looking at their phone, which may cause them to be less aware of their surroundings.",
+      "risk_level": "middle"
+    }
+  ]
+}

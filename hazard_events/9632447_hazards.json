@@ -1,0 +1,15 @@
+{
+  "video_id": 9632447,
+  "video_title": "woman walking her dog while holding her longboard",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/9632447_506x960_sd.mp4",
+  "duration": 14,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person walking a dog is approaching from the right side of the path.",
+      "risk_level": "low"
+    }
+  ]
+}

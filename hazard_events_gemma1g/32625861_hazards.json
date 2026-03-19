@@ -1,0 +1,15 @@
+{
+  "video_id": 32625861,
+  "video_title": "busy city intersection with pedestrian crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32625861_1080x1920_na.mp4",
+  "duration": 27.1,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 27.1,
+      "description": "High-risk objects detected: car, person on bicycle, motorcycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

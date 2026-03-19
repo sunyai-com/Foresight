@@ -1,0 +1,51 @@
+{
+  "video_id": 6281224,
+  "video_title": "a young architect working over design",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6281224_960x540_sd.mp4",
+  "duration": 26,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Crumpled paper and a trash can on the floor near the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A desk with a lamp and rolled-up plans that could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Crumpled paper on the floor in front of the person, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A black balloon on the table in front of the person, which could be a minor tripping hazard if it moves.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A person lying on the floor in the walking path, with scattered objects nearby.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Crumpled paper balls on the floor near a trash can.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A black object (possibly a ball) on the table in front of the person.",
+      "risk_level": "low"
+    }
+  ]
+}

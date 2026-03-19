@@ -1,0 +1,153 @@
+{
+  "video_id": 32840879,
+  "video_title": "busy urban street crosswalk during daytime",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32840879_1080x1920_na.mp4",
+  "duration": 25,
+  "hazard_count": 24,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street may not always follow traffic signals, creating a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pedestrian crossing with some people sitting or crouching, which could cause tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles, including tuk-tuks and motorcycles, are present on the road and may pose a risk if they move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Wet patches on the road surface, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the street may not be fully aware of their surroundings, increasing the risk of accidents.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Market stalls and pedestrians on the sidewalks may encroach into the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Vehicles (tuk-tuks and cars) approaching the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 20.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Several motorcycles parked on the right side of the road near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles approaching on the road, including a white car and a gray van, which could pose a danger if they run a red light or stop suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Motorcycles parked on the sidewalk, which could be a tripping hazard or block the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Vehicles approaching the crosswalk, including a white car and motorcycles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "White car approaching the crosswalk, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Motorcycles parked on the right side of the street, which could be a tripping hazard or block the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A white car is stopped at the crosswalk, and there are motorbikes approaching from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Several motorbikes are parked on the right side of the road near the crosswalk, which could pose a risk if they start moving suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A white car is stopped at the crosswalk, and motorbikes are approaching from both directions. Pedestrians are crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 25.966666666666665,
+      "description": "Several motorbikes are parked on the right side of the street, close to the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A white car is stopped at the crosswalk, and a motorbike is approaching from the left. Pedestrians are crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "The crosswalk has uneven and worn-out sections, which could be difficult to navigate.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Pedestrians are crossing the street, which may obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.966666666666665,
+      "description": "A white car is stopped at the crosswalk, and a motorbike is crossing the pedestrian lane.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.966666666666665,
+      "description": "A white car is stopped in the middle of the crosswalk, obstructing pedestrian movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.966666666666665,
+      "description": "The street is narrow with market stalls and people on both sides, reducing the space available for safe walking.",
+      "risk_level": "middle"
+    }
+  ]
+}

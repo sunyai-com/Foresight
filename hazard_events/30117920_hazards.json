@@ -1,0 +1,21 @@
+{
+  "video_id": 30117920,
+  "video_title": "woman walking in high heels on pavement",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30117920_1920x1080_na.mp4",
+  "duration": 5,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person wearing high heels is walking on the path, which could pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A small leaf on the ground, which could be a minor tripping hazard.",
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "video_id": 34394871,
+  "video_title": "urban street scene with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34394871_1440x2560_na.mp4",
+  "duration": 17,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person walking on the right side, potentially entering the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person walking towards the camera from the left side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person running across the street in the background, potentially unpredictable movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Blue directional signs that may obstruct the path or require navigating around.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A black bollard on the right side of the path that could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with raised edges and tactile paving on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the path, potentially obstructing the walking route.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Two people walking towards the pedestrian, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A vehicle passing by on the right side, which could be a hazard if not noticed.",
+      "risk_level": "high"
+    }
+  ]
+}

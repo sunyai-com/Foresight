@@ -1,0 +1,15 @@
+{
+  "video_id": 13239131,
+  "video_title": "zebra crossing on junction",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13239131_960x540_sd.mp4",
+  "duration": 31.84,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 29.0,
+      "description": "High-risk objects detected: car, person on bicycle, motorcycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

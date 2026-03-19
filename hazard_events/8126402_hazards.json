@@ -1,0 +1,57 @@
+{
+  "video_id": 8126402,
+  "video_title": "elderly men crossing in pedestrian",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8126402_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A bus and cars approaching from the left, which could pose a risk if they move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.333333333333334,
+      "description": "Two people standing in the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A white car approaching from the right side, which could pose a risk if it runs a red light or stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "White car approaching from the right, may enter the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Orange food truck parked on the left, may be a tripping hazard or block path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles, including a bus and cars, stopped at the intersection, posing a risk if they start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.333333333333334,
+      "description": "A bus stopped at the intersection, which may obstruct the view of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.333333333333334,
+      "description": "A car approaching from the right side, which could pose a risk if it does not stop fully or if the pedestrian signal is not followed.",
+      "risk_level": "high"
+    }
+  ]
+}

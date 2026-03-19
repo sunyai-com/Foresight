@@ -1,0 +1,93 @@
+{
+  "video_id": 6939684,
+  "video_title": "a bamboo bridge at a river",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6939684_960x540_sd.mp4",
+  "duration": 28,
+  "hazard_count": 14,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "The pedestrian is on a bamboo bridge over a flowing river with rocks in the water. The bridge appears unstable and could pose a risk of slipping or falling into the water.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Large rocks around the bridge can be slippery when wet, posing a tripping risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "The flowing water beneath the bridge can be a tripping hazard if someone falls through the gaps.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Large rocks in the water near the bridge could be hazardous if the bamboo bridge were to fail or if someone were to slip off.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The stream has flowing water, which could be deep or fast-moving, posing a risk of slipping or falling.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A bamboo bridge over a rocky stream with flowing water.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A makeshift bamboo bridge over a rocky stream with uneven and potentially slippery rocks.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Large rocks in the stream that could pose a tripping hazard if the bridge were to fail or if stepping directly into the water.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven and potentially unstable bamboo planks forming the bridge, which could shift or break underfoot.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Uneven and wet ground near the stream, increasing the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 26.0,
+      "description": "A makeshift bamboo raft is partially submerged in a rocky stream, posing a tripping hazard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Bamboo poles tied together, creating a potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 27.861166666666666,
+      "description": "A shallow stream with large rocks and uneven terrain, which can be slippery and difficult to navigate.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 27.861166666666666,
+      "description": "A bamboo pole in the walking path that could obstruct movement.",
+      "risk_level": "middle"
+    }
+  ]
+}

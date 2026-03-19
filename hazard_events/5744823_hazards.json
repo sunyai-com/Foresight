@@ -1,0 +1,51 @@
+{
+  "video_id": 5744823,
+  "video_title": "person crossing pedestrian lane with a dog",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5744823_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person walking a dog is crossing the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is approaching a curb with a red tactile paving, indicating a potential change in elevation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is crossing a street, and there is a \"ONE WAY\" sign indicating traffic direction. Vehicles may be approaching from the side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A bicycle is passing by on the left side of the frame, potentially obstructing the view or path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A pedestrian with a dog is crossing the street, which could pose a risk if they suddenly change direction or if the dog gets loose.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrian and dog crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "One-way street sign indicating traffic direction.",
+      "risk_level": "middle"
+    }
+  ]
+}

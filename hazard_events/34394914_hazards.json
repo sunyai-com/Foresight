@@ -1,0 +1,117 @@
+{
+  "video_id": 34394914,
+  "video_title": "busy street scene in brick lane london",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34394914_1080x1920_na.mp4",
+  "duration": 21,
+  "hazard_count": 18,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing the street without looking both ways.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicle approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with tactile paving near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles parked on the side of the road, which could pose a risk if they start moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians walking on the sidewalk, which could be a distraction or obstacle.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A person standing in the middle of the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A train is passing over a bridge in the background, which could be a distraction or cause sudden noise.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicle approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A raised footpath edge near the pedestrian crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 20.0,
+      "description": "A pedestrian crossing with a person crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with a manhole cover.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 21.5215,
+      "description": "A vehicle approaching from the opposite direction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The road markings include a pedestrian crossing, which requires attention to avoid vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The road curves slightly, which may be difficult to see for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The road markings include a pedestrian crossing, indicating potential for more pedestrians to cross.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven pavement with a manhole cover near the pedestrian crossing.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.5215,
+      "description": "Pedestrians are crossing the street on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.5215,
+      "description": "Uneven pavement with raised white markings at the pedestrian crossing.",
+      "risk_level": "middle"
+    }
+  ]
+}

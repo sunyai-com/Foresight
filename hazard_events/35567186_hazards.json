@@ -1,0 +1,69 @@
+{
+  "video_id": 35567186,
+  "video_title": "bustling dhaka city intersection pov walk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35567186_1920x1080_na.mp4",
+  "duration": 6,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Approaching motorbike on the right side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Multiple vehicles including cars and auto-rickshaws moving in various directions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrian in a yellow shirt crossing the street from left to right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A green auto-rickshaw is entering the crosswalk area, which could obstruct the path or move unexpectedly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A red scooter is parked on the right side of the crosswalk, potentially obstructing the path and posing a risk if it moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Pedestrians are crossing the street, and vehicles, including a black SUV, are present, creating a busy intersection with potential for sudden movements.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians are crossing the street, and their movement could create unexpected obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.2,
+      "description": "A large auto-rickshaw is parked on the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.2,
+      "description": "A small raised roundabout with plants in the middle, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.2,
+      "description": "Pedestrians, including children, near the roundabout, which could obstruct the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

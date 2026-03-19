@@ -1,0 +1,75 @@
+{
+  "video_id": 4873870,
+  "video_title": "crossing the road through the pedestrian lane",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4873870_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Approaching bus on the left side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Several parked motorcycles on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles, including a bus and tuk-tuks, are present and moving in the street, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A pedestrian is crossing the street from the opposite direction, which could lead to a collision if not noticed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles approaching from the left, including a bus and a motorbike, which could pose a risk if they move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement and potential obstacles like small debris on the crosswalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with visible cracks and patches.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Bicycles and motorbikes parked on the side of the road, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Approaching motorbike on the right side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.44,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.44,
+      "description": "A vehicle approaching from the left side of the frame.",
+      "risk_level": "high"
+    }
+  ]
+}

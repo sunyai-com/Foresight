@@ -1,0 +1,39 @@
+{
+  "video_id": 34742118,
+  "video_title": "bustling street in european city shopping district",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34742118_1920x1080_na.mp4",
+  "duration": 8,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A white van parked on the right side of the sidewalk, potentially obstructing pedestrian movement and posing a risk if it moves suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Crowded pedestrian area with people walking in various directions, increasing the risk of collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person looking at their phone, which may cause them to be less aware of their surroundings and potential obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.541866666666667,
+      "description": "Crowded pedestrian area with people walking in various directions, which may obstruct the path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.541866666666667,
+      "description": "A person standing near the right edge of the frame, potentially obstructing the path.",
+      "risk_level": "low"
+    }
+  ]
+}

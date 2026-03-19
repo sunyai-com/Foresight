@@ -1,0 +1,15 @@
+{
+  "video_id": 6258098,
+  "video_title": "woman removing hair stick from bun",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6258098_960x540_sd.mp4",
+  "duration": 8.666666666666666,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "person closely positioned near a moving obstacle",
+      "risk_level": "high"
+    }
+  ]
+}

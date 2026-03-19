@@ -1,0 +1,39 @@
+{
+  "video_id": 5744680,
+  "video_title": "man walking his dog",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5744680_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is approaching a crosswalk with a \"ONE WAY\" sign, indicating traffic direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "A person walking a dog is crossing the street in front of the pedestrian.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The traffic light is visible but not clearly showing the signal status, which could be a concern for safe crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Traffic signal overhead, requiring attention to changes in light.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "One-way street sign, important for navigation.",
+      "risk_level": "low"
+    }
+  ]
+}

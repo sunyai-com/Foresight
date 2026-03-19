@@ -1,0 +1,87 @@
+{
+  "video_id": 6272898,
+  "video_title": "woman in the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6272898_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is at a crosswalk, and there may be oncoming traffic not visible in the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is close to the edge of the sidewalk, which could be a tripping hazard if they step off.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Approaching vehicle in the distance on the right side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement with a visible bump or depression near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Construction area with potential obstacles and uneven surfaces ahead on the right.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing the street with a red traffic light, indicating potential oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pedestrian crossing with visible manhole cover, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing the street from the right side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Red traffic light indicating vehicles may proceed, creating a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian signal is showing a red hand, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The crosswalk is visible, but the pedestrian is approaching a busy intersection with potential vehicle traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.01,
+      "description": "A pedestrian crossing the street ahead, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.01,
+      "description": "A red traffic light indicating that vehicles may be approaching.",
+      "risk_level": "high"
+    }
+  ]
+}

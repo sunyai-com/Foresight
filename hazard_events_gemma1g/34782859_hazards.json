@@ -1,0 +1,447 @@
+{
+  "video_id": 34782859,
+  "video_title": "rainy day street scene in pattaya thailand",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34782859_1920x1080_na.mp4",
+  "duration": 39.7,
+  "hazard_count": 73,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "car unexpectedly crossing from right, creating a potential for a collision",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "bicycle on intercept course from left, posing a risk of collision with oncoming vehicles",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "person blocking the center of the walkway, hindering pedestrian movement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "dog running toward the pedestrian, creating a sudden and unpredictable threat",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "low branch at head height on right, potentially causing a fall and injury",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "car running toward the pedestrian, increasing the risk of a collision",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "raised curb in center",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "car unexpectedly crossing into pedestrian path from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "truck approaching from right, close",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "car on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "car on intercept course from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 7.0,
+      "description": "truck on intercept course from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "car approaching from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "chair blocking the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "car right, far",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: person on bicycle, car, vehicle, motorcycle, bus, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "Obstacles in path: trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: motorcycle, person on bicycle, car, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "Obstacles in path: person, chair, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "High-risk objects detected: person on bicycle, car, truck, bicycle, motorcycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "Obstacles in path: person, chair, sign, curb",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 21.0,
+      "description": "High-risk objects detected: person on bicycle, car, motorcycle, bus, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "Obstacles in path: chair, person, bench",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "car crossing into pedestrian path from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "low branch at head height",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 25.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 31.0,
+      "description": "High-risk objects detected: person on bicycle, truck, car, vehicle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 31.0,
+      "description": "Obstacles in path: person, bench, traffic cone",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.0,
+      "description": "car approaching from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "person on bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "person on scooter on intercept course from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 35.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 37.0,
+      "description": "car unexpectedly crossing from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 37.0,
+      "description": "uneven pavement with loose stones in center",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 37.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 37.0,
+      "description": "person blocking the path to the right",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 37.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 39.7,
+      "description": "High-risk objects detected: person on bicycle, car, truck, motorcycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

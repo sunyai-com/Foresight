@@ -1,0 +1,81 @@
+{
+  "video_id": 35685215,
+  "video_title": "exciting atv adventure through scenic jungle trails",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35685215_1080x1920_na.mp4",
+  "duration": 35,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Two all-terrain vehicles (ATVs) are approaching from the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Multiple all-terrain vehicles (ATVs) approaching and passing by on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The road curves to the right, and the ATV is moving towards the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Three all-terrain vehicles (ATVs) are approaching from the opposite direction on a narrow road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person on an ATV is approaching from the opposite direction on the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The path curves to the right, which may limit visibility of oncoming traffic or obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A vehicle (ATV) is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The road curves to the right, which may limit visibility of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 35.101733333333335,
+      "description": "Approaching all-terrain vehicles (ATVs) on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.0,
+      "description": "Cracked and uneven pavement, which could cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "A slight incline on the right side of the road with vegetation.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 35.101733333333335,
+      "description": "The road curves to the left, and visibility of oncoming traffic may be limited around the bend.",
+      "risk_level": "middle"
+    }
+  ]
+}

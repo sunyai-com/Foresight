@@ -1,0 +1,15 @@
+{
+  "video_id": 8996501,
+  "video_title": "motor vehicles driving on the road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8996501_960x540_sd.mp4",
+  "duration": 23.933333333333334,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 18.0,
+      "time_end": 23.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, truck",
+      "risk_level": "high"
+    }
+  ]
+}

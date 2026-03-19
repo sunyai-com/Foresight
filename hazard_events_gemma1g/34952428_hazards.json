@@ -1,0 +1,15 @@
+{
+  "video_id": 34952428,
+  "video_title": "busy urban traffic scene with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34952428_1440x2560_na.mp4",
+  "duration": 40.53333333333334,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle, truck, car",
+      "risk_level": "high"
+    }
+  ]
+}

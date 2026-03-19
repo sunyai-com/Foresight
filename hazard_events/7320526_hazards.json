@@ -1,0 +1,135 @@
+{
+  "video_id": 7320526,
+  "video_title": "woman walking alone on the sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7320526_960x540_sd.mp4",
+  "duration": 34,
+  "hazard_count": 21,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement with a curb and potential tripping hazard near the building entrance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing the street, which could pose a risk if not noticed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A pedestrian crossing the street from left to right, potentially obstructing the path or causing distraction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A curb with a small step, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A pedestrian crossing the street in front of the building entrance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with a curb and a small step at the entrance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A pedestrian crossing the street, potentially obstructing the path of a low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A bird on the sidewalk, which could move unpredictably and cause a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A pedestrian crossing the street is visible, and there is a curb with a yellow tactile paving strip indicating a potential change in elevation or a pedestrian crossing area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The curb near the edge of the sidewalk may be difficult to see and could pose a tripping risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A person is walking on the sidewalk near the edge of the curb, which could be a tripping hazard if not careful.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "A curb with a yellow tactile paving strip indicating a potential change in elevation or crossing area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "A pigeon on the sidewalk near the pedestrian's path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven pavement with a curb and a small step.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A curb with a yellow tactile paving strip indicating a potential change in elevation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 30.0,
+      "description": "A pigeon on the sidewalk near the curb.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A person walking near the edge of the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A pedestrian crossing with a curb and a lamppost on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.0,
+      "description": "Uneven pavement with a curb at the edge of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.10073333333333,
+      "description": "A vehicle is approaching from the left side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 34.10073333333333,
+      "description": "A pedestrian is walking on the right side, potentially crossing the path of the low vision walker.",
+      "risk_level": "middle"
+    }
+  ]
+}

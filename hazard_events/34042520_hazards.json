@@ -1,0 +1,57 @@
+{
+  "video_id": 34042520,
+  "video_title": "bustling city intersection crossing at daytime",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34042520_1440x2560_na.mp4",
+  "duration": 13,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A large crowd gathered on the sidewalk, which could lead to sudden movements or block the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the street, including a person with a suitcase, which could obstruct the path or move unexpectedly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 13.016666666666667,
+      "description": "Busy intersection with multiple people crossing, increasing the risk of collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Potential for vehicles entering the crosswalk as the traffic light status is unclear.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Person with a suitcase walking in the pedestrian path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Red traffic light indicating vehicles may proceed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Red traffic light indicating vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 13.016666666666667,
+      "description": "A person with a suitcase is standing at the edge of the crosswalk, which may obstruct the path or move unexpectedly.",
+      "risk_level": "middle"
+    }
+  ]
+}

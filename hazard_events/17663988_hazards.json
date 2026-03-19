@@ -1,0 +1,57 @@
+{
+  "video_id": 17663988,
+  "video_title": "walking from behind",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/17663988_540x960_sd.mp4",
+  "duration": 34,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person standing on the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A vehicle is approaching from the right side of the road, potentially posing a risk if it turns left or encroaches onto the sidewalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "The pedestrian is walking very close to the edge of the sidewalk, near the road where vehicles are passing by.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The pedestrian is walking near a curb, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 28.0,
+      "description": "Vehicles approaching on the road to the right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Approaching vehicle with headlights on, potentially obstructing vision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.56,
+      "description": "Approaching vehicles on the road to the right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 34.56,
+      "description": "A person standing on the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

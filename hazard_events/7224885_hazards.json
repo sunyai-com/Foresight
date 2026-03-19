@@ -1,0 +1,45 @@
+{
+  "video_id": 7224885,
+  "video_title": "a woman walking on a sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7224885_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Vehicles parked along the street, including a black car directly in front of the pedestrian, which could obstruct the path or pose a risk if they start moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Bollards lining the sidewalk, which could be tripping hazards or obstacles for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Vehicles parked along the street and moving traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with bollards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.36,
+      "description": "A vehicle is approaching from the left side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.36,
+      "description": "The pedestrian is walking very close to the edge of the sidewalk, near the curb, which could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

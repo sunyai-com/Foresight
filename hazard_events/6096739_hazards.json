@@ -1,0 +1,69 @@
+{
+  "video_id": 6096739,
+  "video_title": "woman crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6096739_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A cyclist is passing by, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Orange traffic cones indicating potential construction or restricted area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pedestrian path with steps leading up to the building.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Orange traffic cone near the crosswalk, could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians crossing the street, including a person in a green outfit carrying a large item.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Orange traffic cones near the crosswalk, indicating potential construction or restricted areas.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.011,
+      "description": "Approaching yellow taxi and black car at the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.011,
+      "description": "Yellow taxi and black SUV stopped at the crosswalk, potential to start moving.",
+      "risk_level": "high"
+    }
+  ]
+}

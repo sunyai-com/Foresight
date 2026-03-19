@@ -1,0 +1,39 @@
+{
+  "video_id": 8526577,
+  "video_title": "a person walking on the boardwalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8526577_960x540_sd.mp4",
+  "duration": 17,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Loose or damaged wooden planks that may shift underfoot.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven wooden planks on the walkway, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A small gap between the wooden walkway and the adjacent surface, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven wooden planks on the walkway, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The edge of the wooden walkway is close to a drop-off, which could be a tripping hazard.",
+      "risk_level": "high"
+    }
+  ]
+}

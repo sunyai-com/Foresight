@@ -1,0 +1,27 @@
+{
+  "video_id": 8126718,
+  "video_title": "Three stylish men walking on a city sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8126718_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person on a scooter is standing on the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement or a change in texture on the sidewalk near the scooter.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person on a scooter is present on the sidewalk, potentially moving unpredictably.",
+      "risk_level": "high"
+    }
+  ]
+}

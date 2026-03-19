@@ -1,0 +1,33 @@
+{
+  "video_id": 5434539,
+  "video_title": "a person walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5434539_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is standing at the edge of a crosswalk, which may be a potential hazard if a vehicle approaches while they are preparing to cross.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "The pavement appears wet, which could make it slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is stepping onto a cracked section of the pavement, which could be uneven or unstable.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The crosswalk lines are faded and cracked, which may make it difficult for a low vision person to detect the boundary of the crosswalk.",
+      "risk_level": "middle"
+    }
+  ]
+}

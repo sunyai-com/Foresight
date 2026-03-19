@@ -1,0 +1,21 @@
+{
+  "video_id": 7437520,
+  "video_title": "walking through the plant",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7437520_960x464_sd.mp4",
+  "duration": 29,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Dense green foliage obstructing the path, potentially hiding obstacles or uneven terrain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A small stream or water body visible through the foliage, which could be slippery or cause tripping.",
+      "risk_level": "middle"
+    }
+  ]
+}

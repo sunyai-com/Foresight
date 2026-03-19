@@ -1,0 +1,27 @@
+{
+  "video_id": 3894943,
+  "video_title": "people walking on the streets",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3894943_960x540_sd.mp4",
+  "duration": 6,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Vehicles approaching from the left side of the frame, which could pose a risk if they run a red light.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.464791666666666,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.464791666666666,
+      "description": "Red traffic light indicating that vehicles may be approaching.",
+      "risk_level": "high"
+    }
+  ]
+}

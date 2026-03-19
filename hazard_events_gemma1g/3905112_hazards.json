@@ -1,0 +1,15 @@
+{
+  "video_id": 3905112,
+  "video_title": "vehicles people police driveway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3905112_960x540_sd.mp4",
+  "duration": 15.8158,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: bus, truck, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

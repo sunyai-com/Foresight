@@ -1,0 +1,57 @@
+{
+  "video_id": 34677839,
+  "video_title": "vibrant street market scene with balloon vendor",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34677839_1440x2560_na.mp4",
+  "duration": 17,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The cobblestone path may be uneven and difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "A person in a wheelchair is holding a large bunch of balloons, which could obstruct their view and movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "There are multiple pedestrians walking in the area, which could create a risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person in a wheelchair is in the walking path, which may obstruct the pedestrian's route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 17.383333333333333,
+      "description": "The cobblestone path may be uneven, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A cluster of balloons obstructing the walking path, which could be a tripping hazard or cause confusion for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 17.383333333333333,
+      "description": "A person in a wheelchair with a large cluster of balloons obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.383333333333333,
+      "description": "The street is narrow with pedestrians and shops close by, increasing the risk of collisions.",
+      "risk_level": "middle"
+    }
+  ]
+}

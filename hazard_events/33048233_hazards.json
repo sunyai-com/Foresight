@@ -1,0 +1,21 @@
+{
+  "video_id": 33048233,
+  "video_title": "cozy lisbon restaurant entrance at night",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33048233_1440x2560_na.mp4",
+  "duration": 8,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Tables and chairs in the walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    }
+  ]
+}

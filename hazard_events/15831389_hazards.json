@@ -1,0 +1,69 @@
+{
+  "video_id": 15831389,
+  "video_title": "driving on a highway in islamabad pakistan",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/15831389_540x960_sd.mp4",
+  "duration": 15,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Road markings and signs ahead, which may be difficult to see for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles approaching from the opposite direction in the adjacent lane.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The road markings and traffic lights are visible, but a low vision person may have difficulty discerning changes in traffic signals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The curb on the right side of the road may be difficult to detect, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The road has a slight curve ahead, which may require attention to avoid veering off course.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Vehicles parked on the left side of the road may obstruct the view of oncoming traffic or pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Road markings and signs may be difficult to see, requiring extra attention.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.68,
+      "description": "Approaching vehicles at the intersection",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.68,
+      "description": "Red stop sign indicating need to stop",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.68,
+      "description": "Uneven pavement with visible patches",
+      "risk_level": "middle"
+    }
+  ]
+}

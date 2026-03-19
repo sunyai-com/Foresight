@@ -1,0 +1,309 @@
+{
+  "video_id": 4483546,
+  "video_title": "point of view shot of a car driving down a street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4483546_960x540_sd.mp4",
+  "duration": 39,
+  "hazard_count": 50,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A cyclist wearing an orange jacket is riding a bicycle on the left side of the street, close to the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Several parked cars on both sides of the street may obstruct the view of approaching vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with patches of snow and slush on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A white van parked on the right side of the street, potentially obstructing the view of pedestrians crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A silver car parked on the left side of the street, close to the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A blue car approaching from the opposite direction, which could pose a risk if not yielding.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red mailbox on the right side of the sidewalk, which could be an obstacle for low vision pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A trash can on the right side of the sidewalk, which could be an obstacle for low vision pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A silver car is parked on the left side of the street, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians crossing the street ahead, requiring attention to avoid collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A bus stop with a glass enclosure on the right side of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles approaching from the opposite direction, including a blue car and a white SUV.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing the street on the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with visible patches and potholes.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Approaching vehicle in the middle of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Orange traffic cones on the sidewalk indicating potential construction or restricted areas.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrian crossing the street from the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Approaching vehicle on the left side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrians crossing the street ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Intersection ahead with potential for turning vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrian crossing the street on the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles parked on the right side of the street, including a red car.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven pavement with a manhole cover.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A vehicle approaching from the opposite direction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Construction or roadwork ahead in the distance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Curbs and steps at the edges of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles parked along both sides of the street.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Orange traffic cones and construction equipment on the right side of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Pedestrians standing near the right sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "A car is approaching from the opposite direction on the same lane.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Pedestrian crossing the street on the left side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "Curbs and planters on the right side of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Vehicles approaching from the opposite direction and parked cars on the side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Vehicles parked on the right side of the street, including a blue car and a motorcycle, which could obstruct the path or pose a risk if they move suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Pedestrians crossing the street ahead, which could pose a risk if they suddenly step into the path of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Vehicles approaching from the opposite direction and parked cars on the side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Curbs and potential uneven sidewalk edges.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 32.0,
+      "description": "Pedestrian crossing signs and signals ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Vehicles approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Curbs and sidewalk edges on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Vehicles approaching from the opposite direction, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Puddles on the sidewalk, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Construction cones and barriers on the sidewalk, which could obstruct the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Vehicles approaching from the left side of the road, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Uneven pavement and potential tripping hazards on the sidewalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "Construction cones and barriers on the right side of the sidewalk, indicating possible construction work.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Pedestrian crossing the street from the left side, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 39.172466666666665,
+      "description": "Vehicles stopped at the intersection ahead, including a black car directly in front of the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.172466666666665,
+      "description": "A red fire hydrant on the sidewalk to the right, which could be an obstacle if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.172466666666665,
+      "description": "A street sign indicating a one-way street, important for navigation.",
+      "risk_level": "low"
+    }
+  ]
+}

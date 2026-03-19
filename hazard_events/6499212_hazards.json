@@ -1,0 +1,39 @@
+{
+  "video_id": 6499212,
+  "video_title": "person walking in snowy pathway surrounded by trees",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6499212_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven and potentially slippery snow-covered ground, increasing the risk of slipping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Snow-covered path with low visibility due to fog, which can make it difficult to see obstacles or changes in the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Tall, snow-laden trees close to the path, which could obscure visibility of approaching vehicles or pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Tall, snow-laden trees close to the path, which could pose a risk if a person stumbles or if branches fall.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Snow-covered path with low visibility due to falling snow.",
+      "risk_level": "middle"
+    }
+  ]
+}

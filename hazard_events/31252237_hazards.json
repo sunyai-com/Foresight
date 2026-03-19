@@ -1,0 +1,15 @@
+{
+  "video_id": 31252237,
+  "video_title": "couple walking through urban street scene",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/31252237_1440x2560_na.mp4",
+  "duration": 14,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Two people are standing in the middle of the path, potentially blocking the way.",
+      "risk_level": "high"
+    }
+  ]
+}

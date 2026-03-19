@@ -1,0 +1,27 @@
+{
+  "video_id": 34762061,
+  "video_title": "vibrant street life in ankara market",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34762061_1920x1080_na.mp4",
+  "duration": 23.266666666666666,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 23.266666666666666,
+      "description": "High-risk objects detected: person on scooter, person on bicycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.266666666666666,
+      "description": "Obstacles in path: garbage bin, hydrant, trash can, person, sign",
+      "risk_level": "middle"
+    }
+  ]
+}

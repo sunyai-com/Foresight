@@ -1,0 +1,39 @@
+{
+  "video_id": 34742120,
+  "video_title": "busy street scene with pedestrians in urban area",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34742120_1920x1080_na.mp4",
+  "duration": 5,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with visible manhole covers.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians walking in various directions, including a person with a dog.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Man looking at his phone, could be a distraction for himself or others.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.071733333333333,
+      "description": "Man using a phone, may not be fully aware of surroundings.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.071733333333333,
+      "description": "A person with a suitcase walking on the right side, which could obstruct the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

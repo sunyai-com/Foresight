@@ -1,0 +1,63 @@
+{
+  "video_id": 20237398,
+  "video_title": "alking girl",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/20237398_960x540_sd.mp4",
+  "duration": 15,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person in a red jacket is partially visible and may move suddenly into the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Crowded pedestrian area with people standing and walking in various directions, which may obstruct the path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A person in a blue jacket is talking on the phone, which may distract them and increase the risk of not noticing surroundings.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person wearing a face mask and dark clothing is walking close to the pedestrian, which could lead to accidental collisions if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A person in a wheelchair is seated on the sidewalk, which may require navigating around them carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "A silver car is parked close to the walking path, potentially obstructing movement and requiring caution when passing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Several pedestrians are walking in the area, which may cause distractions or require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.015,
+      "description": "A motorcycle is parked on the sidewalk, which could be a tripping hazard or obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.015,
+      "description": "A silver car parked close to the sidewalk, which could pose a risk if a driver opens the door suddenly.",
+      "risk_level": "middle"
+    }
+  ]
+}

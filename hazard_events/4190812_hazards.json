@@ -1,0 +1,51 @@
+{
+  "video_id": 4190812,
+  "video_title": "a pov shot walking in the forest",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4190812_960x540_sd.mp4",
+  "duration": 12,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven ground with tree roots and fallen branches.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Narrow path between trees, potentially obstructing vision.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven ground with tree roots and small obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven and potentially tripping terrain with tree roots and uneven ground.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Narrow path between trees, which may be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven ground with tree roots and fallen branches.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Narrow path between trees, potentially obstructing movement.",
+      "risk_level": "middle"
+    }
+  ]
+}

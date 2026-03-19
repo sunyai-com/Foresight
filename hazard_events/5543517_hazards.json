@@ -1,0 +1,21 @@
+{
+  "video_id": 5543517,
+  "video_title": "high angle shot of a person walking outdoors",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5543517_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven ground covered with fallen leaves, which can be slippery and difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Potential for tripping over small branches or twigs hidden under the leaves.",
+      "risk_level": "middle"
+    }
+  ]
+}

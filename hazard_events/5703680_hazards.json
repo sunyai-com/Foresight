@@ -1,0 +1,33 @@
+{
+  "video_id": 5703680,
+  "video_title": "wooden door of a building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5703680_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person walking in the distance on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement with manhole covers.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.2,
+      "description": "Two people walking ahead in the path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.2,
+      "description": "Manhole cover on the sidewalk, could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

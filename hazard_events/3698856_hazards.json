@@ -1,0 +1,33 @@
+{
+  "video_id": 3698856,
+  "video_title": "a bus ride in london",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3698856_960x540_sd.mp4",
+  "duration": 16,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with raised areas near the bollards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Pedestrians walking in the path, which could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 15.982633333333334,
+      "description": "Bollards along the sidewalk that could impede navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 15.982633333333334,
+      "description": "Pedestrian crossing the path",
+      "risk_level": "middle"
+    }
+  ]
+}

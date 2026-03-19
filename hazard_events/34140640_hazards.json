@@ -1,0 +1,27 @@
+{
+  "video_id": 34140640,
+  "video_title": "pov walking over rustic wooden bridge",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34140640_1440x2560_na.mp4",
+  "duration": 7,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The bridge is narrow and has no handrails on both sides, increasing the risk of falling.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 7.433333333333334,
+      "description": "The wooden bridge has uneven and missing planks, which could cause tripping or falling.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 7.433333333333334,
+      "description": "The bridge spans over a body of water with rocks, which could be dangerous if someone falls through.",
+      "risk_level": "high"
+    }
+  ]
+}

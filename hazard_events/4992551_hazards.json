@@ -1,0 +1,39 @@
+{
+  "video_id": 4992551,
+  "video_title": "person crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4992551_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing with a person walking across, and vehicles parked on the side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is crossing the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pigeons on the crosswalk, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.4084,
+      "description": "A pedestrian crossing with potential vehicle traffic approaching from the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.4084,
+      "description": "Vehicles parked on the right side of the street, which could obstruct the view or path of oncoming traffic.",
+      "risk_level": "middle"
+    }
+  ]
+}

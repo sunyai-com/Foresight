@@ -1,0 +1,63 @@
+{
+  "video_id": 5330909,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5330909_960x540_sd.mp4",
+  "duration": 14,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking in both directions may create a risk of collision, requiring attention to movement and spacing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Large cylindrical bollards with yellow bands are present on the right side of the path, which could obstruct the walking path or require careful navigation around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A cyclist is visible in the background, which could pose a risk if they move into the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A red double-decker bus is visible in the background, indicating potential vehicle traffic nearby that could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The path is narrow with pedestrians and a cyclist, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A cyclist is riding on the path, potentially obstructing the pedestrian's way.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.2142,
+      "description": "A red double-decker bus is approaching in the background, which could pose a risk if it were to pull over or stop unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.2142,
+      "description": "Large cylindrical bollards with yellow bands on the right side of the path, which could obstruct movement or require careful navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 14.2142,
+      "description": "A pedestrian pathway with a slight slope, which could be challenging for low vision individuals to navigate safely.",
+      "risk_level": "low"
+    }
+  ]
+}

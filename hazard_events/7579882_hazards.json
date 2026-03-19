@@ -1,0 +1,93 @@
+{
+  "video_id": 7579882,
+  "video_title": "person going down the stairs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7579882_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 14,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person is standing on the sidewalk near the stairs, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle is parked on the street, and there may be moving traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A staircase with no handrail on one side, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A person is walking on the sidewalk in the background, potentially moving into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A set of stairs leading up to a building entrance, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A parked car on the street, which could pose a risk if a vehicle were to move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A trash bin near the stairs, which could be an obstacle in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A pedestrian walking towards the camera in the distance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A parked car on the left side of the sidewalk, which could obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A staircase with a railing on the right side, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black bag is lying on the sidewalk near the curb, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The sidewalk is narrow with a railing on one side and parked cars on the other, limiting maneuverability.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "The presence of parked cars along the street increases the risk of vehicles merging into the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.01,
+      "description": "A curb and steps to the right, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

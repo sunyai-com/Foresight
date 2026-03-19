@@ -1,0 +1,81 @@
+{
+  "video_id": 35614363,
+  "video_title": "adventure walk along narrow water channel",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35614363_1440x2560_na.mp4",
+  "duration": 14,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The edge of the walkway is very close to a water channel with flowing water, which could be slippery and pose a tripping hazard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven and potentially slippery rock surface on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The person is walking on a narrow concrete beam over a flowing water channel. The beam is wet and slippery, and there is a significant drop into the water below.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The flowing water in the channel could be deep and fast-moving, posing a drowning risk if someone falls in.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The concrete edges of the channel are uneven and could be difficult to navigate, especially for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Narrow path with limited space for maneuvering, increasing the risk of falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "Stepping stones in a flowing stream that require precise foot placement to avoid slipping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "Uneven and potentially slippery surface due to flowing water.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Water flowing in the channel beside the path",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.45,
+      "description": "Uneven stone pathway with potential tripping risk",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 14.45,
+      "description": "Low stone wall on the left side of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 14.45,
+      "description": "Steep drop-off on the right side of the path",
+      "risk_level": "high"
+    }
+  ]
+}

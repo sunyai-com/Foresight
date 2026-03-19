@@ -1,0 +1,21 @@
+{
+  "video_id": 27357363,
+  "video_title": "Older woman with purple hair walking down a decorated street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27357363_1920x1080_na.mp4",
+  "duration": 42,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The wet pavement may be slippery, increasing the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The curb on the left side of the path may be difficult to see and could pose a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

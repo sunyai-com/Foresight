@@ -1,0 +1,123 @@
+{
+  "video_id": 34762092,
+  "video_title": "vibrant city streets daily life in motion",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34762092_1920x1080_na.mp4",
+  "duration": 24,
+  "hazard_count": 19,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A blue car is parked on the left side of the sidewalk, close to the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A pink signpost on the right side of the sidewalk may obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with different textures and colors, which may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A blue car is visible on the road to the left, which could pose a risk if it moves unexpectedly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with visible shadows and reflections, which may be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Crowded pedestrian area with people walking in various directions, which may obstruct the path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person in a white coat walking close to the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians walking in various directions, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A person with a suitcase walking across the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A yellow vehicle (possibly a taxi) on the road to the left, which could pose a risk if it moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Yellow vehicle approaching from the left, could pose a risk if it turns.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.7,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person in a white jacket and black boots walking on the right side, potentially changing direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person in a black coat and boots walking on the right side, potentially changing direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person in a plaid shirt sitting on a bench, potentially getting up and moving.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A yellow car approaching from the left side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.7,
+      "description": "A no-parking sign near the edge of the sidewalk, indicating potential vehicle movement nearby.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.7,
+      "description": "A street with visible vehicle traffic to the left, requiring caution when crossing.",
+      "risk_level": "high"
+    }
+  ]
+}

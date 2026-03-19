@@ -1,0 +1,69 @@
+{
+  "video_id": 5705008,
+  "video_title": "shopaholic women at crosswalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5705008_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Approaching vehicle on the right side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Slippery, wet crosswalk surface.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A white car is parked on the right side of the crosswalk, potentially obstructing the path or posing a risk if it moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A yellow vehicle is approaching from the left side, which could pose a risk if it moves into the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A white car is approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A white car is parked on the right side of the crosswalk, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian is crossing a zebra crossing, and there is a vehicle visible on the right side of the frame, which could pose a risk if it moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.875,
+      "description": "There is a curb on the left side of the frame, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.875,
+      "description": "A tree branch extending into the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.875,
+      "description": "A potential vehicle or bicycle approaching from the left side of the frame.",
+      "risk_level": "high"
+    }
+  ]
+}

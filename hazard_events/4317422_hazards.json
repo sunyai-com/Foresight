@@ -1,0 +1,321 @@
+{
+  "video_id": 4317422,
+  "video_title": "a time lapse video of a roadway while driving a car",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4317422_960x540_sd.mp4",
+  "duration": 47,
+  "hazard_count": 52,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A white truck is parked on the right side of the road, partially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A stop sign is visible ahead, indicating an intersection where vehicles may be present.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The road curves slightly to the right, requiring attention to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A wet patch on the road ahead could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A construction area with barriers and uneven ground is visible on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A pedestrian crossing signal and traffic lights are ahead, requiring caution.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with patches and potholes",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Construction area with debris and uneven ground",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Stop sign and potential vehicle traffic at intersection",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Traffic lights and vehicles at intersection",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A white vehicle is entering the intersection from the right side, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A black vehicle is approaching from the opposite direction, crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is approaching a crosswalk with traffic lights, requiring caution when crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white vehicle is parked on the right side of the road, close to the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Traffic lights are red, indicating that vehicles may proceed, posing a risk of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white vehicle is approaching from the left side of the road, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The road appears to have a manhole cover, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "The road is relatively empty, but there are potential vehicles turning or crossing, requiring attention.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Yellow car turning left at intersection",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Wet patch on sidewalk near curb",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Vehicles crossing the intersection, including a yellow car, a black SUV, a white truck, and a white sedan.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A white pickup truck approaching from the right side of the intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A white car is approaching from the left side of the frame, crossing the intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A red tow truck is crossing the intersection from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A red pickup truck is turning right at the intersection, which could obstruct the pedestrian's path or cross their line of travel.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Multiple vehicles are present at the intersection, increasing the risk of sudden movements or turning, which could endanger the pedestrian.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The pedestrian is approaching a crosswalk with no visible markings, which may not be clearly visible to drivers, increasing the risk of being overlooked.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The wet patch on the sidewalk could cause slipping, especially for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles crossing the intersection, including a white pickup truck and a black SUV.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A white sedan approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A white sedan crossing the intersection from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A white sedan crossing the intersection from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A silver sedan crossing the intersection from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A silver sedan crossing the intersection from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Vehicles crossing the intersection, including a white van and a red car, which pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A pedestrian walking across the street, which requires attention to avoid accidents.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Uneven pavement and a curb near the edge of the sidewalk, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Construction barrels on the right side of the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Vehicle approaching from the opposite direction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Curved road with a sharp turn ahead, potentially causing loss of control if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Road sign indicating a curve ahead, requiring attention to speed and steering.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Approaching an underpass, be cautious of low clearance and potential obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 40.0,
+      "description": "Road with multiple lanes and traffic, requiring attention to oncoming vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Vehicles parked on the right side of the road, potentially obstructing the path and requiring caution when passing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "Approaching intersection with traffic lights and vehicles turning.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "Vehicle merging from the right side into the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "A black SUV is parked on the right side of the road, partially in the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "A white pickup truck is parked on the right side of the road, partially in the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "A yellow road marking indicating a curve ahead, requiring attention to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 46.0,
+      "description": "A train is crossing the road ahead, blocking the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 46.0,
+      "description": "The road surface appears cracked and uneven, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 46.0,
+      "description": "There are industrial buildings and potential construction areas on the right side of the road.",
+      "risk_level": "middle"
+    }
+  ]
+}

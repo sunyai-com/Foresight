@@ -1,0 +1,159 @@
+{
+  "video_id": 12886084,
+  "video_title": "walking down a decorated street in madeira island portugal",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/12886084_960x540_sd.mp4",
+  "duration": 36,
+  "hazard_count": 25,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Narrow path with potential for oncoming pedestrians or cyclists.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Decorative overhead elements may obstruct vision or pose a tripping hazard if touched.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Narrow path with potential for obstacles",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Narrow path with potential for pedestrians or cyclists approaching from the distance",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Outdoor seating and tables on the right side may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 18.0,
+      "description": "Low hanging decorations above the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Narrow path with potential obstacles (e.g., stools, poles)",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Stools and tables near the sidewalk",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "People walking in the distance",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 34.0,
+      "description": "Tables and chairs near the right side of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "People sitting at outdoor tables may be in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 34.0,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 34.0,
+      "description": "People walking in the distance may suddenly move into the path, requiring attention.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Bollards along the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Pedestrians in the distance",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.770066666666665,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.770066666666665,
+      "description": "Outdoor seating and tables on the sidewalk may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.770066666666665,
+      "description": "Decorative fish hanging from the ceiling could potentially dislodge and fall.",
+      "risk_level": "high"
+    }
+  ]
+}

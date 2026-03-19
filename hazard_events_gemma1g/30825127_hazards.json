@@ -1,0 +1,27 @@
+{
+  "video_id": 30825127,
+  "video_title": "bustling street view in urban city setting",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30825127_1080x1920_na.mp4",
+  "duration": 43.38333333333333,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 39.0,
+      "description": "High-risk objects detected: bus, truck, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 39.0,
+      "description": "Minor hazards: dog",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 43.38333333333333,
+      "description": "High-risk objects detected: bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

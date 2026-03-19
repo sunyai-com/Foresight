@@ -1,0 +1,183 @@
+{
+  "video_id": 5402039,
+  "video_title": "person riding a double decker bus",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5402039_960x540_sd.mp4",
+  "duration": 26,
+  "hazard_count": 29,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the right side of the frame, including a black car in the foreground.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, which may obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement and potential tripping hazards near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red double-decker bus approaching from the right side of the frame, potentially obstructing the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A black car stopped at the traffic light, which could start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Crowded pedestrian area with people standing and walking, increasing the risk of collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles, including black cars and red double-decker buses, are present on the road and may pose a risk if they move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A red double-decker bus is parked on the right side of the street, and a pedestrian is crossing in front of it. Vehicles, including black cabs, are moving on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians are walking on both sides of the street, some close to the road where vehicles are present.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A red double-decker bus is parked on the right side of the street, potentially obstructing the path and posing a risk if it starts moving suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians are crossing the street, and a person with a pink bag is walking near the curb, which could pose a tripping hazard or require sudden movement to avoid.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black car is visible in the middle of the street, which could pose a risk if it moves suddenly or if a pedestrian steps into the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The street is busy with multiple vehicles, including buses and cars, which increases the risk of accidents if not navigated carefully.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The presence of construction barriers and vehicles on the right side of the street indicates potential obstacles and changes in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Approaching red double-decker bus at a bus stop.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles parked along the right side of the street, including a white van and black car.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 18.0,
+      "description": "Pedestrians crossing the street near the bus stop.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Red double-decker buses and cars stopped at the bus stop ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement and curb on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Red double-decker buses and other vehicles stopped at the bus stop, posing a risk of vehicles moving unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A red double-decker bus is stopped at the bus stop, occupying the lane and potentially obstructing pedestrian movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Cyclists are present on the sidewalk, which could lead to collisions with pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 24.0,
+      "description": "A bicycle is parked on the sidewalk close to the edge, which could be a tripping hazard or be knocked over by a passing vehicle or pedestrian.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "A line of red double-decker buses and other vehicles are stopped or moving slowly in the street, creating potential traffic congestion and requiring caution when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "Pedestrians are crossing the street, and a person is standing near the edge of the sidewalk, which could pose a risk if not noticed while navigating.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.8258,
+      "description": "A red double-decker bus is stopped in the middle of the street, blocking the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.8258,
+      "description": "A cyclist is riding in the street, potentially moving into the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.8258,
+      "description": "A motorbike is passing close to the bus, which could pose a risk if it veers.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.8258,
+      "description": "Uneven pavement and curb on the sidewalk, which could cause tripping.",
+      "risk_level": "middle"
+    }
+  ]
+}

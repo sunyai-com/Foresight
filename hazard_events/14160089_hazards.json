@@ -1,0 +1,195 @@
+{
+  "video_id": 14160089,
+  "video_title": "walking in a residential area on an autumn day",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14160089_960x540_sd.mp4",
+  "duration": 45,
+  "hazard_count": 31,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A bus is parked on the right side of the road, and vehicles are passing by. Low vision pedestrians should be cautious of moving vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "The sidewalk is covered with fallen leaves, which can be slippery and obstruct vision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A bus is approaching from the opposite direction on the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A silver car is parked on the right side of the road, close to the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A blue car is approaching from the opposite direction on the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Vehicles approaching from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Uneven sidewalk with fallen leaves and debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 45.478766666666665,
+      "description": "Wet road surface, which may be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black SUV is parked on the right side of the road, close to the sidewalk, which could obstruct the view of oncoming traffic or pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Vehicles approaching from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Puddles on the sidewalk, which could cause tripping or slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Fallen leaves on the sidewalk, which could be slippery or obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Puddles on the sidewalk",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Green bollards along the edge of the sidewalk",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Approaching vehicle from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Leaves on the sidewalk may cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "Green bollards on the right side of the path, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "There is a curb at the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "A black car is approaching from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Fallen leaves on the sidewalk can cause tripping hazards.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A yellow school bus is approaching from the right side of the road, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A yellow school bus is parked on the right side of the road, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Fallen leaves on the sidewalk could cause tripping hazards.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.0,
+      "description": "There are green and white bollards on the edge of the sidewalk, which could be obstacles to watch for.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "School bus approaching from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "Leaves on the sidewalk, which can be slippery.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "A school bus is parked on the right side of the road, which may have children nearby or be in the process of loading/unloading.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Leaves on the sidewalk may cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 44.0,
+      "description": "A vehicle is approaching from the distance on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 45.478766666666665,
+      "description": "Leaves on the sidewalk, which can be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 45.478766666666665,
+      "description": "A school bus is approaching from the distance on the road.",
+      "risk_level": "high"
+    }
+  ]
+}

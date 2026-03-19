@@ -1,0 +1,15 @@
+{
+  "video_id": 35056712,
+  "video_title": "busy street in izmir turkey with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35056712_1920x1080_na.mp4",
+  "duration": 7.9245833333333335,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 7.9245833333333335,
+      "description": "High-risk objects detected: car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

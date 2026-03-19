@@ -1,0 +1,93 @@
+{
+  "video_id": 5188850,
+  "video_title": "man walking on the",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5188850_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 14,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing sign indicating potential vehicle traffic",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven sidewalk near the pedestrian crossing",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A man in a white shirt is crossing the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A man in a dark shirt is walking near the building entrance, potentially moving into the pedestrian's path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A manhole cover is visible on the sidewalk near the building entrance, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A pedestrian crossing sign is visible, indicating a crosswalk ahead. Low vision individuals should be cautious of oncoming traffic when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A curb is present at the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrian crossing the street, potentially obstructing the path of a low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A vehicle approaching from the right side of the frame, which could pose a risk if not noticed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A pedestrian crossing the street, potentially obstructing the path of oncoming vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A manhole cover on the street, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.4,
+      "description": "A parked car on the right side of the street, which could be a potential obstacle if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 13.4,
+      "description": "A pedestrian crossing the street without a clear signal or crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 13.4,
+      "description": "A curb on the left side of the frame, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

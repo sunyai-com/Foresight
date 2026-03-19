@@ -1,0 +1,135 @@
+{
+  "video_id": 6093814,
+  "video_title": "a busy street in london",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6093814_960x540_sd.mp4",
+  "duration": 30,
+  "hazard_count": 21,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the right side of the road, including a black taxi and a red vehicle with bright lights.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Wet pavement near the curb, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking on the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles, including a horse-drawn carriage, stopped at a red light on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles, including a red bus, on the road to the right, posing a risk if they move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person sitting on the sidewalk, which might be an obstacle if they stand up or move.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicle with headlights on approaching from the right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The sidewalk is littered with fallen leaves, which could cause tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian path is narrow and crowded with people, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians walking in front of the camera, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles, including a black taxi and a van, stopped or moving slowly on the road adjacent to the sidewalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Wet pavement, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A vehicle with its brake lights on is stopped on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The sidewalk is crowded with pedestrians, which could increase the risk of tripping or being bumped into.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 24.0,
+      "description": "The ground is littered with fallen leaves, which could be slippery or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 24.0,
+      "description": "A vehicle with its brake lights on is stopped at the curb, posing a risk if it moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 29.662966666666666,
+      "description": "Pedestrians are walking close to the edge of the sidewalk, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Vehicles parked along the sidewalk, creating a narrow path for pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Approaching vehicles on the road, which could pose a risk if they move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 29.662966666666666,
+      "description": "Vehicles approaching from the right side of the frame, potentially obstructing the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 29.662966666666666,
+      "description": "Uneven pavement with scattered leaves, which could cause tripping.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "video_id": 3150361,
+  "video_title": "a person walking on the roadside",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3150361_960x506_sd.mp4",
+  "duration": 14,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with scattered leaves, which can cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Leaves on the ground may hide small obstacles or holes.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with scattered leaves and a curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Approaching curb with leaves, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Scattered leaves on the ground, which can be slippery.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with a small curb or step.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with scattered leaves and twigs, which can cause tripping.",
+      "risk_level": "middle"
+    }
+  ]
+}

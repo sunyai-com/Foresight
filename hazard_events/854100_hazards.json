@@ -1,0 +1,87 @@
+{
+  "video_id": 854100,
+  "video_title": "people walking by on a sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/854100_960x540_sd.mp4",
+  "duration": 16,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles, including a black SUV and a gray car, approaching or passing by.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 15.72,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A black SUV is crossing the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A black car is crossing the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A fire hydrant is located near the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A yellow taxi is crossing the street, which could pose a risk if not fully visible to a low vision person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A cyclist is entering the crosswalk area, which could be a hazard if not noticed in time.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A cyclist is crossing the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A large truck is approaching from the right, which could pose a risk if it turns or stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A large truck is parked on the street, posing a risk if it starts moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A bollard is present on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.72,
+      "description": "A large truck parked on the side of the road, which could obstruct the view or path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.72,
+      "description": "A fire hydrant on the sidewalk, which could be an obstacle to navigate around.",
+      "risk_level": "low"
+    }
+  ]
+}

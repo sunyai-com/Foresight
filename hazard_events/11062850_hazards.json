@@ -1,0 +1,57 @@
+{
+  "video_id": 11062850,
+  "video_title": "a wooden bridge in a botanical garden",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11062850_960x540_sd.mp4",
+  "duration": 15,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven stone pathway leading to a wooden ramp with steps.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Dense greenery on both sides of the pathway, which may obstruct visibility.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven stone pathway leading to a wooden bridge with steps.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven stone path leading to a wooden bridge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Low light conditions, which may make it difficult to see obstacles clearly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 14.514499999999998,
+      "description": "Uneven wooden planks on the bridge floor, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Narrow path with metal railings on both sides, which could be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.514499999999998,
+      "description": "Narrow path with close proximity to water on both sides, increasing risk of slipping.",
+      "risk_level": "middle"
+    }
+  ]
+}

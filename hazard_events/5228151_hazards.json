@@ -1,0 +1,189 @@
+{
+  "video_id": 5228151,
+  "video_title": "footage of a bus ride trip",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5228151_960x540_sd.mp4",
+  "duration": 33,
+  "hazard_count": 30,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A trash bin is on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A scooter is parked on the sidewalk near the tree, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person is walking on the sidewalk, which could be a distraction or obstacle.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A tree trunk on the right side of the path, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A stop sign is partially obscured by a tree, which could be missed by a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians and a person with a scooter are present, posing a risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A curb is present at the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles stopped at the traffic light, which may start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Wet or reflective surfaces that could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Vehicles parked along the street, which could pose a risk if maneuvering around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Construction cranes in the background, indicating ongoing construction which may affect the area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement and potential obstacles near the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles parked along the street, which could pose a risk if they start moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians crossing the path, including a person pushing a stroller and a child on a scooter.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "A tree partially obstructing the view, which could be a tripping hazard or obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Closed shop shutters with graffiti could indicate an uneven or unstable surface.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A person is riding a scooter, which could move quickly and pose a collision risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 32.0,
+      "description": "Several people are walking in the area, which could lead to collisions if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven pavement and potential obstacles near storefronts and bus stops.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Red post box and trash bins near the walking path, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Steps or curb height changes at the entrance of shops, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven pavement and potential tripping hazards near the storefronts and tree bases.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 30.0,
+      "description": "Bicycles parked on the sidewalk near the Money Shop, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A black car is parked on the right side of the frame, potentially obstructing the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Uneven pavement with a slight slope near the storefronts.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Pile of bags on the sidewalk near the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Traffic lights and road signs, requiring attention to ensure safe crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 32.0,
+      "description": "Uneven pavement with potential tripping hazards.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Traffic light showing red, indicating vehicles may be stopped but could start moving.",
+      "risk_level": "high"
+    }
+  ]
+}

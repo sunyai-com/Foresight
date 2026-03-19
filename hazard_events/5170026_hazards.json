@@ -1,0 +1,21 @@
+{
+  "video_id": 5170026,
+  "video_title": "back view of couple walking together holding hands",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5170026_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven cobblestone pavement which can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Outdoor café furniture and bollards on the sides of the path which could pose a tripping hazard or require navigating around obstacles.",
+      "risk_level": "middle"
+    }
+  ]
+}

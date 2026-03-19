@@ -1,0 +1,15 @@
+{
+  "video_id": 32840879,
+  "video_title": "busy urban street crosswalk during daytime",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32840879_1080x1920_na.mp4",
+  "duration": 25.966666666666665,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 25.966666666666665,
+      "description": "High-risk objects detected: person on scooter, motorcycle, truck, car, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

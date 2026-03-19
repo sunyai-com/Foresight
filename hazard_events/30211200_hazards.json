@@ -1,0 +1,51 @@
+{
+  "video_id": 30211200,
+  "video_title": "pedestrian walking in urban cityscape during day",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30211200_1920x1080_na.mp4",
+  "duration": 7,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with raised sections near benches and tables.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Benches and tables along the walking path could obstruct movement or be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians walking in the path may cause sudden stops or changes in direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The crosswalk markings on the ground may be confusing or difficult to see for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.0,
+      "description": "Uneven pavement with shadows, which can be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.0,
+      "description": "A person walking in the path, which could require the pedestrian to adjust their route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.0,
+      "description": "A raised planter with plants, which could be an obstacle if not noticed.",
+      "risk_level": "middle"
+    }
+  ]
+}

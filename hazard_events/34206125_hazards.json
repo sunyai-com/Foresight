@@ -1,0 +1,63 @@
+{
+  "video_id": 34206125,
+  "video_title": "man in red hat walks down urban alleyway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34206125_1920x1080_na.mp4",
+  "duration": 15,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Metal bollards are present on the left side of the walking path, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 15.8158,
+      "description": "A white van is parked on the right side of the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A white van parked on the right side of the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A black bench on the left side of the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person is walking ahead on the same path, which could require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A metal barrier is present on the left side of the path, which could be a tripping hazard or obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement with a noticeable crack and raised section.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person walking ahead, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.8158,
+      "description": "Uneven pavement with a noticeable crack and a metal plate protruding.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 34206131,
+  "video_title": "urban street fashion walk with dynamic movement",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34206131_1920x1080_na.mp4",
+  "duration": 37.8,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 36.0,
+      "time_end": 37.8,
+      "description": "close proximity of moving objects",
+      "risk_level": "high"
+    }
+  ]
+}

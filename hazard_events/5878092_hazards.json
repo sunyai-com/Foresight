@@ -1,0 +1,99 @@
+{
+  "video_id": 5878092,
+  "video_title": "point of view of a person riding a bus",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5878092_960x540_sd.mp4",
+  "duration": 23,
+  "hazard_count": 15,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian signal is red, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A green electrical box is located near the pedestrian path, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The street appears to be under construction with potential uneven surfaces or debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Green waste bin in the middle of the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Red traffic light indicating vehicles may proceed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A curb is present at the edge of the sidewalk, which could be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A bus stop bench is in the walking path, which could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A green waste bin is on the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Steps leading up to some buildings",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement near the curb",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A tree with string lights is partially obstructing the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The sidewalk appears uneven and may have small obstacles like curbs or steps not clearly visible.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A tree with a narrow trunk is located close to the walking path, potentially obstructing movement or visibility.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Storefronts with glass doors and windows may reflect light, creating glare that could be disorienting.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The presence of closed shutters on some storefronts may indicate uneven or altered pathways.",
+      "risk_level": "middle"
+    }
+  ]
+}

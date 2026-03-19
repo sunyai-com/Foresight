@@ -1,0 +1,51 @@
+{
+  "video_id": 5155124,
+  "video_title": "skateboarders crossing a road by walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5155124_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A purple vehicle is parked near the crosswalk, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Manhole covers on the crosswalk could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Two people standing in the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person with a skateboard is crossing the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A food cart is parked on the sidewalk, which could obstruct the path or be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.5085,
+      "description": "A person is carrying a skateboard, which could be dropped or obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.5085,
+      "description": "A vehicle (purple car) is visible in the background, posing a potential traffic hazard.",
+      "risk_level": "high"
+    }
+  ]
+}

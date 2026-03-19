@@ -1,0 +1,21 @@
+{
+  "video_id": 5601810,
+  "video_title": "video of people walking on the streets",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5601810_960x540_sd.mp4",
+  "duration": 24.5245,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: bus, truck, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 19.0,
+      "description": "High-risk objects detected: bus, truck, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

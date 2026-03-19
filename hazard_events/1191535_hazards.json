@@ -1,0 +1,57 @@
+{
+  "video_id": 1191535,
+  "video_title": "people walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/1191535_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A stroller being pushed by a person, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with raised tiles and a manhole cover.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the path, including a person pushing a stroller.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with a small step or curb near the edge of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with a manhole cover, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A person with a suitcase walking in the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.92,
+      "description": "A group of people, including children, are gathered near the entrance of a store, which could cause sudden movements or block the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.92,
+      "description": "A group of pedestrians, including a person with a suitcase, is walking in the same direction on the sidewalk.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "video_id": 25747096,
+  "video_title": "a car is parked in front of a traffic light",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/25747096_1920x1080_na.mp4",
+  "duration": 19,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A black car is stopped at the crosswalk, and pedestrians are crossing in front of it. The car may start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with raised crosswalk lines, which may be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Bollards with black and white stripes along the crosswalk, which could be obstacles to watch for.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians wearing bright clothing may be difficult to see if they move quickly or blend in with surroundings.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "A black car is stopped at the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with raised curbs near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians are crossing the street, which may create confusion or delay.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrians are crossing the street, which may require attention to avoid collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A black car is parked on the side of the road, potentially obstructing the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A blue car is approaching from the right, which could pose a risk if it moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians standing near the vehicles, which could move or step into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.2,
+      "description": "Vehicles stopped at the intersection, including a black SUV and a blue van, which could obstruct the pedestrian's path or start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.2,
+      "description": "Pedestrians standing near the crosswalk, which may obstruct the view or path.",
+      "risk_level": "middle"
+    }
+  ]
+}

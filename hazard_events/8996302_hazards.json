@@ -1,0 +1,75 @@
+{
+  "video_id": 8996302,
+  "video_title": "A person walking along a tree-lined sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8996302_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A vehicle is approaching from the left side of the road, which could pose a risk if it turns or stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "The sidewalk is uneven with some patches and possible small obstacles near the wall.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A narrow path with a brick wall on one side and a road with moving vehicles on the other.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Approaching intersection with no visible crosswalk signal or pedestrian crossing sign.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven sidewalk with a curb ramp approaching the intersection.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Stop sign ahead indicating a stop is required before crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Speed limit sign indicating a 50 mph speed limit, suggesting potential for fast-moving vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "School crossing sign ahead, indicating potential for children crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.166666666666666,
+      "description": "Uneven sidewalk with a manhole cover, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.166666666666666,
+      "description": "Pedestrian crossing sign indicating a potential crossing area ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.166666666666666,
+      "description": "Bicycle crossing sign indicating potential cyclists ahead.",
+      "risk_level": "middle"
+    }
+  ]
+}

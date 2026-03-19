@@ -1,0 +1,63 @@
+{
+  "video_id": 5744486,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5744486_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles approaching the intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement and curb at the edge of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrians crossing the street at a crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A white car is approaching the intersection and may pose a risk if pedestrians cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians are crossing the street, and low vision individuals should be cautious of moving vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement and potential obstacles near the sidewalk, such as tree roots or curbs, could be present.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.551208333333333,
+      "description": "A white car is crossing the intersection and may be turning right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.551208333333333,
+      "description": "Pedestrians are crossing the street in multiple directions, which may create confusion or sudden movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.551208333333333,
+      "description": "The traffic light is green for vehicles, indicating that cars may proceed, increasing the risk of vehicle movement.",
+      "risk_level": "middle"
+    }
+  ]
+}

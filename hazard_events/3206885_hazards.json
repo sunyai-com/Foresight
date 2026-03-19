@@ -1,0 +1,63 @@
+{
+  "video_id": 3206885,
+  "video_title": "footage of the street with people passing by",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3206885_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Wet pavement reflecting light, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Street lights and poles along the path that could be tripping hazards.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A cyclist approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Wet pavement, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Street with visible traffic and potential for vehicles, requiring caution when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The presence of a large building with reflective glass windows, which may create visual confusion or reflections that are difficult to navigate.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A wet or reflective surface on the sidewalk, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A lamppost on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

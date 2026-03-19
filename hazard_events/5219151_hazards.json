@@ -1,0 +1,57 @@
+{
+  "video_id": 5219151,
+  "video_title": "A couple crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5219151_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing signal indicating it is not safe to cross yet.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Approaching vehicle from the right side, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian crossing signal is visible, but the pedestrian should be cautious as the signal may change, and they need to be aware of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "White bollards are present along the pedestrian path, which could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian crossing area is marked, but the uneven surface and presence of bollards could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "A pedestrian crossing signal is visible, indicating that it is safe to cross. However, the presence of traffic cones and bollards along the crossing area could pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Two pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.110100000000001,
+      "description": "Approaching vehicle from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    }
+  ]
+}

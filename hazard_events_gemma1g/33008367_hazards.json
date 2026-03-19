@@ -1,0 +1,105 @@
+{
+  "video_id": 33008367,
+  "video_title": "vibrant stockholm street with historical architecture",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33008367_1080x1920_na.mp4",
+  "duration": 15.76,
+  "hazard_count": 16,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Minor hazards: bird",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "Minor hazards: bird",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Minor hazards: bird",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "Minor hazards: bird",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "Minor hazards: bird",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "Minor hazards: bird",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "Minor hazards: bird",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.76,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.76,
+      "description": "Minor hazards: bird",
+      "risk_level": "low"
+    }
+  ]
+}

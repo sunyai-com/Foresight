@@ -1,0 +1,15 @@
+{
+  "video_id": 34677839,
+  "video_title": "vibrant street market scene with balloon vendor",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34677839_1440x2560_na.mp4",
+  "duration": 17.383333333333333,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "High-risk objects detected: bicycle, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

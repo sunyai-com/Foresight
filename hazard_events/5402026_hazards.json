@@ -1,0 +1,81 @@
+{
+  "video_id": 5402026,
+  "video_title": "people walking on sidewalks",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5402026_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the right side of the frame, including a white car and a black car, which could pose a risk if pedestrians step into the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street in the background, which could create a risk of collision if not observed carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The traffic light is green, indicating that vehicles may proceed, requiring pedestrians to be cautious when crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles crossing the intersection, including a black car and a silver car.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Pedestrians crossing the street, which may obstruct the path or be in the walking area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles crossing the intersection, including cars and a bus.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking on the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicles crossing the intersection, including a black car approaching from the right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians are crossing the street, some may be in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A cyclist is present on the right side of the frame, near the edge of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.344666666666667,
+      "description": "Pedestrian crossing the street with a bag, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.344666666666667,
+      "description": "Vehicles approaching the intersection, including a black car and a cyclist.",
+      "risk_level": "high"
+    }
+  ]
+}

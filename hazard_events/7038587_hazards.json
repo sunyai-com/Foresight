@@ -1,0 +1,45 @@
+{
+  "video_id": 7038587,
+  "video_title": "a woman in silk dress walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7038587_960x464_sd.mp4",
+  "duration": 40,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Potential for hidden holes or dips in the pavement not easily visible.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 24.0,
+      "description": "Uneven and rough textured pavement that could cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Deep cracks in the pavement that could cause tripping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 36.0,
+      "description": "Uneven pavement with patches of dirt and debris",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 38.0,
+      "description": "Loose or unstable surface material near the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Loose sand, which can shift underfoot and increase the risk of slipping.",
+      "risk_level": "middle"
+    }
+  ]
+}

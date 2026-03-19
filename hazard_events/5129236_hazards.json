@@ -1,0 +1,273 @@
+{
+  "video_id": 5129236,
+  "video_title": "time lapse video of people walking on sidewalks",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5129236_960x540_sd.mp4",
+  "duration": 35,
+  "hazard_count": 44,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Approaching vehicles from the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, which may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven sidewalk with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing with moving vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Narrow path with pedestrians and cyclists nearby.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A cyclist is riding on the sidewalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians walking on the sidewalk, which may cause tripping or collision if not noticed.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A car is parked close to the sidewalk, reducing the available walking space.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Approaching vehicle from the right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Pedestrian crossing the street ahead",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement near the curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Steps at the corner of the sidewalk",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicle approaching from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement with a manhole cover",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A cyclist is approaching from the right side of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A red fire hydrant is on the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A cyclist is riding on the sidewalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians walking on the sidewalk, which may require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Planters on the sidewalk, which could be obstacles to watch for.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A vehicle approaching from the left side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A curb on the right side of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 24.0,
+      "description": "A pedestrian crossing the street ahead in the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person walking in the same direction on the sidewalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A group of people is walking in the pedestrian's path ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A pile of bags or items is on the sidewalk ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Approaching vehicle on the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven pavement with a curb",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A cyclist is riding on the street near the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A person is walking in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A person is walking on the sidewalk, which could require the pedestrian to navigate around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Pedestrians and cyclists crossing the street ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Vehicles approaching from the right side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Uneven or raised curb at the edge of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Intersection with traffic lights, requiring caution when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A black car is turning right at the intersection, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A cyclist is riding on the sidewalk, which could pose a collision risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A white van is parked on the side of the road, potentially obstructing the path or requiring caution when passing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 32.0,
+      "description": "The sidewalk is narrow with a hedge on one side and parked cars on the other, limiting maneuverability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 34.0,
+      "description": "A pedestrian is crossing the street ahead, which could slow down the walker's progress or require them to stop.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Vehicles parked along the street, including a red car and a white van, which could pose a risk if they move suddenly or if a pedestrian steps off the curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Vehicles on the road",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Uneven sidewalk with a curb",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 34.5345,
+      "description": "Approaching crosswalk with vehicles and pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 34.5345,
+      "description": "Tall grass or hedge on the right side of the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

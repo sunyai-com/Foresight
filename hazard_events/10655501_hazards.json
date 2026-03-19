@@ -1,0 +1,39 @@
+{
+  "video_id": 10655501,
+  "video_title": "man with rod crossing street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/10655501_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles stopped at an intersection, posing a risk if they start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing the street without a clearly marked crosswalk, increasing the risk of being hit by vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing the street without a crosswalk signal visible.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 7.4741333333333335,
+      "description": "Vehicles stopped at an intersection, obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.4741333333333335,
+      "description": "The traffic light for pedestrians is red, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    }
+  ]
+}

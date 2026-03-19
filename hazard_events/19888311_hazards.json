@@ -1,0 +1,99 @@
+{
+  "video_id": 19888311,
+  "video_title": "a man driving a bus with a gold statue on the dashboard",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19888311_960x540_sd.mp4",
+  "duration": 19,
+  "hazard_count": 15,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A large truck is directly ahead in the same lane, which could obstruct the view of approaching vehicles or require sudden braking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Construction barriers on the right side of the road may indicate potential road work or lane changes, requiring attention.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles approaching from the opposite direction, including a large truck on the left side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles and motorcycles on the right side of the road, including a silver car and a motorcycle.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Narrow path for pedestrians on the right side, separated by a red and white striped barrier.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles and motorcycles approaching from the opposite direction on a busy road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Vehicles and motorcycles on the right side of the road, potential for sudden movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Approaching vehicles, including motorcycles and cars, on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles ahead in the same lane, which could slow down or stop suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Motorcycles and scooters on the right side of the road, potentially crossing into the vehicle's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A vehicle approaching from the opposite direction in the center of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Motorcycles on the right side of the road, potentially crossing into the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Vehicles ahead in the same lane, which could stop suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.7197,
+      "description": "Vehicles and motorcycles approaching from the front and side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.7197,
+      "description": "Red and white striped barrier on the right side of the road.",
+      "risk_level": "middle"
+    }
+  ]
+}

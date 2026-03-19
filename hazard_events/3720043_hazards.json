@@ -1,0 +1,39 @@
+{
+  "video_id": 3720043,
+  "video_title": "u s bank stadium in minneapolis",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3720043_960x540_sd.mp4",
+  "duration": 28,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Snow piles on the left side of the path, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Narrow path with potential for oncoming pedestrians or cyclists.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with patches of snow and ice.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven transition between the paved path and the snow-covered area could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The curb on the right side of the path may be difficult to see and could pose a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

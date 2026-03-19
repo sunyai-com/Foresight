@@ -1,0 +1,39 @@
+{
+  "video_id": 3987787,
+  "video_title": "person walking on a paved pathway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3987787_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Large rock on the right side of the path, could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 7.0,
+      "description": "Uneven and rocky dirt path with loose stones and gravel.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Edge of a raised curb or step on the right side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Narrow path bordered by a stone wall on one side, increasing the risk of collision if veering off course.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.0,
+      "description": "Steep drop-off to the right side of the path, which could be dangerous if not noticed.",
+      "risk_level": "high"
+    }
+  ]
+}

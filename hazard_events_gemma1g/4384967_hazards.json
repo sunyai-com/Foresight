@@ -1,0 +1,27 @@
+{
+  "video_id": 4384967,
+  "video_title": "people street walking outdoors",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4384967_960x540_sd.mp4",
+  "duration": 7.3406666666666665,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: car, bicycle, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.3406666666666665,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.3406666666666665,
+      "description": "Obstacles in path: person, trash can",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "video_id": 4474264,
+  "video_title": "pov of a person looking outside a window inside the texas house representatives chamber",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4474264_960x540_sd.mp4",
+  "duration": 19,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Low vision walkers should be aware of the open door at the end of the room, as it could be a tripping hazard or lead to an unexpected area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The room has a carpeted floor, which can be slippery, especially if wet or uneven.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The presence of chairs and ropes along the right side of the path could pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The floor near the door has a patterned carpet that may be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The area near the door has a velvet rope barrier that could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "The doorway is narrow and may require careful navigation to avoid tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The area outside the door appears to be a street with potential vehicular traffic, which is an immediate danger.",
+      "risk_level": "high"
+    }
+  ]
+}

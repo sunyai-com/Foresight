@@ -1,0 +1,33 @@
+{
+  "video_id": 3680685,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3680685_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A potential obstacle (possibly a pole or sign) on the left side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A person walking towards the camera on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A curb on the left side of the path, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The sidewalk is bordered by trees and plants, which could obscure obstacles or changes in the path.",
+      "risk_level": "low"
+    }
+  ]
+}

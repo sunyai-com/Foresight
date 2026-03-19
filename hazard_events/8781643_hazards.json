@@ -1,0 +1,51 @@
+{
+  "video_id": 8781643,
+  "video_title": "Man with a white cane walking on a city sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8781643_960x506_sd.mp4",
+  "duration": 16,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Glass building entrance could be a tripping hazard if not careful",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement near the glass building entrance",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is using a cane, indicating potential low vision, and should be cautious of the glass entrance reflecting surroundings, which might obscure obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A man is walking directly in the pedestrian's path, potentially obstructing their way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "The pedestrian is using a white cane, indicating potential low vision. The sidewalk is clear, but the pedestrian should be cautious of the glass wall on the right, as it could reflect light and create visual confusion.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The pedestrian is using a white cane, indicating potential low vision. The sidewalk is clear, but the edge near the glass wall could be a tripping hazard if not careful.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The glass wall on the right could be a tripping hazard if the pedestrian accidentally walks into it, especially if not fully aware of its presence.",
+      "risk_level": "middle"
+    }
+  ]
+}

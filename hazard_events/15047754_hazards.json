@@ -1,0 +1,63 @@
+{
+  "video_id": 15047754,
+  "video_title": "point of view of a person walking in a snow covered city park",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/15047754_960x540_sd.mp4",
+  "duration": 35,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Snow-laden branches overhanging the path, which could fall.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 35.06836666666667,
+      "description": "Snow-covered path with potential for slipping or uneven footing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Low visibility due to snow-covered surroundings and overcast sky.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Snow-laden tree branches could fall, posing a risk of injury.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 30.0,
+      "description": "Snow piled up on the sides of the path, which could obstruct movement or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "Overhanging snow from tree branches, which could fall and obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Low visibility due to overcast weather and snow-covered surroundings.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.0,
+      "description": "Low visibility due to snow-covered surroundings, which may obscure obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 35.06836666666667,
+      "description": "Snow-laden branches overhanging the path, risk of falling snow or branches.",
+      "risk_level": "middle"
+    }
+  ]
+}

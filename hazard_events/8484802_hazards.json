@@ -1,0 +1,27 @@
+{
+  "video_id": 8484802,
+  "video_title": "women wearing active wear walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8484802_540x960_sd.mp4",
+  "duration": 9,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Vehicles are visible in the background, indicating potential traffic that the pedestrian should be cautious of.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is approaching a crosswalk with a person in the middle of the street, which could obstruct their path or require sudden stopping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles parked along the side of the road, which could pose a risk if they start moving.",
+      "risk_level": "middle"
+    }
+  ]
+}

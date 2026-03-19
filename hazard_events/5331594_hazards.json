@@ -1,0 +1,51 @@
+{
+  "video_id": 5331594,
+  "video_title": "people walking ok the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5331594_960x540_sd.mp4",
+  "duration": 12,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians walking in the path, including a person with a cane.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A curb or step at the edge of the sidewalk on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians walking in the path, including a person in a dark jacket and blue jeans holding a drink, and another person in a blue jacket and patterned skirt.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with visible gaps and raised edges.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with raised edges near the wall",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.778433333333334,
+      "description": "Pedestrians walking in the path, potential for collision",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.778433333333334,
+      "description": "Bollards and construction barriers ahead, which may require navigating around.",
+      "risk_level": "middle"
+    }
+  ]
+}

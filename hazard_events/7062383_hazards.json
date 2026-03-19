@@ -1,0 +1,39 @@
+{
+  "video_id": 7062383,
+  "video_title": "a person walking in the streets",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7062383_960x540_sd.mp4",
+  "duration": 6,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles are parked along the street, and there is potential for oncoming traffic or pedestrians crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 5.839166666666666,
+      "description": "The pedestrian is approaching a tactile paving surface, which indicates a potential change in the walking path or an upcoming obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The area is dimly lit, which can make it difficult for a low vision person to see obstacles or changes in the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.839166666666666,
+      "description": "Vehicles are parked along the street, and there is potential for oncoming traffic or vehicles pulling out, posing a risk to pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.839166666666666,
+      "description": "There is a person with a red backpack standing near the edge of the sidewalk close to the street. This person could be a potential obstacle or could move suddenly into the pedestrian's path.",
+      "risk_level": "middle"
+    }
+  ]
+}

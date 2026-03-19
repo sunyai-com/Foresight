@@ -1,0 +1,21 @@
+{
+  "video_id": 5873621,
+  "video_title": "person walking on a rocky pathway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5873621_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 10.0,
+      "time_end": 11.011,
+      "description": "Uneven and rocky terrain with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.011,
+      "description": "Tree roots and rocks on the ground that could cause tripping.",
+      "risk_level": "middle"
+    }
+  ]
+}

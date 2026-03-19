@@ -1,0 +1,117 @@
+{
+  "video_id": 14413746,
+  "video_title": "pedestrians crossing the street in the city of antwerp belgium",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14413746_960x540_sd.mp4",
+  "duration": 16,
+  "hazard_count": 18,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Crowded pedestrian crossing with many people moving in different directions, which can increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Presence of construction cranes and equipment in the background, indicating potential construction-related hazards.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement and potential tripping hazards due to construction materials or debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Wet or reflective surfaces on the pavement, which can cause slipping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Narrow path due to crowd density, increasing the risk of collision.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Cyclists on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A large tree with low-hanging branches could obstruct vision and pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street may not be aware of approaching vehicles, especially when the traffic light is green for pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Bicycles and scooters are visible in the background, which could pose a risk if they move unpredictably.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement or curbs may be present, causing tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A red arrow sign on the ground indicating a direction change or hazard ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrians crossing the street, which may obstruct the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A cyclist is riding a bicycle in the pedestrian area, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven pavement with a curb and a small step, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A red arrow sign on the ground indicating a direction, which might be confusing for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 16.7167,
+      "description": "A bicycle parked on the sidewalk, which could obstruct the walking path or be ridden by someone suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 16.7167,
+      "description": "Pedestrians walking in various directions, which could lead to collisions if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 16.7167,
+      "description": "Low-hanging tree branches that could obstruct vision or be tripping hazards.",
+      "risk_level": "low"
+    }
+  ]
+}

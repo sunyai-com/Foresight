@@ -1,0 +1,39 @@
+{
+  "video_id": 6873433,
+  "video_title": "elderly woman walking on the sidewalk in winter",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6873433_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Puddles of water on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven sidewalk with a small step or crack.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person walking towards the camera on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Snow patches on the sidewalk, which can be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is carrying a green bag, which could be a tripping hazard if not held securely.",
+      "risk_level": "low"
+    }
+  ]
+}

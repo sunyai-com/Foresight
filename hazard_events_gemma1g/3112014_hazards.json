@@ -1,0 +1,15 @@
+{
+  "video_id": 3112014,
+  "video_title": "a man with a briefcase checking the time while walking and answering his phone",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3112014_960x540_sd.mp4",
+  "duration": 11.44,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 10.0,
+      "time_end": 11.44,
+      "description": "The car's proximity and lack of clear space pose a significant collision risk",
+      "risk_level": "high"
+    }
+  ]
+}

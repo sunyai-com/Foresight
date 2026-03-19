@@ -1,0 +1,75 @@
+{
+  "video_id": 6002529,
+  "video_title": "man walking on the sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6002529_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with scattered leaves and debris.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A curb on the left side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A tree trunk on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person with a backpack walking ahead on the sidewalk, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles parked along the street, which could pose a risk if a car were to pull out suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A pedestrian is walking on the sidewalk, and there is a potential for vehicles turning into the street or pedestrians crossing from the other side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "The sidewalk has some leaves and debris, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A pedestrian is walking on the sidewalk, and there is a potential for vehicles turning or parked cars encroaching on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Orange construction barriers are present, indicating possible construction work or road changes ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person is walking ahead on the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Parked cars along the street may pose a risk if a driver opens a door suddenly.",
+      "risk_level": "middle"
+    }
+  ]
+}

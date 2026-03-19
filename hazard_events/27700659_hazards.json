@@ -1,0 +1,153 @@
+{
+  "video_id": 27700659,
+  "video_title": "pedestrians crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27700659_1920x1080_na.mp4",
+  "duration": 30,
+  "hazard_count": 24,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with raised crosswalk lines, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Cyclist in the middle of the crowd, which could lead to unexpected movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 24.0,
+      "description": "White car parked on the right side, which could obstruct the path or be in motion.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 30.0,
+      "description": "Crowded pedestrian area with potential for sudden movements or obstructions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement and potential tripping hazards due to the crowded area.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A cyclist is riding a bicycle in the pedestrian crossing area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "There are multiple people sitting on benches and ledges along the sides of the pedestrian area, which could create blind spots or obstacles.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A cyclist is riding a bicycle on the right side of the frame, potentially moving into the pedestrian crossing area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement and potential obstacles such as curbs and steps in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Wet surfaces could be present, increasing the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Bollards on the left and right sides of the path, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "Uneven pavement with raised crosswalk lines, which may be difficult to detect.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person pushing a stroller is in the walking path, which could obstruct the pedestrian's route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A child running across the street, which could lead to sudden movements and potential accidents.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Narrow path due to many pedestrians, increasing the chance of bumping into others.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Uneven pavement with raised edges and tactile paving, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Presence of street poles and bollards that could be obstacles in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 26.0,
+      "description": "Uneven pavement with raised edges at the crosswalk, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Bicyclist on the left side of the frame, could be entering the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Person in a wheelchair near the center-right, navigating through the crowd, requiring extra caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Street signs indicating no entry for vehicles, but presence of pedestrians and cyclists may cause confusion.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 30.0,
+      "description": "White car parked on the right side, potentially obstructing the view of oncoming traffic or pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "There are people sitting and standing on the sidewalks, which could be obstacles or distractions for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 30.0,
+      "description": "The crosswalk area is crowded with pedestrians, increasing the risk of tripping or being bumped into.",
+      "risk_level": "high"
+    }
+  ]
+}

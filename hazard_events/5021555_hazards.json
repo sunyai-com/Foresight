@@ -1,0 +1,33 @@
+{
+  "video_id": 5021555,
+  "video_title": "people walking on a busy street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5021555_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with a cobblestone section",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Pedestrian crossing the path, potentially obstructing the walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 13.279933333333334,
+      "description": "Uneven pavement with cobblestones and tiles, which can be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.279933333333334,
+      "description": "Pedestrians crossing the path",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 35513025,
+  "video_title": "crowded takeshita street view in tokyo",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35513025_1080x1920_na.mp4",
+  "duration": 6,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 6.766666666666667,
+      "description": "Crowded pedestrian area with potential for sudden movements or obstructions.",
+      "risk_level": "middle"
+    }
+  ]
+}

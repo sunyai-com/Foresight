@@ -1,0 +1,105 @@
+{
+  "video_id": 4728105,
+  "video_title": "a person walking on a bridge over an old building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4728105_960x540_sd.mp4",
+  "duration": 46.4,
+  "hazard_count": 16,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "A raised curb in the center of the walkway presents a tripping hazard, especially with reduced visual cues.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "A person is blocking the center of the walkway, hindering the pedestrian\u2019s movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "A raised curb in the center of the walkway presents a tripping hazard, increasing the risk of falls.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "person standing directly in front of the chair, creating a potential collision",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "uneven paving stones in the center of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "person stepping into the path of the chair, potentially causing a collision",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "person blocking the path ahead",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "loose debris on the bridge surface",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.0,
+      "description": "A raised curb in the center of the walkway presents a tripping hazard, especially with reduced visual cues.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 17.0,
+      "description": "Obstacles in path: person",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.0,
+      "description": "A raised curb in the center of the walkway presents a tripping hazard, especially with reduced visual cues.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.0,
+      "description": "A loose stone or debris on the walkway could cause a stumble or loss of balance",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "pedestrian attempting to cross the path from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 27.0,
+      "description": "person blocking the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 31.0,
+      "description": "A loose gravel or debris on the walkway presents a path hazard, potentially causing a fall",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 46.4,
+      "description": "moving obstacle",
+      "risk_level": "high"
+    }
+  ]
+}

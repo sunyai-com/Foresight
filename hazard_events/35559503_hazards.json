@@ -1,0 +1,63 @@
+{
+  "video_id": 35559503,
+  "video_title": "busy urban street intersection in istanbul",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35559503_1920x1080_na.mp4",
+  "duration": 13,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians standing close to the edge of the crosswalk, potentially obstructing the path for others.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles approaching from the left, including a white van, which may obstruct the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians are crossing the street, which could create a risk of collision if not cautious.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The sidewalk is narrow, and there are people standing close to the edge, which could make it difficult for a low vision person to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles approaching from the right side of the frame, posing a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicles approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles approaching or parked near the crosswalk, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven or wet pavement near the crosswalk, increasing the risk of slipping.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "video_id": 9460768,
+  "video_title": "a man delivering a box of pizza",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/9460768_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is walking near the edge of the sidewalk, close to the curb, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is holding a tray and using a phone, which may distract them from their surroundings.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "There is a small object on the ground near the curb, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The person is approaching a door, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    }
+  ]
+}

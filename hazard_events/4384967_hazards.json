@@ -1,0 +1,69 @@
+{
+  "video_id": 4384967,
+  "video_title": "people street walking outdoors",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4384967_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with raised edges and potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking in the path, requiring caution to avoid collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Outdoor seating area with tables and chairs that could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A stone wall on the left side of the path could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A stroller is present in the path, which could be an obstacle for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A taxi is parked on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A manhole cover is visible on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A narrow path with people standing close to the walking area, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.3406666666666665,
+      "description": "Uneven cobblestone pavement, which could cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.3406666666666665,
+      "description": "Approaching person on a scooter",
+      "risk_level": "high"
+    }
+  ]
+}

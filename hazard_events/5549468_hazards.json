@@ -1,0 +1,57 @@
+{
+  "video_id": 5549468,
+  "video_title": "a person crossing a wooden bridge",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5549468_960x540_sd.mp4",
+  "duration": 40,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Steep incline ahead on the gravel path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.0,
+      "description": "Uneven transition from wooden bridge to gravel path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Narrow wooden bridge with no visible handrails on one side, increasing fall risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Uneven gravel path with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Low wooden fence that could be difficult to detect and may obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 40.0,
+      "description": "Uneven gravel path with a potential drop-off on the right side, bordered by a wooden fence.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 40.46666666666667,
+      "description": "Steep rocky slope on the right side of the path, which could be a tripping hazard or lead to a fall.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 40.46666666666667,
+      "description": "Uneven and loose gravel path with potential for slipping.",
+      "risk_level": "middle"
+    }
+  ]
+}

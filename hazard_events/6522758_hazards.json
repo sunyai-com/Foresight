@@ -1,0 +1,45 @@
+{
+  "video_id": 6522758,
+  "video_title": "a woman walking out the shop",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6522758_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Narrow pathway with a steep drop-off to the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Numerous items (hats, bags, souvenirs) displayed close to the walking path, which could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 11.333333333333334,
+      "description": "Uneven cobblestone pavement with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A person standing near the path who may obstruct the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Narrow pathway with a wall on one side, limiting maneuverability",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.333333333333334,
+      "description": "Narrow pathway with a steep drop-off to the right.",
+      "risk_level": "high"
+    }
+  ]
+}

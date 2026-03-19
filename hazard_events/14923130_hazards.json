@@ -1,0 +1,159 @@
+{
+  "video_id": 14923130,
+  "video_title": "a moving cars on the road between buildings",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14923130_960x540_sd.mp4",
+  "duration": 24,
+  "hazard_count": 25,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A white car is crossing the crosswalk from right to left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A red and white bus is stopped at the intersection, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red and white bus is turning left at the intersection, potentially obstructing the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A silver car is crossing the intersection, which could pose a risk if pedestrians are not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian crossing is in the immediate path, and caution is needed as vehicles may not stop fully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles crossing the intersection, including a car directly in front of the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing from the left side of the frame may be entering the crosswalk unexpectedly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles crossing the intersection, including a black car and a white car, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street, which may obstruct the path or be at risk themselves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A cyclist entering the intersection, which could pose a risk if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Vehicles approaching and crossing the intersection, including a cyclist.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Pedestrian crossing the street from the left side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles crossing the intersection, including cars and a van.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A white van is crossing the intersection, potentially obstructing the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A white van is stopped at the intersection, and vehicles are approaching from the right side of the frame. The traffic light is red, but pedestrians should be cautious as vehicles may start moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrian crossing in front of the person. Care should be taken when crossing as vehicles may be turning or moving through the intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A white car is approaching the crosswalk from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Uneven pavement with a patterned section near the crosswalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Pedestrians are crossing the street from the right side of the frame, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "A cyclist approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A blue car is approaching from the right side of the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Pedestrians are crossing the street, and a low vision person should be cautious of moving people.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.8248,
+      "description": "A cyclist is riding on the right side of the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.8248,
+      "description": "Pedestrians are crossing the street in the distance, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.8248,
+      "description": "The traffic light is red, indicating that vehicles may soon start moving, posing a risk if pedestrians are not cautious.",
+      "risk_level": "high"
+    }
+  ]
+}

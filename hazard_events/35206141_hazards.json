@@ -1,0 +1,69 @@
+{
+  "video_id": 35206141,
+  "video_title": "mcdonald s exterior in urban cityscape",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35206141_1440x2560_na.mp4",
+  "duration": 14,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person walking towards the camera carrying a bag, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A curb with a drop-off near the building wall, which could be difficult to see.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Potted plants near the wall that could be obstacles if not clearly visible.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Wet pavement near the entrance could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with raised edges near the entrance of the café.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking across the path, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with construction materials nearby, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A blue train is approaching on the tracks, which could pose a risk if someone were to suddenly step onto the tracks.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "There are bollards and a fenced area near the pedestrian path, which could be obstacles to navigate around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with tactile paving and different textures, which may be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    }
+  ]
+}

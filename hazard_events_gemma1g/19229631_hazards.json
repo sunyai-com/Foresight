@@ -1,0 +1,21 @@
+{
+  "video_id": 19229631,
+  "video_title": "a group of people walking down a street with bicycles",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19229631_960x540_sd.mp4",
+  "duration": 20.466666666666665,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle, bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle, bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

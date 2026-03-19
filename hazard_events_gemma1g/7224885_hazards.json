@@ -1,0 +1,15 @@
+{
+  "video_id": 7224885,
+  "video_title": "a woman walking on a sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7224885_960x540_sd.mp4",
+  "duration": 11.36,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Close proximity of vehicles with minimal space for maneuvering",
+      "risk_level": "high"
+    }
+  ]
+}

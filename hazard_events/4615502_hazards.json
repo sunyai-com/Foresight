@@ -1,0 +1,81 @@
+{
+  "video_id": 4615502,
+  "video_title": "a girl walking on the sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4615502_960x540_sd.mp4",
+  "duration": 25,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Uneven sidewalk with some cracks and small plants growing through, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "description": "A parked car on the left side of the sidewalk, which could obstruct the pedestrian's path or be a hazard if a vehicle approaches.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Sun glare on the road, which could reduce visibility for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "A pedestrian crossing is visible in the street ahead, where vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "A curb is present on the left side of the walking path, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A vehicle approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A pedestrian crossing (zebra crossing) ahead, which may be difficult to see for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The sun is creating glare, which could affect visibility for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "A pedestrian crossing is visible ahead, and there are vehicles parked on the street. The child should be cautious of oncoming traffic when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 25.083333333333332,
+      "description": "The sidewalk has some uneven sections and patches of grass, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "The pedestrian is approaching a crosswalk with no visible oncoming traffic, but caution is needed as vehicles may approach.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.083333333333332,
+      "description": "A pedestrian crossing is visible, and there are parked cars on both sides of the street. A low vision person should be cautious of vehicles entering or turning at the intersection.",
+      "risk_level": "middle"
+    }
+  ]
+}

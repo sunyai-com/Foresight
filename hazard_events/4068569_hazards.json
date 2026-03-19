@@ -1,0 +1,33 @@
+{
+  "video_id": 4068569,
+  "video_title": "woman with coffee cup outside",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4068569_960x540_sd.mp4",
+  "duration": 17,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A small child is standing near the edge of the walkway, close to the curb and potentially in the path of pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The area near the glass doors and tables could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A small child is walking near the edge of the platform, which could lead to tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The woman is standing near the edge of the platform, potentially obstructing the walking path.",
+      "risk_level": "low"
+    }
+  ]
+}

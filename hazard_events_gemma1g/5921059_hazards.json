@@ -1,0 +1,15 @@
+{
+  "video_id": 5921059,
+  "video_title": "dash cam view of the road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5921059_960x540_sd.mp4",
+  "duration": 11.277933333333333,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: person on scooter, car, bicycle, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

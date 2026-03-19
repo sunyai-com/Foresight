@@ -1,0 +1,51 @@
+{
+  "video_id": 5514350,
+  "video_title": "a pedestrian traffic light",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5514350_960x540_sd.mp4",
+  "duration": 23,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "The pedestrian signal is showing a walking figure, indicating it is safe to cross. However, a low vision person should ensure they check for oncoming traffic before proceeding.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian signal is showing a walking figure, indicating it is safe to cross. However, it will soon change to a hand, signaling not to start crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "The pedestrian signal changes to a hand, indicating that pedestrians should not start crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian signal changes to a walking figure, indicating it is safe to cross. A low vision person should be cautious and ensure the signal is stable before starting to cross.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 16.0,
+      "description": "The pedestrian signal is showing a countdown timer, indicating the time left to cross the street safely. A low vision person should be aware of the remaining time to ensure they can cross before the signal changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The pedestrian signal shows a hand and a countdown of 0 seconds, indicating that pedestrians should not be crossing and should wait for the signal to change.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 23.481791666666666,
+      "description": "The pedestrian signal changes to a hand symbol, indicating that pedestrians should not start crossing.",
+      "risk_level": "high"
+    }
+  ]
+}

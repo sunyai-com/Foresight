@@ -1,0 +1,207 @@
+{
+  "video_id": 4443924,
+  "video_title": "person riding a motorcycle in the streets",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4443924_960x540_sd.mp4",
+  "duration": 28,
+  "hazard_count": 33,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black car directly ahead in the intersection, potentially obstructing the view of oncoming traffic or turning vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A silver SUV parked on the right side of the road, close to the pedestrian crossing area, which could pose a risk if the vehicle starts moving suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The traffic light is yellow, indicating that it is about to change, and caution should be exercised as vehicles may start moving soon.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicle directly ahead in the same lane",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Approaching intersection with traffic lights",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Road work or construction sign on the right",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Church building and parked cars on the left",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Yield sign indicating a merging traffic lane",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing signal visible, potential pedestrian crossing",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Curbs and sidewalks on both sides of the road, requiring attention when navigating.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Vehicle approaching from the opposite direction in the same lane.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicle ahead in the same lane, potential for sudden stops.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Intersection ahead with potential for turning vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black vehicle is parked on the right side of the road, close to the bike lane. A low vision person should be cautious of parked vehicles when navigating.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The road has double yellow lines indicating no passing zones. Low vision individuals should stay within their lane to avoid crossing into oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "There are traffic lights ahead, and the pedestrian should be prepared to stop if the light turns red.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The road appears to have a slight incline ahead. Low vision individuals should be cautious of changes in elevation.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Approaching traffic lights with vehicles in the distance",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles parked on the side of the road",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with visible patches",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Approaching intersection with traffic lights and vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Vehicle turning left at the intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrian crossing signal visible, indicating potential pedestrian crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Approaching traffic lights, which may change from yellow to red, requiring immediate attention.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles parked on the side of the road, which could be obstacles if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Gas stations and commercial buildings on both sides of the road, which may have uneven sidewalks or curbs.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Vehicles approaching from the left side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Pedestrian crossing signal visible, indicating potential pedestrian crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "Approaching intersection with traffic lights and vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A silver car is turning left in front of the motorcycle, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The traffic light is yellow, indicating that vehicles may stop suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Approaching vehicle in the crosswalk ahead",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Traffic lights are green, but vehicles may still be crossing",
+      "risk_level": "middle"
+    }
+  ]
+}

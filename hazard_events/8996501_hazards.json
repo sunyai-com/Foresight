@@ -1,0 +1,219 @@
+{
+  "video_id": 8996501,
+  "video_title": "motor vehicles driving on the road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8996501_960x540_sd.mp4",
+  "duration": 24,
+  "hazard_count": 35,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles parked on the right side of the road, potential for opening doors.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven or potentially wet pavement due to weather conditions.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles approaching from the opposite direction in the left lane.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing area ahead, be cautious of vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Traffic lights ahead showing red.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing the street from left to right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Red traffic lights indicating that vehicles may proceed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles parked on the right side of the street, potential for opening doors or moving vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven or worn pavement, particularly noticeable in the later frames.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Approaching intersection with vehicles and traffic lights.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles parked on the right side of the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven sidewalk with a curb on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A red car is driving in the pedestrian's path, approaching from the opposite direction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white SUV is parked on the left side of the road, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian is walking on a street with moving vehicles, increasing the risk of a collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A black car is parked on the right side of the road, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Approaching intersection with traffic lights, requiring caution when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrian crossing area with \"KEEP\" markings, indicating a need to be cautious of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Approaching intersection with vehicles and a motorcycle.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Vehicle approaching from the opposite direction at an intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrian crossing the street ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Vehicle merging from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A motorcycle is crossing the intersection from left to right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A vehicle is approaching from the opposite direction on a two-lane road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A vehicle is changing lanes from the left lane to the center lane.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Multiple lanes and traffic signals ahead, potential for turning vehicles or pedestrians crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Vehicle directly ahead in the same lane, potential for sudden stop or turn.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Multiple vehicles entering from the right, which could require sudden maneuvering.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Traffic lights ahead showing red, indicating a need to stop.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Vehicles stopped at a red light in the path of the pedestrian.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A red flag on the right side of the road, possibly indicating a hazard or construction area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.933333333333334,
+      "description": "A car approaching from the left side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.933333333333334,
+      "description": "Road sign indicating a curve ahead, requiring attention to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.933333333333334,
+      "description": "Uneven or potentially slippery road surface due to wear or debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.933333333333334,
+      "description": "Vehicles parked on the side of the road, requiring caution when passing.",
+      "risk_level": "middle"
+    }
+  ]
+}

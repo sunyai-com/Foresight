@@ -1,0 +1,15 @@
+{
+  "video_id": 31286336,
+  "video_title": "urban scene of man walking in city street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/31286336_1440x2560_na.mp4",
+  "duration": 5.0,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "Close proximity of people and objects creates a high risk of collision",
+      "risk_level": "high"
+    }
+  ]
+}

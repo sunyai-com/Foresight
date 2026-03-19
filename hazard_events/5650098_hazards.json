@@ -1,0 +1,33 @@
+{
+  "video_id": 5650098,
+  "video_title": "three women walking down the concrete stairs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5650098_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Low stone wall that could be tripping hazard",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 7.566666666666666,
+      "description": "Uneven stone steps in the walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Concrete post on the left side of the path that could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.566666666666666,
+      "description": "Low stone wall on the right side of the path",
+      "risk_level": "middle"
+    }
+  ]
+}

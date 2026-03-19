@@ -1,0 +1,27 @@
+{
+  "video_id": 35040213,
+  "video_title": "bustling street scene at historic building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35040213_1920x1080_na.mp4",
+  "duration": 8,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven cobblestone pavement which can be difficult to navigate for low vision individuals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Crowded pedestrian area with people walking in various directions, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Food stalls and vendors on the right side, which could obstruct the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "video_id": 27376433,
+  "video_title": "crosswalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27376433_1920x1080_na.mp4",
+  "duration": 48,
+  "hazard_count": 22,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person in an orange jacket is riding a motorized wheelchair across the street. The wheelchair is moving towards the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person carrying items is walking in the pedestrian's path, which could cause a collision or obstruction.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 26.0,
+      "description": "A manhole cover is present on the pavement, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Cracked pavement",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with small debris",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Pedestrians crossing the street",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven pavement with small debris",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Pedestrians walking nearby, potentially obstructing the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Pedestrians crossing the street",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A group of people walking, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A group of people walking across a textured metal plate on the ground, which could indicate a potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Uneven pavement with small white markings, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A group of pedestrians is crossing the street, which may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A small dog on a leash is walking among the pedestrians, which could pose a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Crowded pedestrian area with people walking in different directions, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.0,
+      "description": "Uneven pavement with a metal grate, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "Uneven pavement with a cobblestone section.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 48.0,
+      "description": "Manhole cover in the walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 44.0,
+      "description": "Stroller wheels close to the walking path, which could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 46.0,
+      "description": "Pedestrians walking in the area",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 46.0,
+      "time_end": 48.0,
+      "description": "Scattered debris on the road",
+      "risk_level": "low"
+    }
+  ]
+}

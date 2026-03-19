@@ -1,0 +1,171 @@
+{
+  "video_id": 4897405,
+  "video_title": "a woman holding plastic bags crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4897405_960x540_sd.mp4",
+  "duration": 30,
+  "hazard_count": 27,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A pedestrian crossing with a person standing on it, potentially obstructing the path for other pedestrians or vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching and passing by on the road, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is on a crosswalk with tram tracks, which may be slippery or uneven.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A pedestrian is crossing the street, and vehicles are approaching or passing by.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A bus is approaching from the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A red bus is parked or moving slowly in the immediate vicinity, partially obstructed by a metal fence. The bus could pose a risk if it starts moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A cyclist is present on the road, which could pose a risk if the cyclist moves quickly or unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A pedestrian is crossing the street in the background. Low vision individuals should be cautious of moving pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Presence of tram tracks on the road, which could pose a tripping hazard or require special attention while walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A white car is approaching from the right side of the frame, potentially obstructing the pedestrian's path or turning.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A cyclist is entering the frame from the right side, potentially sharing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A white ambulance is approaching, which could block the pedestrian's path or require sudden movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A white car is approaching from the left, which could require the pedestrian to move quickly to avoid collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A person is crossing the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A motorcycle is approaching from the left, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 26.0,
+      "description": "A pedestrian is crossing the street, and vehicles may be approaching or passing by.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person is crossing the street, and there is a motorcycle approaching from the left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A curb with a drop-off near the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "The pedestrian is walking on a curb with tactile paving, which may indicate a change in elevation or a potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The pedestrian is on a crosswalk, which may be a designated area for vehicles to stop, increasing the risk of being hit by a vehicle.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The pedestrian is wearing a face mask, which may limit their ability to hear approaching vehicles or other sounds.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The pedestrian is carrying bags, which may affect their balance or ability to react quickly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The pedestrian is walking in an area with metal railings, which could obstruct their view or pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A pedestrian crossing with a person walking across the street. Low vision individuals should be cautious of moving pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A person walking on the sidewalk near the street. Low vision individuals should be aware of people nearby to avoid collisions.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 29.696333333333335,
+      "description": "A pedestrian crossing with visible crosswalk lines and a person walking across the street.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 29.696333333333335,
+      "description": "Metal railings in the foreground that could obstruct vision.",
+      "risk_level": "low"
+    }
+  ]
+}

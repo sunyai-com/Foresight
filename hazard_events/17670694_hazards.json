@@ -1,0 +1,57 @@
+{
+  "video_id": 17670694,
+  "video_title": "woman walking into cafe",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/17670694_960x540_sd.mp4",
+  "duration": 12,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Steps leading to a building entrance",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with potential tripping hazard",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Benches and trash bins on the sides of the path that could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Two litter bins on either side of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.2,
+      "description": "Uneven gravel path leading to the cafe entrance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.2,
+      "description": "Two small steps at the entrance of the cafe.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.2,
+      "description": "Green waste bin on the left side of the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.2,
+      "description": "Signage and bins on the right side of the path.",
+      "risk_level": "low"
+    }
+  ]
+}

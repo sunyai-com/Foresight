@@ -1,0 +1,39 @@
+{
+  "video_id": 6566209,
+  "video_title": "two women looking thru a glass outside the store",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6566209_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The sidewalk is partially obscured by a glass barrier, which could be difficult for a low vision person to navigate around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A yellow taxi is approaching in the background, which could pose a risk if it moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The presence of a glass barrier with reflections may obscure visibility of approaching vehicles or pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street in front of the walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person walking in the crosswalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

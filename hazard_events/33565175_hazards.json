@@ -1,0 +1,57 @@
+{
+  "video_id": 33565175,
+  "video_title": "busy city street with pedestrians and traffic",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33565175_1440x2560_na.mp4",
+  "duration": 11,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "White vehicles parked on the street, potentially obstructing the view or path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the street, including a person in a green shirt walking towards the camera.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Colorful umbrellas and market stalls on the sidewalk, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A blue and yellow jeepney is approaching from the right side of the crosswalk, potentially obstructing the path of pedestrians crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person wearing a blue helmet appears in the foreground, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 11.422096317280452,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A red SUV is crossing the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.422096317280452,
+      "description": "Vehicles, including a red SUV and a black van, are present and may pose a risk if they move suddenly.",
+      "risk_level": "high"
+    }
+  ]
+}

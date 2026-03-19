@@ -1,0 +1,39 @@
+{
+  "video_id": 6082601,
+  "video_title": "person wearing hijab crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6082601_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing the street ahead, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Vehicle (white truck) stopped at the intersection, posing a potential hazard if it starts moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person is crossing the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.011,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.011,
+      "description": "Bicycles parked on the sidewalk, could be in the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

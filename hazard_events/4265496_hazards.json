@@ -1,0 +1,27 @@
+{
+  "video_id": 4265496,
+  "video_title": "pedestrian light",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4265496_960x540_sd.mp4",
+  "duration": 6,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Red hand signal indicating not to walk",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "One-way street sign indicating traffic direction",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.638966666666667,
+      "description": "The pedestrian signal is not active, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    }
+  ]
+}

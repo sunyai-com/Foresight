@@ -1,0 +1,147 @@
+{
+  "video_id": 30825127,
+  "video_title": "bustling street view in urban city setting",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30825127_1080x1920_na.mp4",
+  "duration": 43,
+  "hazard_count": 23,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles, including a red car and a white van, are moving on the road adjacent to the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "description": "Steps or curb transitions may be present, requiring attention to avoid tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 43.38333333333333,
+      "description": "Crowded pedestrian area with many people walking, which could obstruct the path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles on the road, including cars and scooters, pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Wet or potentially uneven pavement, which could lead to slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 14.0,
+      "description": "Vehicles on the road, including a black SUV and a white van, pose a risk of collision if pedestrians cross improperly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement with tactile paving and markings, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles on the road, including a black van and cars, posing a risk if they move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Uneven pavement with tactile paving and steps, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Vehicles on the road, including cars and a van, pose a risk of collision if pedestrians cross improperly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles on the road, including cars and possibly scooters, moving in both directions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Steps at the bottom of the frame, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "Vehicles approaching from the left, potentially obstructing the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Wet or uneven pavement, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Vehicles on the road, including a white van moving parallel to the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 36.0,
+      "description": "Steps at the bottom of the frame, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 38.0,
+      "description": "Vehicles on the road, including a parked van and moving cars, pose a risk of colliding with pedestrians crossing or walking near the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 40.0,
+      "description": "Uneven pavement with tactile paving and markings, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Vehicles on the road, including a black car moving towards the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "Vehicles, including a yellow taxi and a bus, are present on the road, posing a risk of colliding with them if crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "The presence of a curb and steps on the sidewalk, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 43.38333333333333,
+      "description": "A yellow bus is approaching from the left side of the frame, potentially obstructing the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 43.38333333333333,
+      "description": "Pedestrians are crossing the street, which could pose a risk if not cautious.",
+      "risk_level": "middle"
+    }
+  ]
+}

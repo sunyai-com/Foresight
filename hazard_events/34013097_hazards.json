@@ -1,0 +1,87 @@
+{
+  "video_id": 34013097,
+  "video_title": "bustling street scene in vibrant borough",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34013097_1920x1080_na.mp4",
+  "duration": 19,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A bicycle parked near the curb, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the street, including a person on a bicycle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement with a curb near the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A bicycle parked near the sidewalk close to the building entrance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street, which may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person on a bicycle is approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "The pedestrian crossing area has a curb with black and white diagonal stripes, which may indicate a change in elevation or a potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person on a scooter parked near the sidewalk on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Pedestrians crossing the street from left to right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 19.519499999999997,
+      "description": "A motorcycle parked near the building on the right side, which could be a tripping hazard or obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.519499999999997,
+      "description": "The curb at the edge of the sidewalk may be difficult to see and could pose a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 8126712,
+  "video_title": "elderly men in trendy outfits walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8126712_540x960_sd.mp4",
+  "duration": 15.066666666666666,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "People closely spaced, increasing distance between objects",
+      "risk_level": "high"
+    }
+  ]
+}

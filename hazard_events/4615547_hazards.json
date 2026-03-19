@@ -1,0 +1,219 @@
+{
+  "video_id": 4615547,
+  "video_title": "Motorcycle ride through a sunny town street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4615547_960x540_sd.mp4",
+  "duration": 37,
+  "hazard_count": 35,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Stop sign ahead, indicating a need to stop and check for cross traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Approaching vehicle from the left side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A yield sign indicating a potential need to slow down or stop for oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person in a red shirt is walking on the sidewalk near the street corner, which could be a potential obstacle if they step off the curb unexpectedly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The sidewalk and street have a curb that could be difficult to navigate for a low vision person, especially if not properly marked.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Approaching vehicles from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Curved road ahead requiring attention to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians near the edge of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Approaching vehicle from the left side of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The path is uneven with visible patches and potential potholes.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The sidewalk is narrow, which may restrict safe walking space.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The pedestrian is on a motorcycle, which may not be easily visible to other road users, increasing the risk of accidents.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The road curves slightly to the right, requiring attention to navigate safely.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A car is directly ahead in the road, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A black vehicle is merging from the left side, which could pose a risk if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles approaching from the opposite direction, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A parked car on the right side of the street, which could be an obstacle if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A pedestrian crossing the street ahead, which requires attention to avoid collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A blue car is directly ahead in the road, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 26.0,
+      "description": "Pedestrians are visible on the sidewalks, which could require attention to avoid collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 28.0,
+      "description": "There are parked cars on both sides of the street, which could pose a risk if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The road has a double yellow line indicating no passing, requiring caution when navigating.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 30.0,
+      "description": "Oncoming traffic in the center of the street, requiring attention to avoid collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Curbs and sidewalks on both sides of the street.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Potential for sudden pedestrian crossings or parked cars pulling out.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Approaching vehicle from the left side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Pedestrian crossing sign indicating potential pedestrian activity.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "One-way street sign indicating traffic direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "Approaching vehicle in the crosswalk ahead",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "Traffic lights ahead, need to be cautious when they change",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "The pedestrian crossing signal is not visible, so the status of the crosswalk is unclear.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.75,
+      "description": "A vehicle is approaching from the opposite direction on the same road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.75,
+      "description": "The road has a yellow dividing line, indicating a no-passing zone.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.75,
+      "description": "The sidewalk is partially shaded, which may affect visibility for a low vision person.",
+      "risk_level": "low"
+    }
+  ]
+}

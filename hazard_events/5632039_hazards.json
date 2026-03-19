@@ -1,0 +1,21 @@
+{
+  "video_id": 5632039,
+  "video_title": "side view of a professional walking on the streets",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5632039_540x960_sd.mp4",
+  "duration": 8,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person walking in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A set of steps leading to a door, which could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

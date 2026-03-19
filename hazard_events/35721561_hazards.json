@@ -1,0 +1,33 @@
+{
+  "video_id": 35721561,
+  "video_title": "nighttime city street with illuminated building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35721561_1440x2560_na.mp4",
+  "duration": 12,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street in front of the store, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A street lamp post in the middle of the path which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the path, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A lit-up building with potential for visual distraction, especially in low vision conditions.",
+      "risk_level": "low"
+    }
+  ]
+}

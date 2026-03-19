@@ -1,0 +1,21 @@
+{
+  "video_id": 4079656,
+  "video_title": "slow motion 120fps man walking in street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4079656_960x540_sd.mp4",
+  "duration": 23.9,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 23.9,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

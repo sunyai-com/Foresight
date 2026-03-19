@@ -1,0 +1,51 @@
+{
+  "video_id": 5390257,
+  "video_title": "blind man walking with his dog",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5390257_960x540_sd.mp4",
+  "duration": 20,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is approaching from the opposite direction in the background, which may require yielding or adjusting speed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 19.552866666666667,
+      "description": "A person walking a dog is in the path ahead, which may obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "A person is standing in the background, which could be an obstacle if they move into the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A dog on a leash that may move unpredictably, potentially causing tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A person in the background is walking towards the pedestrian, which could require the pedestrian to adjust their path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Uneven pavement with raised edges near the walking path, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.552866666666667,
+      "description": "A person in the distance is walking towards the camera, which may require the pedestrian to be cautious of sudden movements.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": 2836342,
+  "video_title": "backside of people walking on a street sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/2836342_960x540_sd.mp4",
+  "duration": 18,
+  "hazard_count": 17,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the opposite direction, potentially obstructing the path if they make a turn.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking close to the edge of the sidewalk, which could lead to tripping or being hit by vehicles if they suddenly move.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person carrying a large, round object that could obstruct their view or balance, increasing the risk of tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven sidewalk with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "Vehicles parked along the street and moving traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking ahead, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven sidewalk with a curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A fire hydrant on the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Vehicles approaching from the opposite direction, potentially obstructing the path or requiring caution when crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Curbs along the sidewalk edge, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Pedestrians walking ahead, which may cause sudden stops or changes in direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Intersection ahead with traffic lights, potential for turning vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 18.017999999999997,
+      "description": "Vehicles parked along the street and moving traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven or narrow sidewalk path, which could be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.017999999999997,
+      "description": "A fire hydrant on the sidewalk, which could be an obstacle to navigate around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians crossing the street ahead, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.017999999999997,
+      "description": "Uneven sidewalk with potential tripping hazards.",
+      "risk_level": "middle"
+    }
+  ]
+}

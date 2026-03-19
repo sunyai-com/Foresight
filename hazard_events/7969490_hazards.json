@@ -1,0 +1,33 @@
+{
+  "video_id": 7969490,
+  "video_title": "young couple walking on staircase",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7969490_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with raised lines, which can be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Shadows cast by pedestrians, which can obscure the path and make it hard to see obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A series of steps ahead in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "Steps in the walking path",
+      "risk_level": "middle"
+    }
+  ]
+}

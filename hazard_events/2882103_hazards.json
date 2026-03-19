@@ -1,0 +1,21 @@
+{
+  "video_id": 2882103,
+  "video_title": "a traffic light signalling pedestrians are clear to cross the road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/2882103_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian signal is showing a green walking figure, indicating it is safe to cross. However, low vision individuals should be cautious of the surrounding environment for any sudden changes or obstacles.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "The pedestrian signal is showing a countdown timer, indicating the time left to cross the street safely. A low vision person should be aware of the remaining time to ensure they can cross before the light changes.",
+      "risk_level": "middle"
+    }
+  ]
+}

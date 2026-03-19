@@ -1,0 +1,153 @@
+{
+  "video_id": 17418616,
+  "video_title": "a man is walking down a city street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/17418616_960x540_sd.mp4",
+  "duration": 34,
+  "hazard_count": 24,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven or narrow pavement due to the presence of outdoor seating and signage, which could cause tripping or difficulty in navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "Crowded pedestrian area with people walking in various directions, which could obstruct the path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven or narrow pavement due to the presence of many pedestrians, which could cause tripping or difficulty in navigation.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Child walking close to the edge of the path, potentially at risk of tripping or being overlooked by others.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement with raised edges near the entrance, which could cause tripping or difficulty in navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 22.0,
+      "description": "Crowded pedestrian area with people walking in various directions, which may obstruct the path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven or narrow path due to the presence of a small kiosk and people walking closely, which could cause tripping or difficulty in navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A bus approaching from the left side, which could pose a risk if it moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The area appears crowded with pedestrians, increasing the risk of collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 26.0,
+      "description": "A bus is approaching from the right side of the frame, potentially obstructing the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Uneven pavement with tactile paving, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A no-smoking sign is present, indicating potential for sudden movement or distractions from individuals who may disregard the sign.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven pavement and a mix of pedestrian and vehicle traffic, which could increase the risk of tripping or being hit by a vehicle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Uneven pavement with tactile paving near the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "A black car is turning right, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A green bus is approaching from the right side of the frame, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A black car is parked on the side of the road with its door open, potentially obstructing pedestrian movement and posing a risk if the car suddenly moves.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "The street has a bus stop with a bus present, indicating potential for sudden vehicle movements and pedestrian interaction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Uneven pavement with tactile paving and manhole covers, which could be tripping hazards for low vision individuals.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 34.9349,
+      "description": "Pedestrians are crossing the street, and low vision individuals should be cautious of moving vehicles, including the black car and other vehicles in the area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Pedestrians walking on the sidewalk, which could obstruct the path or cause tripping if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.0,
+      "description": "A pole with a sign on the sidewalk, which could be an obstacle if not detected in time.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.9349,
+      "description": "A curb is present at the edge of the sidewalk, which could be difficult for a low vision person to detect and may cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 34.9349,
+      "description": "The presence of multiple pedestrians walking in the same direction may cause crowding, making it difficult for low vision individuals to navigate safely.",
+      "risk_level": "low"
+    }
+  ]
+}

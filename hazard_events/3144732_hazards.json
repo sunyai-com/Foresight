@@ -1,0 +1,75 @@
+{
+  "video_id": 3144732,
+  "video_title": "people coming from the station waiting to cross the pedestrian lane",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3144732_960x540_sd.mp4",
+  "duration": 17,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the left, including a black taxi.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A black taxi is crossing the pedestrian crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles crossing the pedestrian path, including a black taxi and a gray van.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicles crossing the pedestrian path, including a van and a black car.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Pedestrians are gathered near the entrance, which may cause crowding and require extra caution when navigating through the area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.8168,
+      "description": "A white vehicle is parked on the left side of the crosswalk, potentially obstructing the path and posing a risk if it moves.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A handcart with a sign is positioned near the crosswalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians are gathered and moving around the entrance, which could create confusion or obstacles for a low vision person navigating the area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A person pushing a trolley is moving across the crosswalk, which could pose a tripping hazard or require sudden maneuvering.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 16.8168,
+      "description": "Multiple pedestrians are crossing the street, which may create a risk of collision or sudden movement.",
+      "risk_level": "middle"
+    }
+  ]
+}

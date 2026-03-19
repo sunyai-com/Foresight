@@ -1,0 +1,57 @@
+{
+  "video_id": 33008367,
+  "video_title": "vibrant stockholm street with historical architecture",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33008367_1080x1920_na.mp4",
+  "duration": 15,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 15.76,
+      "description": "Pigeons on the cobblestone path",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Crowded area with pedestrians",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Crowded area with people moving around can lead to collisions or sudden movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 15.76,
+      "description": "Crowded area with pedestrians",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.76,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    }
+  ]
+}

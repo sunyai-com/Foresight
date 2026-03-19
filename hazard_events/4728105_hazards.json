@@ -1,0 +1,93 @@
+{
+  "video_id": 4728105,
+  "video_title": "a person walking on a bridge over an old building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4728105_960x540_sd.mp4",
+  "duration": 46,
+  "hazard_count": 14,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Obstacles near the railing on the left side, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 46.4,
+      "description": "Uneven and wet ground surface, which can cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "Railing on the left side of the walkway.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Narrow walkway with close proximity to building walls and railings",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A person walking in the path, potentially obstructing the way",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Narrow pathway between buildings, limited space for maneuvering.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "Low railing on the right side, risk of tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Narrow passageway between buildings",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 32.0,
+      "description": "Low railing on the walkway, risk of slipping over.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Low railing on the right side of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 42.0,
+      "description": "Railing edges on both sides of the path",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "Railing on the right side of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 46.0,
+      "description": "Railing edges on both sides of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 46.0,
+      "time_end": 46.4,
+      "description": "Metal railings on the stairs, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    }
+  ]
+}

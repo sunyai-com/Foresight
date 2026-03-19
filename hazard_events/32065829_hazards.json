@@ -1,0 +1,111 @@
+{
+  "video_id": 32065829,
+  "video_title": "pov cycling through urban park at sunset",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32065829_1920x1080_na.mp4",
+  "duration": 20,
+  "hazard_count": 17,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Orange traffic cones and barriers ahead in the path, indicating a potential obstacle or construction area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A directional arrow on the ground suggesting a change in the walking path or direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Orange traffic barrel on the left side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Red traffic cone on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A bicycle is approaching from the opposite direction on the same path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The path has a slight slope and may require caution when navigating.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A bicycle lane with yellow diagonal lines indicating a shared path with pedestrians. Low vision individuals should be cautious of approaching bicycles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A pedestrian crossing with yellow diagonal stripes. Low vision individuals should be cautious of pedestrians crossing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A bicycle symbol painted on the ground indicating a bike lane. Low vision individuals should be cautious of approaching bicycles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The path curves to the left, and a low vision person should be cautious of the change in direction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "There are steps leading up to a building on the left side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A red truck is parked on the right side of the path, which could obstruct the view or require caution when passing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "A person walking ahead on the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "White painted lines on the path indicating a change in direction or lane",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The path has a slight slope, which could affect balance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "There are steps and curbs along the path that need to be navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.1201,
+      "description": "A bicycle is approaching from the opposite direction on the same path.",
+      "risk_level": "high"
+    }
+  ]
+}

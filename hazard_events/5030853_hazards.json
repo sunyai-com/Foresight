@@ -1,0 +1,147 @@
+{
+  "video_id": 5030853,
+  "video_title": "church across the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5030853_960x540_sd.mp4",
+  "duration": 33,
+  "hazard_count": 23,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A cyclist is approaching from the left side, which could pose a risk if the pedestrian needs to cross the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "A red double-decker bus is stopped in the middle of the road, which could obstruct the pedestrian's path and pose a risk if the pedestrian needs to cross.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A cyclist is visible in the background near the bus, which could pose a risk if the cyclist moves unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Cars are visible approaching from the right side, which could pose a risk if they need to merge or stop suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "A pedestrian is crossing in front of the bus, which may pose a risk if the pedestrian does not follow traffic rules.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A red double-decker bus is moving across the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A blue car is approaching from the left side of the frame, crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A pedestrian is crossing the street from left to right, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A motorcyclist is riding across the crosswalk, moving from right to left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A red van is approaching from the left side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A pedestrian is crossing the street, which may require the low vision walker to be cautious of sudden movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A large truck is entering the scene from the left, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Large truck with a crane arm moving across the street, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Red car approaching from the right, which could pose a collision risk if not noticed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A large truck with a crane is parked on the right side of the road, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Pedestrians crossing the road from right to left, requiring attention to avoid collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Cars approaching and passing by, requiring attention to avoid collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Uneven grassy area at the edge of the sidewalk, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 30.0,
+      "description": "Vehicles crossing the intersection, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 32.0,
+      "description": "Pedestrians are crossing the street, and their path may intersect with the low vision walker's route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Vehicles crossing the intersection, including a red car and a teal car, pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 32.8328,
+      "description": "Vehicles approaching from the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 32.8328,
+      "description": "Pedestrians and cyclists crossing the road in the distance, which could pose a risk if not noticed in time.",
+      "risk_level": "middle"
+    }
+  ]
+}

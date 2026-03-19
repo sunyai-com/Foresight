@@ -1,0 +1,33 @@
+{
+  "video_id": 6612920,
+  "video_title": "dog walking in the snow",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6612920_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven snow-covered ground, which can be slippery and difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black dog on a leash, which could potentially pull or change direction suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.68,
+      "description": "Snow-covered ground can be slippery, increasing the risk of falls.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.68,
+      "description": "The dog on a leash may suddenly change direction, pulling the pedestrian.",
+      "risk_level": "middle"
+    }
+  ]
+}

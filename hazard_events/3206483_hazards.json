@@ -1,0 +1,21 @@
+{
+  "video_id": 3206483,
+  "video_title": "man walking outside a building having a conversation over the phone while looking at the time",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3206483_540x960_sd.mp4",
+  "duration": 16,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person standing near a corner, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 14.0,
+      "description": "A person is walking while talking on the phone, which may cause them to be distracted and less aware of their surroundings.",
+      "risk_level": "middle"
+    }
+  ]
+}

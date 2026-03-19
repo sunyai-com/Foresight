@@ -1,0 +1,93 @@
+{
+  "video_id": 8781639,
+  "video_title": "Man with a cane walking and sitting at a bus stop",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8781639_960x506_sd.mp4",
+  "duration": 22,
+  "hazard_count": 14,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles are parked along the side of the path, and there is traffic in the background, posing a risk of vehicles moving unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "A bench is located close to the walking path, which could be an obstacle if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A trash can on the right side of the path, which could be an obstacle if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles visible through the glass, indicating potential traffic nearby.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The person is using a white cane, indicating potential visual impairment, and should be cautious of the surroundings, including sudden obstacles or changes in the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person is cleaning the glass wall with a long-handled tool, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 18.0,
+      "description": "A bench is positioned close to the glass wall, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The pedestrian is using a cane, indicating potential visual impairment. The area near the glass wall may reflect light in a way that could be disorienting.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A person walking in the reflection of the glass, potentially obstructing the view or path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A person walking in the background, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person is sitting on a bench near the walking path, which could obstruct the pedestrian's path or require them to navigate around the person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The pedestrian is using a cane, indicating potential low vision, and should be cautious of the bench's edge which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.6,
+      "description": "The person is sitting on a bench at a bus stop, and there is a red cane on the ground next to them. The cane could be a tripping hazard for other pedestrians.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.6,
+      "description": "The glass panels of the bus stop can reflect sunlight, creating glare that could be disorienting for a low vision person.",
+      "risk_level": "low"
+    }
+  ]
+}

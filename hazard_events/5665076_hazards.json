@@ -1,0 +1,27 @@
+{
+  "video_id": 5665076,
+  "video_title": "person pressing a button at traffic lights on pedestrian crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5665076_960x540_sd.mp4",
+  "duration": 5,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing signal with a right arrow indicating the direction to cross. The signal is mounted on a pole, and the pedestrian should wait for the signal to indicate it is safe to cross.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A green traffic light visible in the background, indicating that vehicles may be moving. The pedestrian should be cautious and ensure it is safe to cross when the signal changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.16,
+      "description": "Orange pole with a pedestrian signal button and directional sign. The signal may indicate when it is safe to cross the street.",
+      "risk_level": "middle"
+    }
+  ]
+}

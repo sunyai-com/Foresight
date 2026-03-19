@@ -1,0 +1,57 @@
+{
+  "video_id": 4310191,
+  "video_title": "a person holding a camera while looking down and walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4310191_960x540_sd.mp4",
+  "duration": 32,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with a patch of broken glass or debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Uneven and wet pavement with visible patches of water and mud, which can cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 26.0,
+      "description": "Uneven and potentially slippery surface with visible footprints, indicating recent activity that may affect stability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Small object on the ground that could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Uneven and wet pavement with visible puddles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 31.906875,
+      "description": "Small debris and potential slipping hazards on the pavement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Approaching curb with potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 31.906875,
+      "description": "Presence of a small puddle on the pavement, which could be slippery.",
+      "risk_level": "low"
+    }
+  ]
+}

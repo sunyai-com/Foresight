@@ -1,0 +1,27 @@
+{
+  "video_id": 34582215,
+  "video_title": "woman walking in modern urban setting",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34582215_1920x1080_na.mp4",
+  "duration": 6.416666666666667,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "person blocking the pedestrian\u2019s path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 5.0,
+      "description": "raised curb in the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.416666666666667,
+      "description": "High-risk objects detected: bicycle, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

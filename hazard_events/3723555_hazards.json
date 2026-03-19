@@ -1,0 +1,69 @@
+{
+  "video_id": 3723555,
+  "video_title": "people walking on a dark unpaved street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3723555_960x506_sd.mp4",
+  "duration": 16,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle with its headlights on is parked on the path, obstructing the walking route.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "Uneven and possibly muddy ground with scattered debris, which could cause tripping or slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "description": "Low light conditions, making it difficult to see obstacles or changes in the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Presence of vehicles parked close to the walking path, increasing risk of vehicles moving unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Presence of people and animals that could move unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Presence of parked vehicles close to the walking path, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 15.666666666666666,
+      "description": "Uneven and rough dirt path with parked cars on the side, which could cause tripping or difficulty in navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "There are parked vehicles on the left side of the path, which could pose a risk if a vehicle were to move unexpectedly or if the pedestrian needs to navigate around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.666666666666666,
+      "description": "A vehicle with headlights on is approaching from the distance, potentially obstructing visibility and creating a risk if it stops suddenly or turns.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.666666666666666,
+      "description": "The area is poorly lit, making it difficult to see obstacles or changes in the path ahead.",
+      "risk_level": "middle"
+    }
+  ]
+}

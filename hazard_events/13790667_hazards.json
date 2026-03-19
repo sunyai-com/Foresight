@@ -1,0 +1,39 @@
+{
+  "video_id": 13790667,
+  "video_title": "people on moving walkway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13790667_540x960_sd.mp4",
+  "duration": 15,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Crowded walkway with people walking in both directions, which could increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Moving walkway with handrails, which may require attention to avoid tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A luggage conveyor belt in the walking path, which could obstruct movement or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Crowded area with many pedestrians, increasing the risk of collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Moving walkway in the center, which requires attention to avoid accidental stepping onto it.",
+      "risk_level": "middle"
+    }
+  ]
+}

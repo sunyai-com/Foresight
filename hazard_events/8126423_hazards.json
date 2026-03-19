@@ -1,0 +1,87 @@
+{
+  "video_id": 8126423,
+  "video_title": "stylish elderly man walking in the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8126423_960x540_sd.mp4",
+  "duration": 17,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black pallet crate is placed on the sidewalk near the building entrance, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The sidewalk has a red painted section, which may indicate a change in surface or an area to avoid.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person standing on the sidewalk near the walking path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A stack of black crates on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A large, rusty pole is partially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A red bench is positioned close to the building, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person is walking towards the pedestrian, which could lead to a collision if not avoided.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A yellow bollard is in the walking path, which could obstruct the pedestrian's way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The pedestrian is approaching a curb that may be difficult to see, especially for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The pedestrian is walking near a red bench, which could be an obstacle if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The pedestrian is walking near a planter with red flowers, which could be an obstacle if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Yellow bollards on the sides of the walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven transition between the red pavement and the gray walking path",
+      "risk_level": "middle"
+    }
+  ]
+}

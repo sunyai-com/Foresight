@@ -1,0 +1,69 @@
+{
+  "video_id": 14352403,
+  "video_title": "an aerial footage of people on the street between town houses",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14352403_960x540_sd.mp4",
+  "duration": 33,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Crowded pedestrian area with people and stalls, which may obstruct the walking path and increase the risk of tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles visible in the distance on the road, which may pose a risk if they approach or if the pedestrian needs to cross.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Crowded pedestrian area with people and stalls, which may obstruct the walking path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Yellow umbrella covering a stall, which could be a low obstacle if not noticed.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Bicycles and scooters present, which could move suddenly and pose a risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Yellow umbrella and tables that could obstruct vision and pose a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 32.0,
+      "description": "Crowded pedestrian area with people and tables, which may obstruct the walking path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Potential for vehicles approaching from the street intersection ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Pedestrians and vehicles are present on the street ahead, which could obstruct the walking path and pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Uneven or narrow path due to the presence of outdoor seating, which could cause tripping or difficulty in navigation.",
+      "risk_level": "middle"
+    }
+  ]
+}

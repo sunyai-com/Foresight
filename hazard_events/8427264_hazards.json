@@ -1,0 +1,129 @@
+{
+  "video_id": 8427264,
+  "video_title": "pov shot of a person walking on a small wooden bridge",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8427264_960x540_sd.mp4",
+  "duration": 29,
+  "hazard_count": 20,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven grassy path leading to a bridge with a visible drop-off.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Potential for tripping over tree roots or uneven ground near the picnic table.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles parked near the buildings, which could pose a risk if they start moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A small bridge ahead in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven grassy area near the bridge.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Small bridge crossing a grassy area, may be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 14.0,
+      "description": "A small bridge crossing a narrow ditch in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven grassy area with potential tripping hazards near the bridge.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A small bridge with steps leading up to it, which may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven grassy area near the bridge, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A wooden bridge with a drop-off on the right side, which could be difficult to see for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Uneven grassy area leading to the bridge, which may be hard to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Wooden ramp leading to a bridge with a drop-off on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven stone pathway after crossing the bridge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 24.0,
+      "description": "Potential tripping hazard from the edge of the wooden ramp.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Small stone bridge with steps on the right",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 28.0,
+      "description": "Uneven wooden bridge surface",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "Low stone wall on the right side of the bridge",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Potential for tripping over the bridge railing",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Low wooden railing on the bridge",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 19743471,
+  "video_title": "a crowded street with people walking and crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19743471_540x960_sd.mp4",
+  "duration": 20.366666666666667,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: car, truck, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

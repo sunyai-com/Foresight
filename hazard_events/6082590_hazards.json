@@ -1,0 +1,51 @@
+{
+  "video_id": 6082590,
+  "video_title": "pedestrian crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6082590_540x960_sd.mp4",
+  "duration": 8,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A cyclist is riding a bicycle in the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street from the opposite side may pose a collision risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians are crossing the street on the left side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A cyclist is approaching from the right side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven or unclear pedestrian crossing markings on the crosswalk, which could make it difficult for a low vision person to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.008,
+      "description": "A cyclist on a blue bicycle is waiting at the intersection, potentially moving into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.008,
+      "description": "The pedestrian is crossing the street, and the traffic light status is unclear, posing a risk if vehicles are approaching.",
+      "risk_level": "high"
+    }
+  ]
+}

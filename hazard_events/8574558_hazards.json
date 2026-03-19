@@ -1,0 +1,57 @@
+{
+  "video_id": 8574558,
+  "video_title": "couple crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8574558_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing in front of the camera, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles stopped at the intersection, which may start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 10.0,
+      "description": "Vehicles approaching from the left side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Pedestrian signal showing red hand, indicating not to walk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrian signal showing a countdown timer, indicating limited time to cross.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.144466666666666,
+      "description": "Pedestrians are crossing the street, and vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.144466666666666,
+      "description": "The pedestrian signal is about to change, indicating that vehicles may start moving.",
+      "risk_level": "high"
+    }
+  ]
+}

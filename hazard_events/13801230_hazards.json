@@ -1,0 +1,39 @@
+{
+  "video_id": 13801230,
+  "video_title": "man crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13801230_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing the street with a red hand signal indicating not to walk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian carrying bags, which may affect balance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is crossing the street, and there are traffic lights visible. Vehicles may be approaching if the light changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A pedestrian crossing the street, potentially obstructing the path of a low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A traffic light showing green, indicating vehicles may be moving or preparing to move.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 6139795,
+  "video_title": "friends crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6139795_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.940266666666667,
+      "description": "Three people standing at the edge of the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "video_id": 30615585,
+  "video_title": "bustling city crowd walking on pavement",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30615585_1920x1080_na.mp4",
+  "duration": 8,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement with visible cracks, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Crowded pedestrian area with people walking in various directions, increasing the risk of tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A metal grate on the ground that could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with a visible crack that could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.6,
+      "description": "Uneven pavement with a visible crack and a metal grate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.6,
+      "description": "Crowded area with many pedestrians, increasing risk of collision.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "video_id": 5977127,
+  "video_title": "a woman walking on a pavement while holding her coffee drink",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5977127_960x540_sd.mp4",
+  "duration": 17,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person with a cane is walking across the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is approaching a glass building entrance, which may reflect light and create visual confusion.",
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "video_id": 4428085,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4428085_960x540_sd.mp4",
+  "duration": 25,
+  "hazard_count": 24,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven cobblestone pavement, which can be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians walking in the vicinity, which could lead to collisions if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A white car is parked on the right side of the street, potentially obstructing the path or posing a risk if it moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person walking in the middle of the cobblestone path, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A black vehicle approaching from the right side, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven cobblestone pavement, which could cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person standing on the left sidewalk, which could be an obstacle if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black vehicle is visible further down the street, which could be moving and pose a risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A person in a brown jacket is walking in the middle of the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A white car is parked on the right side of the street, close to the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Multiple pedestrians are walking in the distance, which could create a crowded area.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrians walking in the path may cause collision if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person with a bicycle or scooter approaching from the right could pose a collision risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians walking in the path of the low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A person standing on the right side of the path, potentially obstructing the walker's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "Pedestrians walking in the distance, which could require attention to avoid collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 24.0,
+      "description": "A white vehicle parked on the right side of the path, which could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "The street is paved with cobblestones, which can be uneven and difficult to navigate.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person is standing on the right side of the street, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Pedestrians are walking in the distance, and vehicles are moving, creating a busy street environment.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.025000000000002,
+      "description": "A car is driving on the cobblestone street, potentially moving towards the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.025000000000002,
+      "description": "Pedestrians are walking in the distance, which could obstruct the path or require attention.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 25.025000000000002,
+      "description": "The cobblestone street may be uneven, posing a tripping hazard.",
+      "risk_level": "low"
+    }
+  ]
+}

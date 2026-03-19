@@ -1,0 +1,219 @@
+{
+  "video_id": 5402025,
+  "video_title": "London street scene with traffic and pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5402025_960x540_sd.mp4",
+  "duration": 33,
+  "hazard_count": 35,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A red double-decker bus is visible on the left side, which may move suddenly or block the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A black taxi is stopped in the middle of the pedestrian crossing path, potentially obstructing the way for pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Construction barriers on the left side may indicate uneven or restricted walking paths.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Numerous pedestrians are crossing the street, which may create a risk of collision or sudden movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A cyclist moving through the pedestrian area, which could pose a risk if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A black taxi is stopped in the middle of the road, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with a curb on the right side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 14.0,
+      "description": "Cyclists on the road, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the street, which could pose a risk if not fully visible to a low vision person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A black taxi is stopped in the middle of the road, potentially obstructing pedestrian pathways.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The presence of a red double-decker bus indicates heavy traffic, increasing the risk of vehicles moving unpredictably.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 20.0,
+      "description": "Pedestrians are crossing the street, which could create a risk if they do not follow traffic signals.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A black car is moving in the pedestrian's path, potentially obstructing the crossing area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "The presence of construction barriers and equipment could indicate uneven or obstructed pathways.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Uneven pavement and tram tracks may cause tripping or difficulty in walking for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "Vehicles, including black cars and a red double-decker bus, are present on the road and may pose a risk if they move suddenly or if a pedestrian steps into the road unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Cyclists on the road may weave through traffic, posing a risk to pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The traffic light is red for pedestrians, indicating they should not cross, but some pedestrians are already in the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Vehicles including cars and a red double-decker bus approaching from the front.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Pedestrians crossing the street on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Cyclist entering the frame from the left side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A red double-decker bus is turning right, potentially obstructing the pedestrian crossing path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A cyclist is riding on the left side of the pedestrian path, which could pose a risk if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Several cars are present in the crossing area, which could pose a risk if they move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Approaching red double-decker buses and black taxi in the road ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Pedestrians crossing the street on both sides.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 32.0,
+      "description": "Cyclist moving across the pedestrian crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A red double-decker bus is turning right, potentially obstructing the pedestrian crossing path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A black car is stopped at the intersection, which could pose a risk if it starts moving suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Several pedestrians are crossing the street, which could create a risk of collision if not observed carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A black car is approaching from the opposite direction, which could be a hazard if the pedestrian does not watch for oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 32.0,
+      "description": "A red double-decker bus is parked on the right side of the street, potentially obstructing the view and path for pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 33.19983333333333,
+      "description": "Approaching red double-decker bus",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 33.19983333333333,
+      "description": "Black taxi moving from right to left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 33.19983333333333,
+      "description": "Pedestrians crossing the street",
+      "risk_level": "middle"
+    }
+  ]
+}

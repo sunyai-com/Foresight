@@ -1,0 +1,27 @@
+{
+  "video_id": 34042520,
+  "video_title": "bustling city intersection crossing at daytime",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34042520_1440x2560_na.mp4",
+  "duration": 13.016666666666667,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: skateboard, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.0,
+      "description": "High-risk objects detected: person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 13.016666666666667,
+      "description": "High-risk objects detected: person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

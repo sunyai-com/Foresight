@@ -1,0 +1,51 @@
+{
+  "video_id": 14990110,
+  "video_title": "Crowded shopping street in Istanbul, Turkey",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14990110_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 11.633333333333333,
+      "description": "Crowded pedestrian area with potential for sudden movements or obstructions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Narrow street with closely packed shops and potential for tripping over items displayed outside.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Overhead object (possibly a street light or sign) could be a tripping hazard if it falls.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven cobblestone pavement, which can be difficult to navigate and increase the risk of tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Narrow street with buildings close to the walking path, reducing space for safe navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Presence of shops with awnings and decorations that could obstruct vision or pose tripping hazards.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.633333333333333,
+      "description": "Uneven cobblestone pavement, which can be difficult to navigate and increase the risk of tripping.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "video_id": 6609506,
+  "video_title": "a person walking on beach shore",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6609506_960x506_sd.mp4",
+  "duration": 15,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The person's foot is very close to the edge where the waves are washing over the sand, which could cause slipping or being pulled by the waves.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The wet sand near the water's edge can be slippery, increasing the risk of falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Snow-covered path, which may obscure obstacles or changes in the walking surface.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 14.681333333333333,
+      "description": "Uneven and snowy ground, which can cause slipping or difficulty in walking.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The path is uneven and muddy, which can cause tripping or slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 14.681333333333333,
+      "description": "Foot partially submerged in water, indicating a possible deep puddle or stream crossing.",
+      "risk_level": "high"
+    }
+  ]
+}

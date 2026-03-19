@@ -1,0 +1,51 @@
+{
+  "video_id": 8580146,
+  "video_title": "couple standing on pedestrian",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8580146_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians are visible in the background, which may obstruct the view or path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A black car is approaching from the right side of the frame, potentially crossing the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing signal showing a \"do not walk\" symbol, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A bicycle lane with a cyclist approaching, which could be a hazard if the pedestrian is not cautious.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian signal is about to change from walk to don't walk, indicating that vehicles may soon start moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The crosswalk markings are visible, but uneven or faded pavement may be present, making it difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The presence of a green bike lane adjacent to the crosswalk could pose a risk if cyclists are nearby.",
+      "risk_level": "middle"
+    }
+  ]
+}

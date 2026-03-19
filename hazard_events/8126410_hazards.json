@@ -1,0 +1,93 @@
+{
+  "video_id": 8126410,
+  "video_title": "men are crossing on the pedestrian lane",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8126410_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 14,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing signal showing red hand, indicating not to cross.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Two people standing in the crosswalk, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A white van is parked on the right side of the street, close to the crosswalk, which could obstruct visibility or pose a risk if it starts moving suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is sitting under a blue canopy on the left side of the frame near the crosswalk, which could be a minor obstacle if not noticed.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "There is a traffic light showing red, indicating that vehicles may be approaching, posing a risk if not heeded.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is walking on the sidewalk to the left, which could be a minor distraction or obstacle.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "An orange traffic cone is placed near the curb on the right side, indicating possible construction or an area to avoid.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicle approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing with potential vehicle traffic approaching from the right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pedestrian crossing with tactile paving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Red traffic light indicating vehicles may proceed after it changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.133333333333333,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.133333333333333,
+      "description": "Red traffic light indicating vehicles may proceed.",
+      "risk_level": "high"
+    }
+  ]
+}

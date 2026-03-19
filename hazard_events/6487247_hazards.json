@@ -1,0 +1,21 @@
+{
+  "video_id": 6487247,
+  "video_title": "forest path on a foggy day",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6487247_960x540_sd.mp4",
+  "duration": 29,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Uneven and potentially slippery path due to a visible puddle on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Low visibility due to fog, which can make it difficult to see obstacles or changes in the path ahead.",
+      "risk_level": "middle"
+    }
+  ]
+}

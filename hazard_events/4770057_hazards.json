@@ -1,0 +1,75 @@
+{
+  "video_id": 4770057,
+  "video_title": "video of people walking on street during daytime",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4770057_960x540_sd.mp4",
+  "duration": 17,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Bicycles parked on the right side of the sidewalk, which could obstruct the path or be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Orange traffic cones on the left side of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street ahead, which could obstruct the path or require caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Bicycles parked on the right side of the street, which could obstruct the path or be ridden into the walking area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Cyclists entering the street from the right, which could pose a risk if they do not yield to pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Orange traffic cones on the left side of the frame, indicating possible construction or restricted area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 16.5165,
+      "description": "Bicycles parked on the right side of the street, which could obstruct the path or be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the street, including a person on a scooter.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Orange traffic cones on the left side of the sidewalk, indicating a potential construction area or restricted zone.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.5165,
+      "description": "Pedestrians crossing the street from both sides, potentially obstructing the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

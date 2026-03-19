@@ -1,0 +1,21 @@
+{
+  "video_id": 27357356,
+  "video_title": "older woman walking in street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27357356_1920x1080_na.mp4",
+  "duration": 13,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Metal bollards along the path that could be tripping hazards.",
+      "risk_level": "middle"
+    }
+  ]
+}

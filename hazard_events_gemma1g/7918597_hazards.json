@@ -1,0 +1,153 @@
+{
+  "video_id": 7918597,
+  "video_title": "a problematic man crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7918597_540x960_sd.mp4",
+  "duration": 10.01,
+  "hazard_count": 24,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "car approaching rapidly from left, creating a high risk of collision with the pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "raised curb in center of walking path, posing a tripping hazard for the pedestrian",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "bicycle on intercept course from left, potentially causing a collision",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "dog running toward pedestrian, increasing the risk of being struck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "car approaching from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "car blocking center of walkway",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "car approaching from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    }
+  ]
+}

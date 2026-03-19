@@ -1,0 +1,21 @@
+{
+  "video_id": 6186018,
+  "video_title": "Family walking on a blue bridge with a man holding coffee",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6186018_960x540_sd.mp4",
+  "duration": 15,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Metal structure of the bridge, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    }
+  ]
+}

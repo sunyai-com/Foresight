@@ -1,0 +1,15 @@
+{
+  "video_id": 4079160,
+  "video_title": "woman with a coffee cup standing outside",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4079160_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is exiting a building through a glass door, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

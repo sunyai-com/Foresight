@@ -1,0 +1,33 @@
+{
+  "video_id": 5623811,
+  "video_title": "A person walking on a path in the woods",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5623811_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven and loose gravel path with scattered leaves, which can cause tripping or slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Shadows on the path, which can obscure obstacles and make it difficult to see the ground clearly.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven and rocky terrain with loose stones and leaves, which can cause tripping or slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Shadows on the ground, which can obscure obstacles and make it difficult to see the path clearly.",
+      "risk_level": "low"
+    }
+  ]
+}

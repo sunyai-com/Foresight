@@ -1,0 +1,45 @@
+{
+  "video_id": 5636972,
+  "video_title": "a man and woman in business attire standing at pedestrian crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5636972_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the left side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Cracked and uneven crosswalk surface.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A white car approaching from the right side of the frame, potentially crossing the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 9.217541666666666,
+      "description": "A manhole cover on the crosswalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A yellow taxi is approaching from the left side of the frame, potentially crossing the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.217541666666666,
+      "description": "A yellow taxi is approaching from the right side of the frame, potentially crossing the crosswalk.",
+      "risk_level": "high"
+    }
+  ]
+}

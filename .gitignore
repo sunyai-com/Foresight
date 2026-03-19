@@ -1,0 +1,38 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+.worktrees/
+
+# Data and output directories
+pedestrian_egocentric_video/*.mp4
+pedestrian_egocentric_video/*.png
+
+# Temporary files
+memo
+plan.txt
+*.png
+*.jpg
+*.mp4
+*.ts
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
+mobileclip2_b.ts
+
+# models
+docker/models/*.gguf

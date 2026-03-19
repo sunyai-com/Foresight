@@ -1,0 +1,105 @@
+{
+  "video_id": 4079656,
+  "video_title": "Man walking on street, passing a restaurant sign",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4079656_960x540_sd.mp4",
+  "duration": 24,
+  "hazard_count": 16,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A white vehicle is parked near the road with traffic cones, indicating possible roadwork or restricted access.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person in a black outfit is walking ahead on the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Vehicles are visible on the road, including a white truck approaching from the distance, posing a risk if they cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person is crossing the road in front of the pedestrian, potentially obstructing their path and creating a risk of collision with oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A person in a high-visibility vest is walking across the pedestrian's path, potentially obstructing their way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicles are visible on the road, posing a risk if they were to move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person is walking on the sidewalk while looking at their phone, potentially not paying attention to their surroundings.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "There are orange traffic cones and a red tent near the sidewalk, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A vehicle approaching from the right side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person standing on the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "A white vehicle is parked on the side of the road, potentially obstructing the path or posing a risk if it moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 23.9,
+      "description": "Orange traffic cones are placed on the road, indicating possible construction or a restricted area that should be avoided.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "The pedestrian crossing is marked on the road, but caution is needed when crossing as there may be vehicles approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A white van is parked on the side of the road, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.9,
+      "description": "Pedestrians with umbrellas are standing near the edge of the sidewalk, which may obstruct the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.9,
+      "description": "The road curves to the right, and there are vehicles approaching from the opposite direction, which could pose a risk if not cautious.",
+      "risk_level": "middle"
+    }
+  ]
+}

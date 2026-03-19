@@ -1,0 +1,51 @@
+{
+  "video_id": 3150366,
+  "video_title": "a man walking in the riverbank path walk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3150366_960x506_sd.mp4",
+  "duration": 7,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is approaching a bridge with a low clearance archway. Watch for any oncoming traffic or cyclists that may be using the bridge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The path appears to be uneven or slightly sloped near the bridge entrance, which could cause instability.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The path is bordered by a metal railing on the right side, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person in an orange vest is walking towards the pedestrian, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The path leads to a tunnel under a bridge, which may be dark or have limited visibility.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.4,
+      "description": "A person with a cane is walking ahead, which may obstruct the path or require caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.4,
+      "description": "The path leads to a bridge with arches, and the pedestrian should be cautious of the change in surface or potential obstacles at the entrance.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "video_id": 5002971,
+  "video_title": "buildings in the city",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5002971_960x540_sd.mp4",
+  "duration": 25,
+  "hazard_count": 20,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person is skateboarding on the road ahead, potentially moving towards the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A cyclist is approaching on the bike lane adjacent to the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A vehicle is approaching from the left side of the frame, potentially crossing into the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white car is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black vehicle is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Approaching vehicle on the road",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrian crossing sign visible, indicating potential pedestrian activity",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A white car is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A manhole cover is visible on the road, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A fire hydrant is located near the edge of the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles (including a yellow taxi and a delivery truck) are present on the road, posing a risk of sudden movement or turning.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A yellow vehicle is parked on the side of the road, which could obstruct the view or path of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The sun is low in the sky, causing glare which may affect visibility.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "A white van is moving on the road, posing a potential risk if it suddenly stops or turns.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A construction vehicle is visible on the right side of the road, indicating possible construction activity or debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 24.0,
+      "description": "A pedestrian crossing sign is visible in the distance, indicating a potential area where vehicles may be crossing or stopping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A white van is parked on the side of the road, potentially obstructing the view of oncoming traffic or pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A small puddle or wet spot is on the edge of the sidewalk, which could be slippery.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.791433333333334,
+      "description": "A vehicle is approaching from the left side of the frame, potentially entering the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.791433333333334,
+      "description": "A bus is visible in the background, which may stop or move unpredictably, posing a risk to pedestrians.",
+      "risk_level": "middle"
+    }
+  ]
+}

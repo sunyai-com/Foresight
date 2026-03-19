@@ -1,0 +1,63 @@
+{
+  "video_id": 27380698,
+  "video_title": "senderos peatonales bogota",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27380698_1920x1080_na.mp4",
+  "duration": 35,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with leaves and debris",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Potential for tripping over tree roots or uneven ground near the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians and a dog ahead on the path, which may obstruct movement",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Uneven pavement with leaves and debris scattered on the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Benches and trees lining the path, which could obstruct movement or require navigating around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Pedestrians walking ahead, which could slow down or stop suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 35.5355,
+      "description": "Uneven pavement with leaves and debris",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 35.5355,
+      "description": "Benches and trees along the path that could obstruct movement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 35.5355,
+      "description": "Pedestrians and cyclists in the vicinity that could obstruct the path",
+      "risk_level": "middle"
+    }
+  ]
+}

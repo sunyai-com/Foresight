@@ -1,0 +1,15 @@
+{
+  "video_id": 30635089,
+  "video_title": "urban street scene with people strolling",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30635089_1080x1920_na.mp4",
+  "duration": 8.0,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "High-risk objects detected: bicycle, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

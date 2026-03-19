@@ -1,0 +1,141 @@
+{
+  "video_id": 5601810,
+  "video_title": "video of people walking on the streets",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5601810_960x540_sd.mp4",
+  "duration": 25,
+  "hazard_count": 22,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The street appears to have a slight slope, which could be challenging for a low vision person to navigate safely.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians are crossing the street, and a low vision person should be cautious of moving people.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "A black van is parked on the right side of the street, partially obstructing the view of pedestrians and potentially posing a risk if it starts moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven or potentially slippery pavement at the crosswalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians are present on both sides of the street, which could lead to unexpected movements and require cautious navigation.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The intersection ahead has visible crosswalk markings, and caution should be taken when crossing as vehicles may be turning or moving through the intersection.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street from the right side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A vehicle (van) approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven or wet pavement near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Pedestrians crossing the street in front of the camera's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 18.0,
+      "description": "A parked van on the right side of the street, which could obstruct the path or be a hazard if vehicles are moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Uneven or potentially slippery crosswalk area.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians crossing the street, including a person in a black coat and red skirt, and another in a blue coat.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Pedestrians crossing the street, including a person in a blue coat and a person in a black coat with a red skirt.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A black van entering the intersection from the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven pavement and potential tripping hazards near the curb.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A person standing near the right edge of the frame, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "Pedestrians crossing the street from the left side, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.5245,
+      "description": "A van parked on the right side of the street, which could obstruct the path or be a potential hazard if moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.5245,
+      "description": "A stop sign is present, indicating a need to be cautious of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.5245,
+      "description": "Pedestrians are present on the sidewalk, which could lead to collisions if they step into the street unexpectedly.",
+      "risk_level": "middle"
+    }
+  ]
+}

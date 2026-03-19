@@ -1,0 +1,183 @@
+{
+  "video_id": 14511348,
+  "video_title": "time lapse of a busy street in the city of bangalore",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14511348_960x540_sd.mp4",
+  "duration": 20,
+  "hazard_count": 29,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Approaching vehicles, including cars and motorcycles, from the right side of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking in the same direction, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Curbs and uneven pavement on the left side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Bright lights and reflections from shop signs and street lamps, which may cause visual distraction.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Narrow sidewalk with potential obstacles such as bags and items placed near the edge, which could trip a walker.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Wet and reflective pavement, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "Pedestrians and motorcyclists on the left side of the street, which could pose a risk if they move unexpectedly into the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 20.153466666666667,
+      "description": "Vehicles parked on the right side of the street, including cars and motorcycles, which could obstruct the walking path and pose a risk if they move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Narrow walking space between parked cars and moving vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Crowded pedestrian area with people walking in both directions, increasing the risk of collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with potential tripping hazards due to debris or obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black car approaching from the opposite direction, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white car parked on the right side of the frame, close to the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A motorcycle approaching from the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A blue car parked on the right side of the frame, close to the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A scooter is moving in the pedestrian path, which could pose a collision risk for low vision individuals.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Pedestrians are walking in the path, which could obstruct the walking route and increase the risk of tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "The area is crowded with people and vehicles, increasing the risk of accidents due to limited visibility and space.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians walking in the same direction, potentially causing congestion.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Motorcycles and scooters moving alongside the walking path, posing a collision risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven pavement with potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians walking close to the edge of the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Busy street with moving vehicles, requiring caution when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A parked red car on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A parked silver car on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A parked black car on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A bicycle parked on the left side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.153466666666667,
+      "description": "A motorcycle with two riders approaching from the opposite direction, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.153466666666667,
+      "description": "The area is crowded with people and market stalls, which can create confusion and obstruct the pedestrian's view and path.",
+      "risk_level": "middle"
+    }
+  ]
+}

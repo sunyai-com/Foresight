@@ -1,0 +1,51 @@
+{
+  "video_id": 3720050,
+  "video_title": "buildings under white sky",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3720050_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Traffic lights ahead, requiring attention to cross safely.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Yellow bollards ahead in the crosswalk, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 7.1071,
+      "description": "Snow-covered ground on both sides of the sidewalk, which can be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street, potentially moving into the path of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing the street in front of the walker.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.1071,
+      "description": "Uneven pavement with patches of snow and ice.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.1071,
+      "description": "Pedestrian crossing the street in front of the camera's path.",
+      "risk_level": "high"
+    }
+  ]
+}

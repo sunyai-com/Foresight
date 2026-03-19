@@ -1,0 +1,57 @@
+{
+  "video_id": 3933471,
+  "video_title": "a busy street in new york city",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3933471_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, requiring attention to avoid collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "NYPD vehicles are present in the crosswalk, potentially obstructing pedestrian movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street without a clear signal, potentially unsafe.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Police vehicles with flashing lights are present, which may indicate a temporary traffic stop or hazard nearby.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Intersection with multiple traffic signals, requiring careful attention to changing light patterns.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.6409666666666665,
+      "description": "Pedestrians crossing the street, which may obstruct the walking path or require additional caution.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.6409666666666665,
+      "description": "Police vehicle parked on the right side of the crosswalk, potentially obstructing pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.6409666666666665,
+      "description": "Traffic lights showing red, indicating potential oncoming traffic when they change.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "video_id": 853946,
+  "video_title": "black and white video of a busy street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/853946_960x540_sd.mp4",
+  "duration": 14,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 14.0,
+      "description": "Crowded pedestrian area with many people walking in different directions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A vehicle partially visible on the left side of the frame, posing a risk if it moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Presence of people carrying bags or luggage, which could create tripping hazards or obstruct the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

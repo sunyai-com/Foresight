@@ -1,0 +1,15 @@
+{
+  "video_id": 4615502,
+  "video_title": "a girl walking on the sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4615502_960x540_sd.mp4",
+  "duration": 25.083333333333332,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "Close proximity of vehicles with significant distance between them",
+      "risk_level": "high"
+    }
+  ]
+}

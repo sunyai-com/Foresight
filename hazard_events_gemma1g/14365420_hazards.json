@@ -1,0 +1,15 @@
+{
+  "video_id": 14365420,
+  "video_title": "pedestrians in the streets of toronto city in ontario canada",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14365420_960x540_sd.mp4",
+  "duration": 11.5115,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: bicycle, person on scooter, person on bicycle, car",
+      "risk_level": "high"
+    }
+  ]
+}

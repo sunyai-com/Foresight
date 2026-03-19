@@ -1,0 +1,15 @@
+{
+  "video_id": 28115358,
+  "video_title": "ng i dan di d o mat tren ph di b nguy n hu t i thanh ph h chi minh",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/28115358_1440x2560_na.mp4",
+  "duration": 8.1,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 8.1,
+      "description": "High-risk objects detected: car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

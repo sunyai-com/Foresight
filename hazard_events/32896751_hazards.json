@@ -1,0 +1,39 @@
+{
+  "video_id": 32896751,
+  "video_title": "urban street scene with moving yellow taxi",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32896751_1440x2560_na.mp4",
+  "duration": 5,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "An orange traffic cone is placed near the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A yellow vehicle is passing by, which could obstruct the pedestrian's view or path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian is crossing the street, which could be a distraction or collision risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.016666666666667,
+      "description": "An orange traffic cone is placed near the curb, indicating potential construction or an area to avoid.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.016666666666667,
+      "description": "Bollards on the sidewalk that could be tripping hazards.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "video_id": 992628,
+  "video_title": "people walking on sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/992628_960x540_sd.mp4",
+  "duration": 15,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles parked along the street, which could pose a risk if a vehicle were to pull out.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "A person walking a dog on the sidewalk ahead in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Vehicles parked and moving on the adjacent road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles moving on the adjacent road to the left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement on the path, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A white car is approaching from the left side of the path, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A pedestrian walking a dog with a red ball in their mouth is ahead on the path, which may require attention to avoid collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person running on the road to the left of the sidewalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A dog on a leash with a red ball in its mouth, which could distract the walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.36,
+      "description": "A person is walking in the middle of the road, which could be dangerous for both the pedestrian and the walker.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.36,
+      "description": "A dog on a leash is walking on the sidewalk, which could potentially move into the path of the walker if not controlled.",
+      "risk_level": "middle"
+    }
+  ]
+}

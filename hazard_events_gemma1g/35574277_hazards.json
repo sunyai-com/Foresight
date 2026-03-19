@@ -1,0 +1,15 @@
+{
+  "video_id": 35574277,
+  "video_title": "people walking in a sunny public square",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35574277_1920x1080_na.mp4",
+  "duration": 11.845166666666668,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 11.845166666666668,
+      "description": "High-risk objects detected: truck, car, person on bicycle, motorcycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

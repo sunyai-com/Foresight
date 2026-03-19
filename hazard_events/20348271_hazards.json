@@ -1,0 +1,87 @@
+{
+  "video_id": 20348271,
+  "video_title": "overhead bridge at dadin kowa overlooking the highway 2",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/20348271_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles moving in both directions on the road, including cars and vans, which pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the road without designated crosswalks, increasing the risk of accidents.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven and potentially slippery surfaces near the market stalls, which could cause falls.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Market stalls and pedestrians on the right side of the road, creating obstacles and potential tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles moving in both directions on the road, including cars and vans.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Market stalls and colorful umbrellas on the right side, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles moving in both directions on the road, including cars and motorcycles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 11.066666666666666,
+      "description": "Pedestrians walking on the road among the vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles moving in both directions on the road, including cars, vans, and buses.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven and possibly slippery surfaces near the market stalls.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.066666666666666,
+      "description": "Market stalls and people on the right side of the road, creating a crowded area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Vehicles moving in both directions on the road, including cars, vans, and auto-rickshaws.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.066666666666666,
+      "description": "Vehicles moving in both directions on the road, including cars, motorcycles, and auto-rickshaws.",
+      "risk_level": "high"
+    }
+  ]
+}

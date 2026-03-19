@@ -1,0 +1,171 @@
+{
+  "video_id": 3989559,
+  "video_title": "driving down a street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3989559_960x540_sd.mp4",
+  "duration": 39,
+  "hazard_count": 27,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Two people walking on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A small structure (possibly a shed or utility box) on the right side of the path, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A small, uneven section on the pavement near the curb on the left side.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A red and white structure on the right side of the path, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Debris and litter scattered on the right side near the wall.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Vehicle approaching from the distance",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 16.0,
+      "description": "Uneven pavement with visible cracks and potholes",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Debris and objects on the right side of the path near the fence, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Manhole cover on the road",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Approaching pedestrians in the distance",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A person with a bicycle is crossing the path ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Uneven pavement with visible cracks and patches.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A large truck is parked in the middle of the road ahead, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "The sidewalk on the right side is partially blocked by a fence and debris, which could impede safe walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A small manhole cover is visible on the road, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 36.0,
+      "description": "A white truck is parked on the right side of the street, potentially obstructing the view of oncoming traffic or pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A small puddle is visible on the road, which could be slippery.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "The sidewalk on the right side has a curb that could be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "The road surface appears uneven with visible patches and cracks, which could cause tripping or difficulty in walking.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A manhole cover is visible on the right side of the path, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A white car parked on the left side near the edge of the path, which could be a hazard if vehicles move unexpectedly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "A pothole visible on the right side of the path near the truck, which could cause tripping or vehicle damage.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "A person walking on the right side of the path, which may require the pedestrian to adjust their route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "A truck parked on the right side of the street, which could obstruct the view of oncoming traffic or pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Uneven pavement with a small rock visible on the ground, which could cause a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.13333333333333,
+      "description": "A white truck is parked on the right side of the road, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.13333333333333,
+      "description": "A small bird is on the ground near the right edge of the path, which could move suddenly.",
+      "risk_level": "low"
+    }
+  ]
+}

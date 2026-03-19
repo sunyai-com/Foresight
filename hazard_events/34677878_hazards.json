@@ -1,0 +1,51 @@
+{
+  "video_id": 34677878,
+  "video_title": "busy street scene with pedestrians and shops",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34677878_1920x1080_na.mp4",
+  "duration": 20,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Several people walking and standing in the path, which may cause tripping or sudden movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 20.0,
+      "description": "Potted plants on the sidewalk that could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 20.183333333333334,
+      "description": "A motorcycle parked on the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 12.0,
+      "description": "Several people are walking in both directions, which could increase the risk of collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with a mix of cobblestones and tiles.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 20.183333333333334,
+      "description": "Several people walking in the path, which may cause crowding and require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.183333333333334,
+      "description": "The sidewalk has a patterned surface which may be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    }
+  ]
+}

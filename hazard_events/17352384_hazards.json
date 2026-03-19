@@ -1,0 +1,39 @@
+{
+  "video_id": 17352384,
+  "video_title": "man walking seeing the view from a cruiseship",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/17352384_540x960_sd.mp4",
+  "duration": 14,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The shadow of an object or person is visible on the ground, which could indicate an obstacle or something to be cautious of.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is approaching a curb with a red and white painted section, indicating a potential change in elevation or a hazard like a step or drop.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is walking on a wet surface, which could be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The edge of the deck is close to the railing, and there is a lifebuoy attached to the railing. A low vision person should be cautious to stay well within the safe walking area to avoid tripping over the edge or accidentally knocking into the railing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The deck surface has a painted area with red and white stripes, which may be a wet or slippery area. A low vision person should be cautious while walking over this section to avoid slipping.",
+      "risk_level": "middle"
+    }
+  ]
+}

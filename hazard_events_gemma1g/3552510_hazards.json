@@ -1,0 +1,123 @@
+{
+  "video_id": 3552510,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3552510_960x540_sd.mp4",
+  "duration": 23.757066666666667,
+  "hazard_count": 19,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: bus, person on scooter, person on bicycle, bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: person on scooter, truck, person on bicycle, bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "Obstacles in path: person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "High-risk objects detected: bus, person on scooter, person on bicycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.0,
+      "description": "Obstacles in path: person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: person on bicycle, person on scooter, truck, bus, bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "Obstacles in path: person, garbage bin, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: person on scooter, bicycle, truck, bus, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "Obstacles in path: person, garbage bin, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "High-risk objects detected: bus, person on scooter, person on bicycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "Obstacles in path: person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.0,
+      "description": "High-risk objects detected: bus, person on scooter, person on bicycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.0,
+      "description": "Obstacles in path: person, garbage bin, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "High-risk objects detected: person on scooter, truck, bus, car, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.0,
+      "description": "Obstacles in path: person, garbage bin, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "High-risk objects detected: person on scooter, truck, bus, car, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.0,
+      "description": "Obstacles in path: person, garbage bin, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.757066666666667,
+      "description": "High-risk objects detected: bus, person on scooter, person on bicycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.757066666666667,
+      "description": "Obstacles in path: person, pedestrian, garbage bin, trash can",
+      "risk_level": "middle"
+    }
+  ]
+}

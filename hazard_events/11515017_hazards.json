@@ -1,0 +1,21 @@
+{
+  "video_id": 11515017,
+  "video_title": "walking on a foggy forest path",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11515017_960x540_sd.mp4",
+  "duration": 26,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The path is covered with a thin layer of snow or frost, which can make it slippery and difficult to walk on.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The fog significantly reduces visibility, making it difficult to see obstacles or changes in the path ahead.",
+      "risk_level": "high"
+    }
+  ]
+}

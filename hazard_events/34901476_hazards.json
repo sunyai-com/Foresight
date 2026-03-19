@@ -1,0 +1,87 @@
+{
+  "video_id": 34901476,
+  "video_title": "urban street scene with pedestrians and traffic",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34901476_1920x1080_na.mp4",
+  "duration": 13,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person on a scooter is approaching from behind on the sidewalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A bus is parked close to the sidewalk, which could pose a risk if it starts moving or if someone tries to cross in front of it.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Several parked cars along the fence, which could obstruct the path or be a risk if a vehicle moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A man walking in the pedestrian path, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person on a scooter approaching from the direction of the vehicles, which could pose a risk if they enter the pedestrian path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A crowded area with many pedestrians, increasing the risk of collisions or sudden movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A busy street with moving vehicles, including a yellow taxi and a bus, which could pose a risk if a vehicle were to suddenly stop or turn.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with potential tripping hazards, especially for low vision individuals.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A metal fence separating the pedestrian path from the street, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking in the same direction; be aware of sudden movements or people stepping off the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 13.680333333333333,
+      "description": "Vehicles parked along the street, including a bus, may pose a risk if they start moving or if pedestrians cross in front of them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white bus with the label \"havait\" is parked on the road, potentially obstructing the path for other vehicles and pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.680333333333333,
+      "description": "Metal fence in the foreground, which could obstruct the pedestrian's path or require careful navigation.",
+      "risk_level": "middle"
+    }
+  ]
+}

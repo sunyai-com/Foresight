@@ -1,0 +1,15 @@
+{
+  "video_id": 5373223,
+  "video_title": "people walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5373223_960x540_sd.mp4",
+  "duration": 14,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person with a backpack walking past the entrance, potentially obstructing the path or causing distraction.",
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "video_id": 34013127,
+  "video_title": "urban street walk in london busy city scene",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34013127_1920x1080_na.mp4",
+  "duration": 20,
+  "hazard_count": 16,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person with a backpack is walking on the road, potentially crossing into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A low wall on the left side of the road could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person with a backpack walking ahead on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The sidewalk is narrow, with pedestrians close to the wall, which could limit maneuverability.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A cyclist is approaching from the left side of the path, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person in a white coat walking towards the pedestrian's path, potentially causing a collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A black trash bin on the sidewalk that could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person walking in the opposite direction on the sidewalk, which could lead to a collision if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A person with a backpack walking close to the edge of the sidewalk, potentially causing a collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A group of pedestrians walking in the same direction, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A red vehicle (possibly a bus) parked on the left side of the street, which could pose a risk if it starts moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A black trash bin on the sidewalk, which could be an obstacle.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A person sitting on the street to the left, potentially obstructing the path or causing distraction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A scooter parked on the road close to the pedestrian path, which could be a tripping hazard or cause distraction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person with a backpack is walking on the sidewalk close to the edge, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A black bollard is present on the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    }
+  ]
+}

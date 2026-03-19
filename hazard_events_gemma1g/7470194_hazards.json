@@ -1,0 +1,15 @@
+{
+  "video_id": 7470194,
+  "video_title": "people walking on the streets",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7470194_960x540_sd.mp4",
+  "duration": 10.385375,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle, bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

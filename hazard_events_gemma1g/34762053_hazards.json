@@ -1,0 +1,21 @@
+{
+  "video_id": 34762053,
+  "video_title": "bustling city street in urban turkey",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34762053_1920x1080_na.mp4",
+  "duration": 11.316666666666666,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 11.316666666666666,
+      "description": "High-risk objects detected: bus, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

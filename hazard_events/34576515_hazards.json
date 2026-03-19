@@ -1,0 +1,165 @@
+{
+  "video_id": 34576515,
+  "video_title": "urban walk on modern pedestrian bridge",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34576515_1920x1080_na.mp4",
+  "duration": 40,
+  "hazard_count": 26,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A concrete staircase with a metal railing is visible to the right, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "A person is standing near the staircase, which could obstruct the walking path or require the pedestrian to navigate around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A steep concrete staircase with no visible handrail on the right side, which could pose a tripping or slipping risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A metal railing and steps are visible, which could be obstacles in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A yellow vehicle is visible in the background, indicating potential vehicle traffic nearby.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person is walking down a steep, uneven concrete slope with no visible handrails, which could pose a slipping or tripping risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A metal railing at the bottom of the slope, which could be an obstacle if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person is walking up a steep concrete incline, which may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "There are metal railings and steps on the left side, which could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 20.0,
+      "description": "The path is narrow with a tree trunk in the middle, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 26.0,
+      "description": "Uneven and potentially slippery concrete surface with visible patches and debris.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Narrow path with obstacles on both sides",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Steps leading up to a higher level, requiring careful navigation.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Steps at the bottom of the path that need to be navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Narrow path with a tree trunk close to the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "The staircase is wet, which could make it slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 32.0,
+      "description": "A person is walking down a steep, uneven concrete staircase with no visible handrail on the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 32.0,
+      "description": "There are trees and branches close to the staircase, which could obstruct the path or fall.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Uneven and potentially slippery steps due to wear and debris, which could cause falls.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "A person is walking down a steep concrete staircase ahead in the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "A metal railing is present, but uneven and potentially unstable, near the staircase.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Uneven and potentially slippery steps on the staircase, which could increase the risk of falling.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 40.0,
+      "description": "A steep concrete staircase with no visible handrail on one side, which could be difficult to navigate safely for a low vision person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 40.72,
+      "description": "A tree partially obstructing the view of the staircase, which could pose a tripping hazard or make it difficult to see obstacles on the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "A metal railing with an X-shaped design at the bottom of the stairs, which might be difficult to grip or navigate around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 40.72,
+      "description": "A metal railing and steps are visible, indicating a potential change in elevation that needs to be navigated carefully.",
+      "risk_level": "middle"
+    }
+  ]
+}

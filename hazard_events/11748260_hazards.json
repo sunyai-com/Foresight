@@ -1,0 +1,15 @@
+{
+  "video_id": 11748260,
+  "video_title": "point of view of a woman walking on the beach",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11748260_540x960_sd.mp4",
+  "duration": 18,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven wet pavement with potential for slipping.",
+      "risk_level": "middle"
+    }
+  ]
+}

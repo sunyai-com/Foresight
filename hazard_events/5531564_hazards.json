@@ -1,0 +1,69 @@
+{
+  "video_id": 5531564,
+  "video_title": "a couple crossing the street holding hands",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5531564_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black pickup truck is driving on the road, potentially obstructing the pedestrian's path or turning.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, which may create a tripping hazard or require attention to traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A small white dog on a leash, which could potentially move unpredictably and cause tripping or require sudden stops.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A pedestrian crossing with vehicles approaching, including a black SUV and a teal car, which pose a risk of collision if not navigated carefully.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person pushing a cart in the background, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement at the edge of the crosswalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Nearby parked vehicle that could obstruct the path or be involved in an accident.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian is near a crosswalk, and there are other pedestrians in the background, indicating a busy area with potential for more traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.302958333333333,
+      "description": "A green car is approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.302958333333333,
+      "description": "Uneven pavement at the edge of the crosswalk.",
+      "risk_level": "middle"
+    }
+  ]
+}

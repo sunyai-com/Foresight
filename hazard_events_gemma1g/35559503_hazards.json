@@ -1,0 +1,15 @@
+{
+  "video_id": 35559503,
+  "video_title": "busy urban street intersection in istanbul",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35559503_1920x1080_na.mp4",
+  "duration": 13.2132,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 13.2132,
+      "description": "High-risk objects detected: vehicle, truck, car, person on bicycle, motorcycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

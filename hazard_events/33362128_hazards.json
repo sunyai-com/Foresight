@@ -1,0 +1,51 @@
+{
+  "video_id": 33362128,
+  "video_title": "charming european street with pedestrians strolling",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33362128_1440x2560_na.mp4",
+  "duration": 10,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking in the path may obstruct the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Outdoor café tables and chairs can be obstacles in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven cobblestone pavement which can be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.633333333333333,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.633333333333333,
+      "description": "Outdoor seating area with tables and chairs that could be in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.633333333333333,
+      "description": "Uneven cobblestone pavement can cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    }
+  ]
+}

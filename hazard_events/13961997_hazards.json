@@ -1,0 +1,27 @@
+{
+  "video_id": 13961997,
+  "video_title": "facade of building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13961997_540x960_sd.mp4",
+  "duration": 9,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking near the entrance, which could create a risk of collision if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A bicycle parked on the sidewalk near the entrance of the building, which could obstruct the path or be knocked over.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A raised curb at the entrance of the building, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

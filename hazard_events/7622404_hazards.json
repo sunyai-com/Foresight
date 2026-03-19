@@ -1,0 +1,183 @@
+{
+  "video_id": 7622404,
+  "video_title": "going down the spiral stairs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7622404_960x506_sd.mp4",
+  "duration": 47,
+  "hazard_count": 29,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The individuals are descending a metal staircase with no visible handrail on the right side, which could pose a tripping or falling risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "The metal staircase has ornate railings that could be slippery, especially if wet, increasing the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "The individuals are descending a set of stairs with metal railings. The stairs are a potential tripping hazard, especially for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The metal railing may obstruct the view of approaching vehicles or pedestrians at the bottom of the stairs.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian is wearing a scarf and coat, which may obstruct their vision or balance, especially when navigating stairs.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "The pedestrian is descending a set of stairs with a metal railing. The stairs are narrow and the railing may not provide sufficient support for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The person is holding onto a metal railing, which may obstruct their path or balance if they need to move quickly.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The pedestrian is descending stairs, which can be slippery and require careful footing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A set of stairs with a metal railing that the pedestrian needs to navigate carefully.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The stairs have ornate railings that may be difficult to grip securely, increasing the risk of slipping or losing balance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The pedestrian is descending a narrow staircase with no handrail on one side, which could be unstable and pose a tripping risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The staircase is part of an external fire escape, which may have uneven or slippery steps.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person is bending down near the stairs, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The stairs have a narrow walking path with a handrail on one side, which could be difficult for a low vision person to navigate safely.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A person with a cane is descending a narrow staircase with ornate railings, which could pose a tripping or collision risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "The staircase is partially covered by an overhang, creating a potential tripping hazard if not carefully navigated.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "The person is descending a metal staircase with ornate railings, which could be slippery and pose a tripping risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "The area under the staircase is dark, which could obscure potential obstacles or hazards on the ground.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The pedestrian is walking near a metal railing which could be slippery, especially if touched.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "The pedestrian is approaching a set of stairs with ornate metal railings. The stairs may have uneven steps or edges that are difficult to see.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "The area around the staircase appears to be a narrow walkway with potential obstacles such as hanging objects or uneven surfaces.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A person wearing a purple hat and scarf is walking in the vicinity, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 32.0,
+      "description": "A person with pink and white hair is descending a metal staircase, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 34.0,
+      "description": "The metal staircase has intricate designs and could be difficult to see, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "A person standing near the staircase, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "A set of stairs with a metal railing is directly in front of the walking path, which could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "The area appears to be a narrow path with potential obstacles like the railing and steps, which could be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 46.0,
+      "time_end": 46.8,
+      "description": "Metal staircase with ornate railings and steps, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 46.0,
+      "time_end": 46.8,
+      "description": "Narrow walkway with a metal staircase close to the walking path, requiring careful navigation.",
+      "risk_level": "middle"
+    }
+  ]
+}

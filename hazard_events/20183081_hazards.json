@@ -1,0 +1,39 @@
+{
+  "video_id": 20183081,
+  "video_title": "timelapse",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/20183081_540x960_sd.mp4",
+  "duration": 20,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A vehicle is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Cracks in the road surface that could affect balance or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A vehicle approaching from the opposite direction on a two-lane road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Snow patches on the roadside, which could indicate icy conditions if present on the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven or icy road surface, potentially slippery.",
+      "risk_level": "middle"
+    }
+  ]
+}

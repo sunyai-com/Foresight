@@ -1,0 +1,57 @@
+{
+  "video_id": 32452117,
+  "video_title": "urban stroll city walk to building entrance",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32452117_1920x1080_na.mp4",
+  "duration": 12,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The entrance has a step with a drop-off, and there are no visible handrails or warning signs.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The presence of potted plants and a trash can near the entrance could pose a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The area in front of the entrance has a slight elevation change with a ramp, which may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The entrance has a step with a drop-off, which could be difficult to see for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven ground near the entrance with green objects that could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.58,
+      "description": "Two people walking towards an open doorway with a potential tripping hazard (green objects) near the entrance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Two people entering a doorway, potentially blocking the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.58,
+      "description": "Two flower boxes on the left side of the doorway, could obstruct the walking path.",
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "video_id": 7251549,
+  "video_title": "a man walking crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7251549_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing in front of the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Bollards on both sides of the pedestrian crossing, could be tripping hazards.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Bicycles parked on the right side of the frame, could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing with low visibility at night.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A pedestrian crossing with a vehicle approaching from the opposite direction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement near the pedestrian crossing.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "Bollards along the sidewalk that could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 13.04,
+      "description": "A vehicle approaching from the opposite direction with headlights on, which could be blinding in low light conditions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 13.04,
+      "description": "A pedestrian is standing in the middle of the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

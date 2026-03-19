@@ -1,0 +1,51 @@
+{
+  "video_id": 5665057,
+  "video_title": "a woman walking on a sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5665057_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Steps leading up to a building entrance. Low vision individuals should be aware of the steps to avoid tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing with a green walking signal, but a red traffic light for vehicles is visible. Low vision individuals should be cautious of oncoming vehicles when crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A curb with a drop-off near the pedestrian crossing. Low vision individuals should be cautious of the curb to avoid tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "There is a green waste bin and a bag of garbage on the sidewalk near the curb, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.56,
+      "description": "A pedestrian is waiting to cross the street at a red light. Vehicles may approach from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.56,
+      "description": "A pedestrian is standing near the edge of the sidewalk, close to the road, which could obstruct the view of oncoming traffic for the low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.56,
+      "description": "The road has a slight curve, which may make it difficult for a low vision person to judge the distance and speed of oncoming vehicles.",
+      "risk_level": "middle"
+    }
+  ]
+}

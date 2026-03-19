@@ -1,0 +1,15 @@
+{
+  "video_id": 34912468,
+  "video_title": "dynamic outdoor basketball game action",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34912468_1920x1080_na.mp4",
+  "duration": 9.916666666666666,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 9.916666666666666,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

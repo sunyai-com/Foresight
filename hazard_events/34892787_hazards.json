@@ -1,0 +1,111 @@
+{
+  "video_id": 34892787,
+  "video_title": "busy pedestrian crossing in urban city scene",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34892787_1920x1080_na.mp4",
+  "duration": 20,
+  "hazard_count": 17,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A white van with its rear door open, which could pose a tripping hazard or obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Vehicles, including a yellow taxi, stopped at the crosswalk, posing a risk if they start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The crosswalk markings may be difficult to see for a low vision person, increasing the risk of misstepping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicles approaching from multiple directions, including a white van and a yellow taxi, which could obstruct the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 16.0,
+      "description": "Pedestrians crossing in different directions, which could cause confusion or collisions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A pedestrian with a guide dog crossing the street, which may require extra caution from other pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Vehicles approaching from the right, including a yellow taxi, which could obstruct the crosswalk or stop suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person walking alone on the crosswalk, potentially creating a distraction for other pedestrians and increasing the risk of accidents.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A pedestrian using a phone while crossing, which may distract them and increase the risk of not noticing oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles approaching from the right side of the crosswalk, including a yellow taxi and a white car.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Vehicles parked closely on the right side, posing a risk if opening doors.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A man walking across the street from the left to the right, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.166666666666668,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles parked closely on the right side, creating a narrow path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A man walking across the street from right to left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.166666666666668,
+      "description": "Vehicles, including taxis, stopped at the crosswalk, posing a risk if they start moving.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "video_id": 13792872,
+  "video_title": "dog on leash walking on sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13792872_540x960_sd.mp4",
+  "duration": 5,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A Dalmatian dog on a leash walking along the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian walking across the path, which may require the walker to adjust their route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.9059,
+      "description": "A dog walking on the sidewalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.9059,
+      "description": "A metal pipe and a manhole cover are on the sidewalk, which could be tripping hazards.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "video_id": 7578131,
+  "video_title": "woman crossing the pedestrian",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7578131_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street with a traffic light showing a walking signal, but vehicles may still be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing the street, potentially obstructing the path of a low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles approaching at the intersection, posing a risk if not fully visible to a low vision person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "Person on a scooter approaching from the right side.",
+      "risk_level": "high"
+    }
+  ]
+}

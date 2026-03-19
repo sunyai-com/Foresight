@@ -1,0 +1,15 @@
+{
+  "video_id": 5536148,
+  "video_title": "two women crossing the street while talking to each other",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5536148_540x960_sd.mp4",
+  "duration": 6,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

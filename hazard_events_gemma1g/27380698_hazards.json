@@ -1,0 +1,15 @@
+{
+  "video_id": 27380698,
+  "video_title": "senderos peatonales bogota",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27380698_1920x1080_na.mp4",
+  "duration": 35.5355,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 22.0,
+      "time_end": 33.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle, bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

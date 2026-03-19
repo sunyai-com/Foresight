@@ -1,0 +1,33 @@
+{
+  "video_id": 8126712,
+  "video_title": "elderly men in trendy outfits walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8126712_540x960_sd.mp4",
+  "duration": 15,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Orange traffic cone on the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, which may require attention to avoid collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Three people standing in the pedestrian path, potentially obstructing movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles visible in the background, potential traffic hazard if crossing.",
+      "risk_level": "high"
+    }
+  ]
+}

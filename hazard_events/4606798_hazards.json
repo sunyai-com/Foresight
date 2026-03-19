@@ -1,0 +1,105 @@
+{
+  "video_id": 4606798,
+  "video_title": "a hiker walking on the edge of a cliff",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4606798_960x540_sd.mp4",
+  "duration": 29,
+  "hazard_count": 16,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Loose and unstable footing on rocky terrain.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Presence of dry twigs and branches on the ground, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven and slippery rock surface with patches of moss and lichen.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Dense vegetation on the right side of the path, which could obstruct the walking path or cause tripping if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Steep incline with potential for slipping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 14.0,
+      "description": "Uneven and rocky terrain with loose vegetation and debris.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Presence of dry branches and roots on the ground, which can be slippery or obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A narrow path between large rocks, requiring careful stepping to avoid missteps.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Presence of small plants and roots protruding from the ground, which can be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 22.0,
+      "description": "Uneven and potentially slippery rock surface, which can be difficult to navigate.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 22.0,
+      "description": "Steep drop-off visible at the edge of the rocky area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Large rocks on the edge of a cliff, which could be a tripping hazard or lead to a fall if not navigated carefully.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Edge of a cliff or steep drop visible in the frame, posing a risk of falling.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.875,
+      "description": "Uneven and rocky terrain with potential for slipping or tripping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 28.875,
+      "description": "Presence of loose rocks that could shift underfoot.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 28.875,
+      "description": "Vegetation growing in cracks, which could obscure footing.",
+      "risk_level": "middle"
+    }
+  ]
+}

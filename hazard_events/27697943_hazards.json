@@ -1,0 +1,33 @@
+{
+  "video_id": 27697943,
+  "video_title": "pedestrians crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27697943_1080x1920_na.mp4",
+  "duration": 11,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven transition between the sidewalk and the street, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 11.86185,
+      "description": "Crowded pedestrian area with people walking in various directions, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Presence of a statue and lampposts which could be obstacles if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.86185,
+      "description": "Uneven pavement with a noticeable step or curb in the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

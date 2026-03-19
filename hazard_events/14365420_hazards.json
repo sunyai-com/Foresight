@@ -1,0 +1,81 @@
+{
+  "video_id": 14365420,
+  "video_title": "pedestrians in the streets of toronto city in ontario canada",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14365420_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street, some may be in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Orange taxi approaching from the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Cyclist on the left side of the frame, potentially moving into the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Man in a black shirt carrying shopping bags, which could obstruct his path or cause him to trip.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with a manhole cover, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A car is stopped at the crosswalk, posing a risk if it suddenly moves.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement near the curb, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrians and cyclists crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A manhole cover is visible on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.5115,
+      "description": "A curb is present at the edge of the sidewalk, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.5115,
+      "description": "A cyclist is present on the right side of the frame, near the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.5115,
+      "description": "A group of people is gathered on the left side, potentially obstructing the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

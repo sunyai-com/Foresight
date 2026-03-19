@@ -1,0 +1,39 @@
+{
+  "video_id": 19229631,
+  "video_title": "a group of people walking down a street with bicycles",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19229631_960x540_sd.mp4",
+  "duration": 20,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A group of people walking ahead, which may slow down the pace or cause sudden stops.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 20.466666666666665,
+      "description": "Bicycles parked on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking in both directions, which could lead to collisions if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 20.0,
+      "description": "A group of pedestrians walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.466666666666665,
+      "description": "A person in a red jacket walking on the left side, potentially moving into the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "video_id": 6002533,
+  "video_title": "man crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6002533_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A pedestrian is crossing the street, and there is a \"Do Not Enter\" sign indicating a one-way street. Vehicles may be approaching from the right.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A mailbox and a fire hydrant are on the sidewalk near the crosswalk, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A cyclist is passing through the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian is crossing the street from the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven sidewalk with a curb that could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A pedestrian walking on the sidewalk close to the edge, which could obstruct the path or cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Pedestrian crossing the street with a \"Do Not Enter\" sign indicating a one-way street, which may cause confusion or risk of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.011000000000001,
+      "description": "Pedestrian crossing the street without a clear view of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.011000000000001,
+      "description": "\"No Turn on Red\" sign indicating restrictions at the intersection.",
+      "risk_level": "middle"
+    }
+  ]
+}

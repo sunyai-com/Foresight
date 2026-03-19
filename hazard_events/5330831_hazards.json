@@ -1,0 +1,87 @@
+{
+  "video_id": 5330831,
+  "video_title": "people walking on sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5330831_960x540_sd.mp4",
+  "duration": 16,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street with potential for sudden movement or stopping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Red traffic light indicating vehicles may proceed, posing a risk if pedestrians start crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person with a cane and bags, which may affect their balance or visibility.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red traffic light indicating that vehicles may proceed, posing a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Red traffic light indicating that vehicles may proceed, creating a risk of oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Red traffic light indicating vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person pushing a stroller, which could move unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black trash bin near the edge of the sidewalk, which could be tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person walking on the right side near the curb, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person sitting on the curb near the pedestrian crossing, which could be an obstacle in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.648966666666666,
+      "description": "Pedestrians crossing the street, including one with a suitcase, which could obstruct the path or create a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.648966666666666,
+      "description": "A black post near the pedestrian crossing, which could be a tripping hazard or obstacle.",
+      "risk_level": "middle"
+    }
+  ]
+}

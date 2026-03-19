@@ -1,0 +1,63 @@
+{
+  "video_id": 2912917,
+  "video_title": "people on a footbridge of steel and wooden floors",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/2912917_960x506_sd.mp4",
+  "duration": 21,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A cyclist approaching from behind on the same path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Uneven wooden planks on the bridge path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A cyclist is approaching from the opposite direction on the same path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A cyclist is approaching from the left side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A cyclist is riding on the pedestrian path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The bridge has a narrow path with people walking in both directions, increasing the risk of collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Potential for sudden movements from other pedestrians or cyclists.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 21.166666666666668,
+      "description": "Crowded pedestrian bridge with people walking and cycling in both directions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 21.166666666666668,
+      "description": "A cyclist is approaching from the opposite direction on the bridge.",
+      "risk_level": "middle"
+    }
+  ]
+}

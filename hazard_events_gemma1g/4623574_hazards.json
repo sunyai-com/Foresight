@@ -1,0 +1,27 @@
+{
+  "video_id": 4623574,
+  "video_title": "people holding placards and protesting",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4623574_960x540_sd.mp4",
+  "duration": 22.583333333333332,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 19.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

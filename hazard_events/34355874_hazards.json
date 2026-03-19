@@ -1,0 +1,99 @@
+{
+  "video_id": 34355874,
+  "video_title": "rainy autumn walk with umbrella",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34355874_1440x2560_na.mp4",
+  "duration": 12,
+  "hazard_count": 15,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A moving orange car is passing by on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A moving black van is passing by on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person with an umbrella is walking near a tree on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A vehicle is approaching from the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is walking near the edge of the sidewalk, close to the road, which increases the risk of being hit by a vehicle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The ground is covered with fallen leaves, which can be slippery and cause tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A pedestrian with an umbrella is walking near the edge of the sidewalk, close to the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A moving vehicle is passing by on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A pedestrian with an umbrella is walking near the edge of the sidewalk, which could be a tripping hazard or cause them to step off the curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Approaching vehicle (black car) from the right side, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Approaching vehicle (white SUV) from the left side, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A moving vehicle (blue car) approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A pedestrian with an umbrella walking along the sidewalk, potentially obstructing the view of oncoming vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.533333333333333,
+      "description": "A moving vehicle (white SUV) passing by on the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.533333333333333,
+      "description": "A person with an umbrella is walking near the edge of the sidewalk, which could be a tripping hazard or an obstacle in the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

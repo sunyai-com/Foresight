@@ -1,0 +1,15 @@
+{
+  "video_id": 5402315,
+  "video_title": "people walking on the city",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5402315_960x540_sd.mp4",
+  "duration": 28.294933333333333,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "High-risk objects detected: car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

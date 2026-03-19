@@ -1,0 +1,15 @@
+{
+  "video_id": 854368,
+  "video_title": "woman walking around in the rain",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/854368_960x540_sd.mp4",
+  "duration": 22.0,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Person on scooter approaching vehicle from right.",
+      "risk_level": "high"
+    }
+  ]
+}

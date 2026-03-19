@@ -1,0 +1,69 @@
+{
+  "video_id": 3226454,
+  "video_title": "a man walking by the roadside in the city at nighttime",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3226454_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The sidewalk appears to be wet, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is walking near the edge of the sidewalk, close to the road where vehicles are present.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A busy street with multiple vehicles approaching and parked cars on the side. The pedestrian should be cautious of moving vehicles and potential sudden stops.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person on a bicycle is approaching from the right side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is walking on a sidewalk with a curb, which could be difficult to navigate in low vision conditions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The sidewalk appears to be wet, which could make it slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Approaching vehicles and motorcycles on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing the road ahead, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.48,
+      "description": "Vehicles approaching from the left side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.48,
+      "description": "A cyclist moving in the same direction as the pedestrian, which could require sharing the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

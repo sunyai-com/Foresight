@@ -1,0 +1,63 @@
+{
+  "video_id": 6421473,
+  "video_title": "a woman crossing a pedestrian lane",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6421473_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is approaching a curb that may be difficult to navigate safely, especially for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A vehicle is approaching from the left, which could pose a risk if the pedestrian does not maintain awareness.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is stepping onto the crosswalk, which requires attention to ensure safe crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven or wet crosswalk surface, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Approaching vehicle from the right side of the frame, potentially entering the crosswalk area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pedestrian crossing with worn-out zebra stripes.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A pedestrian crossing with a person standing on it, potentially obstructing the path for other pedestrians or vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.1,
+      "description": "A curb at the edge of the pedestrian crossing, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 13.1,
+      "description": "The pedestrian is crossing a zebra crossing, which may be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

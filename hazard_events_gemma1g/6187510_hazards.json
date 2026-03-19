@@ -1,0 +1,39 @@
+{
+  "video_id": 6187510,
+  "video_title": "people in the busy street of london during a christmas night",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6187510_960x540_sd.mp4",
+  "duration": 34.667966666666665,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.667966666666665,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.667966666666665,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    }
+  ]
+}

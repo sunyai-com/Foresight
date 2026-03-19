@@ -1,0 +1,51 @@
+{
+  "video_id": 34762053,
+  "video_title": "bustling city street in urban turkey",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34762053_1920x1080_na.mp4",
+  "duration": 11,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Vehicles, including a yellow taxi, on the left side of the frame, posing a risk if they move.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 11.316666666666666,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicles, including a visible orange car, near the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Steps leading up to a raised area on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with shadows, which may be difficult to see and could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.316666666666666,
+      "description": "A red traffic light indicating vehicles may be stopping or starting.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.316666666666666,
+      "description": "A parked orange car on the left side, which could be a hazard if vehicles are moving.",
+      "risk_level": "middle"
+    }
+  ]
+}

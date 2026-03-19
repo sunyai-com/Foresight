@@ -1,0 +1,15 @@
+{
+  "video_id": 4615547,
+  "video_title": "a person driving a motorcycle",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4615547_960x540_sd.mp4",
+  "duration": 36.75,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 24.0,
+      "time_end": 35.0,
+      "description": "High-risk objects detected: car, person on scooter, motorcycle, person on bicycle, truck",
+      "risk_level": "high"
+    }
+  ]
+}

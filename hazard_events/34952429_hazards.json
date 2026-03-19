@@ -1,0 +1,183 @@
+{
+  "video_id": 34952429,
+  "video_title": "bustling street with motorbikes and pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34952429_1920x1080_na.mp4",
+  "duration": 40,
+  "hazard_count": 29,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person on a bicycle is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person pushing a cart is in the pedestrian's path, potentially obstructing movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A group of people on motorbikes is gathered on the right side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A motorbike is stationary on the right side of the frame, close to the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A vehicle (taxi) is approaching from the left side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 14.0,
+      "description": "A green truck is parked on the right side, close to the pedestrian's path, which could pose a tripping hazard or require caution when passing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 18.0,
+      "description": "Pedestrians are gathered near the edge of the road, which could create a tripping hazard or obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A motorcyclist is present near the vehicle, which could pose a risk if the motorcyclist moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A group of people is gathered near the parked vehicles, which could create a crowded area and potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A vehicle is approaching from the left side of the frame, posing a risk if it moves into the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A blue car is moving forward in the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A motorbike with a rider in blue is approaching from the left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A motorbike with a rider in red is stationary on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "There is a visible crack in the pavement, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "A blue car is parked on the road, potentially obstructing pedestrian movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A white car is parked on the left side, close to the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "A motorcycle with a red helmet is parked on the right side, close to the edge of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "A motorcyclist is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 30.0,
+      "description": "A visible crack or pothole in the road near the edge of the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "Approaching motorbike on the right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 40.0,
+      "description": "Approaching motorbikes and pedestrians from the right side, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Two children on scooters approaching from the opposite direction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "A motorcycle is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "A group of people, some on motorcycles, are gathered on the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 40.0,
+      "description": "A white car is parked on the left side of the road, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 40.0,
+      "description": "A yellow vehicle is parked on the right side of the pedestrian crossing, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 40.0,
+      "description": "A motorcycle is approaching from the left side, which could pose a collision risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 40.31166666666667,
+      "description": "A yellow auto-rickshaw and a purple truck are parked on the road, blocking the pedestrian's path. There are also motorcyclists nearby.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 40.31166666666667,
+      "description": "Motorcyclists are present, which could pose a risk if they move suddenly.",
+      "risk_level": "high"
+    }
+  ]
+}

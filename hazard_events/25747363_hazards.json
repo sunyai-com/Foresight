@@ -1,0 +1,81 @@
+{
+  "video_id": 25747363,
+  "video_title": "people walking down the street with their dogs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/25747363_1920x1080_na.mp4",
+  "duration": 19,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A blue directional signpost in the middle of the path, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "A group of pedestrians crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement near the curb where pedestrians are gathered.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Road sign indicating a pedestrian crossing, alerting to potential vehicle traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement near the curb where pedestrians are crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street, including a person with a stroller.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A yellow sign indicating a merging traffic lane, which could be confusing for navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A blue circular sign with a white arrow indicating a mandatory direction, which could be confusing for navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A yellow sign indicating a pedestrian crossing ahead, alerting to potential vehicle traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 19.2,
+      "description": "Pedestrians crossing the street, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A yellow pole with a blue sign indicating a pedestrian crossing, which could be a boundary marker.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.2,
+      "description": "Uneven pavement near the curb where pedestrians are gathered.",
+      "risk_level": "middle"
+    }
+  ]
+}

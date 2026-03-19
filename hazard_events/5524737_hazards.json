@@ -1,0 +1,75 @@
+{
+  "video_id": 5524737,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5524737_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A dog walking in the path, which could suddenly move and cause a collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Wet patches on the ground, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Bicycles parked along the side, which could be obstacles or fall over.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with raised and sunken sections, potentially causing tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A dog on a leash walking in the path, potentially obstructing the pedestrian's way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A busy street with people and vehicles, increasing the risk of accidents.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Goats on the path ahead may obstruct movement and cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians and market activity on both sides can cause sudden movements and obstructions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.6096,
+      "description": "Goats on the walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.6096,
+      "description": "Bicycles parked close to the walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.6096,
+      "description": "Uneven pavement with a crack",
+      "risk_level": "low"
+    }
+  ]
+}

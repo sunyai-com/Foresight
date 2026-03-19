@@ -1,0 +1,15 @@
+{
+  "video_id": 5531564,
+  "video_title": "a couple crossing the street holding hands",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5531564_960x540_sd.mp4",
+  "duration": 11.302958333333333,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 10.0,
+      "time_end": 11.302958333333333,
+      "description": "Close proximity of people and objects creating a high risk of collision",
+      "risk_level": "high"
+    }
+  ]
+}

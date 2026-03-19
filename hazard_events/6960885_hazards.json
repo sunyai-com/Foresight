@@ -1,0 +1,87 @@
+{
+  "video_id": 6960885,
+  "video_title": "a person walking on rocks in a stream",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6960885_960x540_sd.mp4",
+  "duration": 19,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Presence of a large log that could obstruct the path or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven and slippery rock surface with loose leaves and debris.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven and potentially unstable footing due to the natural terrain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Presence of water puddles on the rocks, increasing the risk of slipping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Loose leaves and twigs on the path that could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Loose and unstable rocks that could cause tripping or slipping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Narrow path with limited space to maneuver.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 18.785433333333334,
+      "description": "Uneven and slippery path with moss-covered rocks and wet leaves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Presence of a small puddle or wet area, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Loose leaves and debris on the ground, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Loose and uneven stones on the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Puddles of water on the path, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.785433333333334,
+      "description": "Uneven and potentially slippery path with rocks and roots.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "video_id": 4615494,
+  "video_title": "a person walking while holding a cup",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4615494_960x540_sd.mp4",
+  "duration": 33,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A child in a pink dress is walking ahead on the sidewalk, potentially moving unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "The sidewalk has a curved section with some grass and debris, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "A child in a pink dress is standing near the edge of the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "The sidewalk has visible cracks and uneven sections, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "There are parked cars along the left side of the sidewalk, which could pose a risk if a car door suddenly opens or if a vehicle moves unexpectedly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven pavement with grass growing between the cracks.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A wooden post near the sidewalk edge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Uneven pavement with grass growing between the cracks.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A red object (possibly a toy or tool) on the grass near the sidewalk.",
+      "risk_level": "low"
+    }
+  ]
+}

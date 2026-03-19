@@ -1,0 +1,69 @@
+{
+  "video_id": 8629579,
+  "video_title": "a couple crossing a road with their dog",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8629579_506x960_sd.mp4",
+  "duration": 9,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement at the edge of the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing with potential vehicle traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A vehicle approaching from the distance on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing with a dog, which may obstruct the path or distract attention.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing with a person walking a dog on the right side of the frame.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing with a person walking a dog on the left side of the frame.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.36,
+      "description": "A pedestrian crossing with yellow and white stripes is visible ahead. Drivers may not see a low vision person crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.36,
+      "description": "A vehicle is approaching from the opposite direction. It may not stop in time if the low vision person suddenly enters the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.36,
+      "description": "The sidewalk on the right side is slightly elevated, which could be a tripping hazard if not carefully navigated.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.36,
+      "description": "There are street lamps and bollards on the left side of the path, which could be obstacles if not navigated around carefully.",
+      "risk_level": "middle"
+    }
+  ]
+}

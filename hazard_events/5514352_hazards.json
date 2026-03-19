@@ -1,0 +1,171 @@
+{
+  "video_id": 5514352,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5514352_960x540_sd.mp4",
+  "duration": 33,
+  "hazard_count": 27,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A yellow fire hydrant is located near the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles are present on the road, and traffic lights are visible, indicating potential vehicle movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A green trash bin is located near the pedestrian's path, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is approaching a curb that may be difficult to see, potentially tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A pedestrian is walking towards a street with visible traffic, including cars and a potential for oncoming vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A curb and a trash can near the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "A person standing near the edge of the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Vehicles visible in the background, including a school bus, indicating potential traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person in a blue hoodie walking towards the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Vehicles are visible on the road, and the traffic light is red, indicating potential oncoming traffic when the light changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A person in a blue hoodie is walking towards the street, potentially crossing without checking traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A green trash can is on the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "A person with a backpack is walking in front of the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A yellow fire hydrant on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Vehicles approaching at an intersection with red traffic lights, indicating potential vehicle movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A yellow fire hydrant on the sidewalk near the street.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A green trash bin on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "A pedestrian crossing the street in front of the walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Steps leading up to the \"Pine Street Library\" entrance, which may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven pavement near the library entrance, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "Approaching vehicle from the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A person with a backpack walking ahead on the sidewalk, potentially obstructing the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 30.0,
+      "description": "A green trash can on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 32.0,
+      "description": "A yellow fire hydrant on the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 30.0,
+      "description": "A pedestrian is walking towards a street with visible traffic, including cars and a potential for oncoming vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.116416666666666,
+      "description": "Vehicles approaching from the left side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 33.116416666666666,
+      "description": "A pedestrian crossing the street in front of the person, potentially obstructing their path.",
+      "risk_level": "middle"
+    }
+  ]
+}

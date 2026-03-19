@@ -1,0 +1,15 @@
+{
+  "video_id": 8126410,
+  "video_title": "men are crossing on the pedestrian lane",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8126410_960x540_sd.mp4",
+  "duration": 10.133333333333333,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.133333333333333,
+      "description": "High-risk objects detected: car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "video_id": 14568169,
+  "video_title": "person walking on the shore",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14568169_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is walking near the edge of the water where waves are washing up onto the sand, which can be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is walking barefoot, which increases the risk of injury from sharp objects or uneven surfaces on the sand.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with a patch of loose gravel or sand.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "video_id": 3725902,
+  "video_title": "City street with cars and pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3725902_960x506_sd.mp4",
+  "duration": 17,
+  "hazard_count": 20,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle is parked on the left side of the road, partially obstructing the view and potentially posing a risk if it moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "There are vehicles approaching from the opposite direction, which could pose a risk if they turn or if a pedestrian crosses.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians are walking on the sidewalk, and there is a possibility of them stepping off into the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is sitting on the sidewalk near the curb, which could be a tripping hazard if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A vehicle is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person carrying a large load on their head is walking on the sidewalk close to the road.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians are standing near the edge of the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person is riding a bicycle on the sidewalk, which could move into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the street from the right side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Vehicles parked on the left side of the road, which could obstruct the walking path or be a hazard if they start moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A vehicle is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A manhole cover is visible on the sidewalk to the right.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians are walking on the sidewalk, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Vehicles, including a white van and a black car, moving on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement with a raised curb on the right side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Pedestrian crossing the street from right to left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles parked on the side of the road, which could obstruct the view or path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven sidewalk with steps, which could be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.125,
+      "description": "Pedestrian crossing the street from the sidewalk to the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.125,
+      "description": "Vehicles, including a white SUV, are present and moving on the road.",
+      "risk_level": "high"
+    }
+  ]
+}

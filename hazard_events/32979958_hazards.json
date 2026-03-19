@@ -1,0 +1,105 @@
+{
+  "video_id": 32979958,
+  "video_title": "candid city street scene with pedestrian in japan",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32979958_1366x720_na.mp4",
+  "duration": 27,
+  "hazard_count": 16,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians, including a person on a scooter, moving in the area, which requires attention to avoid collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Several parked trucks and a car in the street ahead, which may obstruct the pedestrian's path or require caution when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A person in a white shirt is crossing the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A vehicle with a red banner is approaching from the right side, which could pose a risk if it moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A green truck with Japanese text is parked further down the path, which may obstruct the walking area or require caution when passing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Bollards line the edge of the pedestrian path, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A person carrying a large red banner is walking on the right side, which could be an obstacle if they move into the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "A white truck is parked on the left side of the pedestrian path, potentially obstructing the walking area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrians walking in the same direction, which could lead to collisions if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person pushing a cart in the background, which could move unpredictably and pose a risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Bollards along the sidewalk edge could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A person is walking in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 27.48,
+      "description": "Multiple delivery trucks are parked on the street, which could obstruct the pedestrian's path or be involved in loading/unloading activities.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Multiple trucks are parked along the street, which may limit visibility and create a narrow walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 27.48,
+      "description": "Pedestrians crossing the path ahead, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person standing near the trucks, which could move and create a hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

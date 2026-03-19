@@ -1,0 +1,57 @@
+{
+  "video_id": 8996460,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8996460_960x540_sd.mp4",
+  "duration": 16,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven and potentially slippery pavement due to wet conditions, which could cause tripping or slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 16.1,
+      "description": "Crowded pedestrian area with people walking in various directions, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Stroller moving through the crowd, which could obstruct the path or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven and potentially slippery pavement, which could cause tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven or cluttered ground with potential tripping hazards due to the presence of many people and possible debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Presence of a stroller, which could obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "Uneven and wet pavement, which can cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 16.1,
+      "description": "Uneven pavement, which could cause tripping or difficulty in walking.",
+      "risk_level": "middle"
+    }
+  ]
+}

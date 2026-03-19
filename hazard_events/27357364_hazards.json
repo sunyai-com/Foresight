@@ -1,0 +1,63 @@
+{
+  "video_id": 27357364,
+  "video_title": "Older woman walking past a mural on a street corner",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27357364_1920x1080_na.mp4",
+  "duration": 12,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The curb is present, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person is crossing the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The curb is present, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A \"No Entry\" sign is present, indicating a potential dead end or restricted area ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.8,
+      "description": "A person is standing near the building entrance, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The curb at the corner may be difficult to navigate due to its height and the presence of a step.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The curb at the corner may be difficult to navigate, especially for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The \"No Entry\" sign indicates a potential hazard from oncoming traffic if the pedestrian crosses the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.8,
+      "description": "A no-entry sign is present, indicating a potential dead end or restricted area ahead.",
+      "risk_level": "middle"
+    }
+  ]
+}

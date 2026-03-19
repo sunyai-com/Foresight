@@ -1,0 +1,39 @@
+{
+  "video_id": 17539322,
+  "video_title": "dunk pov 4k slow motion",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/17539322_960x540_sd.mp4",
+  "duration": 17,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A basketball hoop with a backboard that has a colorful design, which could be visually distracting or obstruct the view of approaching vehicles or pedestrians.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A chain-link fence that could obstruct the view of oncoming traffic or other hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A basketball bouncing near the hoop, which could be an obstacle in the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.833333333333332,
+      "description": "The basketball hoop pole is in the walking path and could obstruct vision or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.833333333333332,
+      "description": "The chain-link fence may obstruct the view of approaching vehicles or pedestrians.",
+      "risk_level": "low"
+    }
+  ]
+}

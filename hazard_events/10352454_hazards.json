@@ -1,0 +1,27 @@
+{
+  "video_id": 10352454,
+  "video_title": "man walking to the pedestrian crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/10352454_506x960_sd.mp4",
+  "duration": 6,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is approaching a pedestrian crossing sign, indicating potential vehicle traffic nearby.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 5.76,
+      "description": "The pedestrian is walking near a bollard, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.76,
+      "description": "Pedestrian crossing sign indicating potential vehicle traffic nearby.",
+      "risk_level": "middle"
+    }
+  ]
+}

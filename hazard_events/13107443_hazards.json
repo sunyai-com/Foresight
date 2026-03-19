@@ -1,0 +1,303 @@
+{
+  "video_id": 13107443,
+  "video_title": "walking on sidewalk in city in slow motion",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13107443_960x540_sd.mp4",
+  "duration": 45,
+  "hazard_count": 49,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person standing near the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A pedestrian walking towards the camera on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person walking away from the camera on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person with a bicycle parked near the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a white shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a white shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person in a light-colored shirt is walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A pedestrian crossing with people walking across the street.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A curb on the right side of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A metal fence on the right side of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven pavement with raised edges near the curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A pedestrian crossing with a yellow car approaching from the left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A person in a light-colored shirt walking ahead on the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A person with a cane walking on the sidewalk, which may require extra attention to avoid collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A pedestrian crossing sign indicating a potential area where vehicles may be crossing or stopping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven pavement and potential tripping hazards on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Presence of people walking, which could lead to sudden movements or changes in the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A pedestrian using a phone, which may distract them and cause them to step into the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A pedestrian standing near the edge of the sidewalk, potentially stepping into the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 32.0,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A person pushing a stroller is visible in the background, which could move into the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "The curb and sidewalk may have uneven sections not clearly visible, requiring cautious navigation.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Bollards along the edge of the sidewalk, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Bollards along the edge of the sidewalk, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Uneven or textured pavement on the sidewalk, which could be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 42.0,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Bicycles or scooters may approach from the road on the left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Uneven or narrow path due to pedestrians and street furniture.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Bicycles parked near the walking path, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Steps leading up to the building on the right, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "A street lamp post on the sidewalk which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "A pedestrian crossing sign indicating possible vehicle traffic nearby.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "Pedestrians and cyclists on the sidewalk and road ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 42.0,
+      "time_end": 44.0,
+      "description": "A cyclist approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 45.81243333333333,
+      "description": "Pedestrians crossing the street ahead, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 44.0,
+      "time_end": 45.81243333333333,
+      "description": "A vehicle is parked on the right side of the sidewalk, close to the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

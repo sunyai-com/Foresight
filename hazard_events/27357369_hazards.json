@@ -1,0 +1,39 @@
+{
+  "video_id": 27357369,
+  "video_title": "older woman walking outside",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27357369_1920x1080_na.mp4",
+  "duration": 8,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "There are steps ahead in the walking path that need to be navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is walking on a wet, potentially slippery surface, which could increase the risk of slipping and falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Low wall with plants, which could be a tripping hazard if not careful.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "There is a raised curb on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "There are steps ahead in the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

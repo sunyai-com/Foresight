@@ -1,0 +1,117 @@
+{
+  "video_id": 2836343,
+  "video_title": "people on the sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/2836343_960x540_sd.mp4",
+  "duration": 18,
+  "hazard_count": 18,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking towards the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Green vehicle parked on the left side, close to the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with potential tripping hazards.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "People sitting on the right side, possibly obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A stroller parked on the right side of the path, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 10.0,
+      "description": "A green dumpster on the left side of the path, which could be a tripping hazard or block the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Uneven or narrow path due to people and objects on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven brick pavement which could be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A small ramp or step is visible near the person sitting on the ground, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A bicycle or scooter is parked on the right side of the path, close to the edge, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "A green garbage truck is parked on the left side of the path, partially obstructing the walking area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 18.101416666666665,
+      "description": "A person is sitting on the ground near the left edge of the path, potentially obstructing the walking area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A small ramp or step near the right edge of the path, close to the building entrance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person pushing a cart with a child seat on the right side of the path, potentially obstructing the walking area.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Several pedestrians are walking in the path, which could create a risk of collision if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.101416666666665,
+      "description": "A small green and black mobility scooter is parked on the right side of the path, close to the edge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A person using a cane, which indicates potential mobility issues and the need for extra caution around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.101416666666665,
+      "description": "A group of pedestrians walking towards the camera, which could require navigating around them.",
+      "risk_level": "middle"
+    }
+  ]
+}

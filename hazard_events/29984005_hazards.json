@@ -1,0 +1,45 @@
+{
+  "video_id": 29984005,
+  "video_title": "urban stroll on a vibrant city street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/29984005_1920x1080_na.mp4",
+  "duration": 8,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Steps leading up to a building entrance on the left side, could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.84,
+      "description": "Pedestrian crossing the path ahead, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement near the curb, could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person wearing a green \"LEED 101 PACKERS\" shirt is walking ahead, which could cause a collision if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person in a blue jacket is walking further down the path, which could be an obstacle if not noticed.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.84,
+      "description": "A curb on the left side of the path, which could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "video_id": 30937633,
+  "video_title": "Exploring the city streets with a POV camera",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30937633_1920x1080_na.mp4",
+  "duration": 6,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Crowded walkway with people walking in both directions, increasing risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with raised metal strip at the edge of the walkway.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Metal railing on the right side, which could obstruct the path or require careful navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Road with yellow lines indicating traffic, potential vehicle hazard if crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Narrow path with dense greenery on the right, limited maneuverability.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A black car is parked very close to the pedestrian crossing, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A grassy area with a tree directly in the walking path, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A curb that may be difficult to see, potentially causing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A person walking in the office corridor, which could be a collision hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.339666666666667,
+      "description": "Person walking in front of the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.339666666666667,
+      "description": "Low vision person should be cautious of the desk edge and items on it, as they could be tripping hazards.",
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "video_id": 5228151,
+  "video_title": "footage of a bus ride trip",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5228151_960x540_sd.mp4",
+  "duration": 32.866166666666665,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: motorcycle, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: motorcycle, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: truck, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Obstacles in path: garbage bin, person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 31.0,
+      "description": "High-risk objects detected: car, person on scooter, motorcycle, person on bicycle, bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

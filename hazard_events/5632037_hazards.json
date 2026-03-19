@@ -1,0 +1,69 @@
+{
+  "video_id": 5632037,
+  "video_title": "back view of a man walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5632037_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles and motorcycles parked along the street, which could pose a risk if they move or if the pedestrian needs to navigate around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Covered structure on the right side of the path, potentially obstructing movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red scooter parked near the tent, which could be a tripping hazard or obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A blue car parked on the street, which could be a hazard if vehicles are moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The presence of construction barriers and signs indicates potential uneven surfaces or changes in the walking path ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "There are multiple parked cars along the street, which could pose a risk if a car suddenly moves or if a pedestrian steps off the curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A black car is parked very close to the pedestrian's path, posing a risk if the car moves suddenly or if the pedestrian needs to navigate around it.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A concrete barrier is present on the left side of the path, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "Several motorcycles are parked close to the walking path on the right side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.01,
+      "description": "A \"No Stopping Anytime\" sign is visible, indicating potential for vehicles to move unexpectedly.",
+      "risk_level": "high"
+    }
+  ]
+}

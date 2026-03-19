@@ -1,0 +1,63 @@
+{
+  "video_id": 853830,
+  "video_title": "people walking on street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/853830_960x540_sd.mp4",
+  "duration": 20,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person wearing a bicycle helmet is visible in the background, indicating potential cyclists nearby.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement with small debris or objects on the ground.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Crowded pedestrian area with people walking in close proximity, which may obstruct the path and increase the risk of tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Person carrying a large bag, which may swing unpredictably and cause tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A green hose or cable on the ground to the right.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A person walking with a rolling suitcase in the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person is walking nearby, potentially causing sudden movements or changes in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians walking in the path, potentially obstructing the walking route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.88,
+      "description": "Potential vehicle approaching from the side, partially visible.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "video_id": 6180919,
+  "video_title": "back view of a couple walking downstairs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6180919_960x540_sd.mp4",
+  "duration": 14,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A person standing close to the walking path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A metal railing close to the walking path, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The pedestrian is walking on uneven pavement near a curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.44,
+      "description": "The pedestrian is approaching a set of stairs.",
+      "risk_level": "middle"
+    }
+  ]
+}

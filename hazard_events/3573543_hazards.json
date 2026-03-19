@@ -1,0 +1,177 @@
+{
+  "video_id": 3573543,
+  "video_title": "street footage with snowfall",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3573543_960x540_sd.mp4",
+  "duration": 40,
+  "hazard_count": 28,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles stopped at the red light; potential for sudden movement when light changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven and slippery pavement due to snow; risk of tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Snow-covered street with potential for slipping; low visibility due to snowfall.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street; potential for vehicle interaction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles approaching from the distance, which could pose a risk if they stop suddenly or turn.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Snow-covered crosswalk with vehicles approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Uneven, snow-covered sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A vehicle (silver minivan) is turning right in front of the pedestrian, potentially obstructing the crossing path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrian with a bag walking on the right side, potentially moving into the path of the crossing pedestrian.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pedestrian crossing signal showing green light, but caution needed as vehicles may still be present.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 40.206833333333336,
+      "description": "Snow-covered street with vehicles, potentially slippery surface.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 34.0,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "Vehicles stopped at the traffic light, could start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven snow on the sidewalk, could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Vehicles approaching from the left side of the frame, which could pose a risk if they make sudden movements.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Snow on the sidewalk, may cause slipping or tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "Vehicles approaching from the distance, which could pose a risk if they run red lights or stop suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 32.0,
+      "description": "Uneven snow on the sidewalk, which could cause tripping or slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 34.0,
+      "description": "Vehicles stopped at the traffic light, which could pose a risk if they start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Red traffic light indicating that vehicles may proceed, increasing the risk of vehicle movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 36.0,
+      "description": "Vehicles approaching at an intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "Snow-covered crosswalk with pedestrians crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "Red traffic light indicating vehicles may proceed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Pedestrians crossing the street, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.206833333333336,
+      "description": "Vehicles stopped at the red light, which could start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 40.206833333333336,
+      "description": "Pedestrians crossing the street, which could pose a risk if they suddenly change direction or if a vehicle approaches unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 40.206833333333336,
+      "description": "Snow piled up at the edges of the sidewalk, which could obstruct the pedestrian's path or cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 40.206833333333336,
+      "description": "Uneven snow coverage on the street, which could lead to difficulty in maintaining balance.",
+      "risk_level": "middle"
+    }
+  ]
+}

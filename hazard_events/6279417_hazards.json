@@ -1,0 +1,63 @@
+{
+  "video_id": 6279417,
+  "video_title": "woman walking upstairs and looking out of window",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6279417_960x540_sd.mp4",
+  "duration": 20,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The person is ascending a carpeted staircase with a handrail on the left side. The steps are visible, but the edge of each step may be difficult to discern for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "There is a potted plant positioned near the start of the staircase, which could be an obstacle if not properly navigated.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Stairs with no visible handrail on one side, requiring careful navigation.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "The stairs have a carpeted surface, which might be difficult for a low vision person to detect the edge or steps.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "The person is approaching a staircase with no visible handrail on the left side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 18.0,
+      "description": "The floor near the staircase appears to be a different texture, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "The person is about to descend a staircase with no visible handrail on the right side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The person is standing near the edge of a staircase, which could be a tripping hazard if not careful.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The floor near the staircase may be slippery due to the indoor heating and outdoor snow, posing a slipping risk.",
+      "risk_level": "middle"
+    }
+  ]
+}

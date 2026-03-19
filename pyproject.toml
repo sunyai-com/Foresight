@@ -1,0 +1,67 @@
+[project]
+name = "pexels-video-downloader"
+version = "0.1.0"
+description = "Pexels Video APIから動画をダウンロードし、メタデータをCSVに出力するCLIツール"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "tqdm>=4.66.0",
+    "python-dotenv>=1.0.0",
+    # Dependencies for video title generator (InternVL3_5-14B)
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "transformers>=4.37.0",
+    "accelerate>=0.25.0",
+    "pandas>=1.5.0",
+    "numpy>=1.24.0",
+    "Pillow>=9.0.0",
+    # Video reading: decord on Linux, opencv-python on macOS/Windows
+    "decord>=0.6.0; sys_platform == 'linux'",
+    "opencv-python>=4.8.0; sys_platform != 'linux'",
+    "einops>=0.6.0",
+    "timm>=0.9.0",
+    # Dependencies for hazard UI
+    "PyQt6>=6.4.0",
+    # Dependencies for mobile hazard analyzer (YOLO-World)
+    "ultralytics>=8.0.0",
+    "decord>=0.6.0",
+    # Dependencies for quantization
+    "bitsandbytes>=0.41.0",
+    "nltk>=3.9.2",
+]
+
+[project.optional-dependencies]
+flash-attn = [
+    "flash-attn>=2.0.0",
+]
+
+[project.scripts]
+pexels-video = "pexels_video_download:main"
+video-title-gen = "video_title_generator:main"
+check-metadata = "check_metadata_consistency:main"
+hazard-analyze = "hazard_analyzer.cli:main"
+hazard-analyze-mobile = "hazard_analyzer_mobile.cli:main"
+hazard-analyze-gemini = "hazard_analyzer_gemini3nano.cli:main"
+hazard-ui = "hazard_UI.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = [
+    "hazard_analyzer",
+    "hazard_analyzer_mobile",
+    "hazard_analyzer_gemini3nano",
+    "hazard_UI",
+]
+
+[tool.hatch.build.targets.wheel.force-include]
+"pexels_video_download.py" = "pexels_video_download.py"
+"video_title_generator.py" = "video_title_generator.py"
+"check_metadata_consistency.py" = "check_metadata_consistency.py"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]

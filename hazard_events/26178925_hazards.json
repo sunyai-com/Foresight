@@ -1,0 +1,39 @@
+{
+  "video_id": 26178925,
+  "video_title": "a group of people walking across a street with a sign that says walkway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/26178925_1920x1080_na.mp4",
+  "duration": 5,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Multiple pedestrians with luggage crossing the street, which could pose a tripping hazard or obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Several cars parked and moving in the parking lot, creating a risk of vehicles entering the walkway area.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 5.766666666666667,
+      "description": "A blue and red van parked near the walkway sign, partially obstructing the path and potentially posing a risk if vehicles are moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.766666666666667,
+      "description": "Pedestrians crossing the street without a clear designated crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.766666666666667,
+      "description": "Uneven pavement with a curb at the edge of the walkway.",
+      "risk_level": "middle"
+    }
+  ]
+}

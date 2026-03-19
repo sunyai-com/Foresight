@@ -1,0 +1,21 @@
+{
+  "video_id": 4897405,
+  "video_title": "a woman holding plastic bags crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4897405_960x540_sd.mp4",
+  "duration": 29.696333333333335,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 10.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 25.0,
+      "description": "High-risk objects detected: motorcycle, person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

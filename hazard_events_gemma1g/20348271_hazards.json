@@ -1,0 +1,21 @@
+{
+  "video_id": 20348271,
+  "video_title": "overhead bridge at dadin kowa overlooking the highway 2",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/20348271_960x540_sd.mp4",
+  "duration": 11.066666666666666,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: car, person on bicycle, truck, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.066666666666666,
+      "description": "High-risk objects detected: car, person on bicycle, truck, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

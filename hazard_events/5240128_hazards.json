@@ -1,0 +1,15 @@
+{
+  "video_id": 5240128,
+  "video_title": "a person walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5240128_960x540_sd.mp4",
+  "duration": 35,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A small dark object on the ground near the pedestrian's foot.",
+      "risk_level": "low"
+    }
+  ]
+}

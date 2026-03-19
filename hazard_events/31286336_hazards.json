@@ -1,0 +1,39 @@
+{
+  "video_id": 31286336,
+  "video_title": "urban scene of man walking in city street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/31286336_1440x2560_na.mp4",
+  "duration": 5,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrian crossing with a red traffic light indicating vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement and curb at the edge of the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing with other people nearby, potential for collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "Man in black coat walking directly in front of the camera, potential obstruction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.0,
+      "description": "Vehicle approaching from the right side, could pose a collision risk if not cautious.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 6819733,
+  "video_title": "person walking on a seashore",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6819733_540x960_sd.mp4",
+  "duration": 25,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven sand with multiple footprints, which can be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

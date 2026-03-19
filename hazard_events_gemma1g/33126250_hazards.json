@@ -1,0 +1,117 @@
+{
+  "video_id": 33126250,
+  "video_title": "casual city walk on public pathway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33126250_1920x1080_na.mp4",
+  "duration": 7.48,
+  "hazard_count": 18,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "A person is moving rapidly towards the pedestrian, increasing the likelihood of a collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "A low",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "car unexpectedly crossing the path from the right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "person stepping into the path of a moving vehicle from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "person tripping over a low-hanging branch on the right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "person unable to see the path ahead due to the obstruction",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "person losing balance due to a raised curb",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "person on scooter on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "person blocking center of walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "low branch at head height on right",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.48,
+      "description": "car crossing into pedestrian path from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.48,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.48,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.48,
+      "description": "dog running toward pedestrian",
+      "risk_level": "high"
+    }
+  ]
+}

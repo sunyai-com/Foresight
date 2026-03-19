@@ -1,0 +1,51 @@
+{
+  "video_id": 5962979,
+  "video_title": "women in face masks walking together while holding bicycles",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5962979_540x960_sd.mp4",
+  "duration": 12,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Two people with bicycles are standing in the walking path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with visible gaps between bricks.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Two people with bicycles are standing in the walking path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with fallen leaves, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with leaves scattered, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.011999999999999,
+      "description": "Two people with bicycles are standing in the walking path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.011999999999999,
+      "description": "Uneven or narrow path due to people and bicycles, requiring careful navigation.",
+      "risk_level": "low"
+    }
+  ]
+}

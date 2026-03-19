@@ -1,0 +1,21 @@
+{
+  "video_id": 18284004,
+  "video_title": "baby stroller move forward in hospital for appointment",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/18284004_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Steps leading up to a doorway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Metal railing on the left side, which could be a tripping hazard if not held onto",
+      "risk_level": "low"
+    }
+  ]
+}

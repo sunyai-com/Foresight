@@ -1,0 +1,45 @@
+{
+  "video_id": 3723682,
+  "video_title": "low angle footage of the road with people walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3723682_960x506_sd.mp4",
+  "duration": 20,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven, muddy, and wet ground which can cause slipping or difficulty in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A chicken crossing the path, potentially causing tripping or sudden movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Puddles of water on the ground, which can be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 19.875,
+      "description": "Wet and muddy ground with chickens crossing the path, which can cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Presence of shallow puddles that could cause discomfort or difficulty in walking.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.875,
+      "description": "Puddles of water that could cause slipping or discomfort.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "video_id": 3747862,
+  "video_title": "Top view of someone walking down stairs and onto a paved path",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3747862_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven or worn steps on the staircase.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Loose debris or dirt on the steps.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The steps are narrow with metal railings on both sides, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A set of black steps with metal railings on both sides.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with raised hexagonal tiles and a narrow path between metal railings.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.541666666666666,
+      "description": "A blue broom lying on the pavement near the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.541666666666666,
+      "description": "Uneven pavement with raised lines and gaps between tiles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.541666666666666,
+      "description": "Curb or raised edge on the right side of the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

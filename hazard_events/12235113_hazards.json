@@ -1,0 +1,57 @@
+{
+  "video_id": 12235113,
+  "video_title": "a dirt path by a body of water in a park",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/12235113_960x540_sd.mp4",
+  "duration": 30,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven and muddy path with potential puddles",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Proximity to water body, risk of slipping",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven and potentially slippery path near the water's edge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Overhanging tree branches could obstruct vision or pose a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Low-hanging tree branches could obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 22.0,
+      "description": "Uneven and potentially slippery path near the water's edge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Slight slope on the left side of the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Slight slope on the path.",
+      "risk_level": "low"
+    }
+  ]
+}

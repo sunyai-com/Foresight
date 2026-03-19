@@ -1,0 +1,45 @@
+{
+  "video_id": 13518524,
+  "video_title": "a man walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13518524_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A man walking across the street from the right side towards the left.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Manhole covers on the street.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Man walking in the middle of the road, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing the street without looking for oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Cars parked on both sides of the street may pose a risk if they start moving or if the pedestrian needs to navigate around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A man walking in the middle of the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    }
+  ]
+}

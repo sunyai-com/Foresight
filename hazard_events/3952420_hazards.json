@@ -1,0 +1,63 @@
+{
+  "video_id": 3952420,
+  "video_title": "point of view of a person walking down the stairs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3952420_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Concrete steps with visible cracks and debris",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven and worn steps with potential tripping risk",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven and potentially slippery steps with grass and debris on the sides.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven and potentially slippery ground with debris and overgrown vegetation on the sides.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Concrete steps leading up to a narrow path with uneven ground and debris on the sides.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven and potentially slippery ground near the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.843166666666667,
+      "description": "Debris and litter scattered on the ground near the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.843166666666667,
+      "description": "Uneven and narrow concrete path leading to a body of water, with debris and unstable ground on the sides.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.843166666666667,
+      "description": "Presence of a large body of water at the end of the path, which could be a drowning hazard if the path leads directly into it.",
+      "risk_level": "high"
+    }
+  ]
+}

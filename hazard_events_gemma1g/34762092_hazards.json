@@ -1,0 +1,15 @@
+{
+  "video_id": 34762092,
+  "video_title": "vibrant city streets daily life in motion",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34762092_1920x1080_na.mp4",
+  "duration": 24.7,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 14.0,
+      "time_end": 24.7,
+      "description": "High-risk objects detected: car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

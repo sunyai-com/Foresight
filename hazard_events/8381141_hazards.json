@@ -1,0 +1,15 @@
+{
+  "video_id": 8381141,
+  "video_title": "a couple walking together outside a building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8381141_540x960_sd.mp4",
+  "duration": 31,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 28.0,
+      "time_end": 31.0,
+      "description": "A set of steps in front of the building that the pedestrians are approaching.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "video_id": 3905112,
+  "video_title": "vehicles people police driveway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3905112_960x540_sd.mp4",
+  "duration": 16,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles, including a white van and a white car, are present on the road, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians are crossing the street, which may obstruct the path and create a risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 15.8158,
+      "description": "A no-entry sign is present, indicating a potential dead-end or restricted area ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Several people are standing and walking on the sidewalk, which could obstruct the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A blue car is entering the street from the left, which could pose a risk if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 15.8158,
+      "description": "A white car is parked on the right side of the street, close to the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Several pedestrians are crossing the street, which could pose a risk if drivers are not attentive, especially for a low vision person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement and potential tripping hazards on the sidewalk near the curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Crowded pedestrian area with people walking in different directions, increasing the risk of collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street, which could create a risk of collision if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person on a motorcycle is present, which could pose a risk if the motorcycle moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven pedestrian path with people walking close to the street, increasing risk of collision with vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.8158,
+      "description": "A white van is approaching from the left, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    }
+  ]
+}

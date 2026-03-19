@@ -1,0 +1,15 @@
+{
+  "video_id": 5665074,
+  "video_title": "person walking outdoors while using her cellphone",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5665074_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 6.96,
+      "description": "A person is using a smartphone while walking, which may distract them from their surroundings and increase the risk of not noticing hazards like vehicles or obstacles.",
+      "risk_level": "high"
+    }
+  ]
+}

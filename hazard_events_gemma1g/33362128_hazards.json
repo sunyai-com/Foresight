@@ -1,0 +1,15 @@
+{
+  "video_id": 33362128,
+  "video_title": "charming european street with pedestrians strolling",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33362128_1440x2560_na.mp4",
+  "duration": 10.633333333333333,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

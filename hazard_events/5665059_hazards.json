@@ -1,0 +1,33 @@
+{
+  "video_id": 5665059,
+  "video_title": "a person walking on a sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5665059_960x540_sd.mp4",
+  "duration": 6,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven cobblestone pavement with a raised curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Brick steps approaching the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Brick steps to the right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    }
+  ]
+}

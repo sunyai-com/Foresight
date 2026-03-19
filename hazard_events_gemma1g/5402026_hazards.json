@@ -1,0 +1,21 @@
+{
+  "video_id": 5402026,
+  "video_title": "people walking on sidewalks",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5402026_960x540_sd.mp4",
+  "duration": 11.344666666666667,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: vehicle, bicycle, bus, truck, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 11.344666666666667,
+      "description": "High-risk objects detected: bicycle, bus, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "video_id": 3600162,
+  "video_title": "people crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3600162_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Crowded pedestrian crossing with many people and vehicles, increasing risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pedestrian flow with people crossing in multiple directions, creating potential for tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Busy intersection with multiple vehicles, including buses and cars, approaching from different directions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 7.166666666666667,
+      "description": "Crowded pedestrian area with potential for sudden movements and obstacles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.166666666666667,
+      "description": "Busy street with vehicles, including a visible red bus, which poses a risk if pedestrians are not cautious.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "video_id": 5080871,
+  "video_title": "people on the glass reflection",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5080871_960x506_sd.mp4",
+  "duration": 13,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Potential for tripping over rocks or uneven ground.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Uneven and rocky shoreline near the water's edge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven and potentially slippery sandy path near the water.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Potential for tripping over rocks near the water.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.84,
+      "description": "Uneven and rocky terrain near the water's edge.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.84,
+      "description": "Large rocks protruding from the ground near the water.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.84,
+      "description": "Potential for waves splashing onto the path from the water.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "video_id": 7251025,
+  "video_title": "man walking at the park during the night",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7251025_960x540_sd.mp4",
+  "duration": 28,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is approaching a crosswalk with a green light, but there may be vehicles approaching from the sides that are not clearly visible due to the low light conditions.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Bollards are present at the edge of the crosswalk, which could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is at a crosswalk with a green pedestrian signal, but there are no visible vehicles approaching. However, low vision individuals should be cautious as vehicles may still approach unexpectedly.",
+      "risk_level": "middle"
+    }
+  ]
+}

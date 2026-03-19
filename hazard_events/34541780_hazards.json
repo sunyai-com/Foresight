@@ -1,0 +1,69 @@
+{
+  "video_id": 34541780,
+  "video_title": "urban street scene with pedestrians and cars",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34541780_1440x2560_na.mp4",
+  "duration": 12,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Two people crossing the street in front of the pedestrian, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Wet pavement, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is crossing the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Metal bollards are present on the sidewalk, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person is crossing the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A child is walking near the edge of the road, close to moving vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Bicycles are parked on the sidewalk, which could obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Bollards are present on the sidewalk, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.2,
+      "description": "A child is crossing the street near parked cars, which could pose a risk if a vehicle moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.2,
+      "description": "A person is standing near the parked car, potentially obstructing the view or path for pedestrians.",
+      "risk_level": "middle"
+    }
+  ]
+}

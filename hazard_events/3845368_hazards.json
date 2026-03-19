@@ -1,0 +1,69 @@
+{
+  "video_id": 3845368,
+  "video_title": "parked buses on the side of a street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3845368_960x540_sd.mp4",
+  "duration": 18,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Two parked buses on the side of the road, which could obstruct the pedestrian's path or be involved in sudden vehicle movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A group of people gathered on the sidewalk, which could create a tripping hazard or require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 16.0,
+      "description": "A row of spherical bollards in the foreground, which could be obstacles in the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Vehicles, including a white van and a silver car, are moving in the street, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Pedestrians are gathered on the sidewalk, which may create a crowded area to be cautious of.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "Vehicles parked on the side of the road, potentially obstructing pedestrian movement and posing a risk if they start moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A pedestrian crossing the street, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.708333333333332,
+      "description": "A series of round, raised speed bumps in the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.708333333333332,
+      "description": "A silver car approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 17.708333333333332,
+      "description": "Pedestrians and vehicles on the opposite side of the street, potentially obstructing the view.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "video_id": 6002525,
+  "video_title": "back view of a man walking outdoors",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6002525_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A manhole cover on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A curb on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A parked car on the right side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pigeon is on the sidewalk, which could potentially move and cause a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The sidewalk has a slight slope, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles parked along the street, which could pose a risk if a vehicle were to move unexpectedly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A small object (possibly a shoe) on the sidewalk near the pedestrian's path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A motorcycle approaching from the right side of the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white van approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "A parked vehicle on the right side of the sidewalk, close to the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "Fallen leaves on the sidewalk, which can be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.01,
+      "description": "A white truck approaching from the opposite direction on the road, which could pose a danger if it turns or moves unexpectedly.",
+      "risk_level": "high"
+    }
+  ]
+}

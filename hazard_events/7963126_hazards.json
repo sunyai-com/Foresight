@@ -1,0 +1,45 @@
+{
+  "video_id": 7963126,
+  "video_title": "people walking on the pedestrian",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7963126_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicle approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Approaching vehicles, including a red truck and a white vehicle, on the left side of the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A red vehicle (possibly a truck or emergency vehicle) is parked on the left side of the path, which could obstruct the walking path or pose a risk if it moves suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian signal is not visible, which could lead to confusion about when it is safe to cross the street.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The path is bordered by a curb, which could be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

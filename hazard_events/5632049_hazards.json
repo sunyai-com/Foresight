@@ -1,0 +1,45 @@
+{
+  "video_id": 5632049,
+  "video_title": "man crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5632049_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A large white truck is approaching from the left side of the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is standing at the edge of the crosswalk, which may be unsafe if vehicles are approaching.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian is standing near the crosswalk, potentially obstructing the path for other pedestrians or causing distraction for drivers.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Vehicles are parked along the street, and there is potential for moving vehicles, especially if the pedestrian starts crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Approaching cyclist on the right side of the frame, potentially sharing the path with pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing signal showing red, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    }
+  ]
+}

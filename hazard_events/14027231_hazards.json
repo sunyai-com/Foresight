@@ -1,0 +1,33 @@
+{
+  "video_id": 14027231,
+  "video_title": "back view of a person walking on the sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/14027231_540x960_sd.mp4",
+  "duration": 11,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Bicycles parked on the left side of the sidewalk, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A person walking ahead, potentially blocking the path or moving unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.277933333333333,
+      "description": "Bicycles parked on the left side of the sidewalk, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 11.277933333333333,
+      "description": "A person walking ahead, which could be a potential obstacle if they stop or move unpredictably.",
+      "risk_level": "low"
+    }
+  ]
+}

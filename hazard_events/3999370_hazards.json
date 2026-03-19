@@ -1,0 +1,51 @@
+{
+  "video_id": 3999370,
+  "video_title": "a person wearing black shoes while walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3999370_960x540_sd.mp4",
+  "duration": 23,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with a patch of gravel and small plants.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Approaching curb on the left side.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement with loose gravel and a rusty metal object protruding from the ground.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Cracked and uneven pavement surface.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with a metal plate and gravel area on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Rusty metal plate embedded in the ground near the edge of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 23.166666666666668,
+      "description": "Metal manhole cover on the sidewalk",
+      "risk_level": "middle"
+    }
+  ]
+}

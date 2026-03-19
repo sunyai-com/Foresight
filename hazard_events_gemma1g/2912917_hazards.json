@@ -1,0 +1,15 @@
+{
+  "video_id": 2912917,
+  "video_title": "people on a footbridge of steel and wooden floors",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/2912917_960x506_sd.mp4",
+  "duration": 21.166666666666668,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: bicycle, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

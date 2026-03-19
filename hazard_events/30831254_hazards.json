@@ -1,0 +1,39 @@
+{
+  "video_id": 30831254,
+  "video_title": "vibrant walkway along the waterfront street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/30831254_1440x2560_na.mp4",
+  "duration": 15,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 10.0,
+      "description": "Uneven pavement with tactile paving for visually impaired individuals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 15.131783333333333,
+      "description": "Crowded pedestrian area with potential for sudden movements or obstructions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 14.0,
+      "description": "Yellow tactile paving strip indicating a change in the path or potential hazard ahead, requires attention.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A yellow bollard on the path, which could be an obstacle to navigate around.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.131783333333333,
+      "description": "Yellow and black bollards along the path that could be tripping hazards.",
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "video_id": 35685217,
+  "video_title": "exciting atv adventure through lush greenery",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35685217_1080x1920_na.mp4",
+  "duration": 6,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven and muddy patch on the path, which could cause slipping or difficulty in navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Three ATVs are ahead on the path, potentially blocking the way or moving unpredictably.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.690016666666667,
+      "description": "A vehicle (ATV) is approaching from behind on a narrow road.",
+      "risk_level": "middle"
+    }
+  ]
+}

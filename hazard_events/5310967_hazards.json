@@ -1,0 +1,57 @@
+{
+  "video_id": 5310967,
+  "video_title": "person walking on the outdoors",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5310967_960x540_sd.mp4",
+  "duration": 23,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is walking on a path with graffiti-covered walls, which might be visually distracting or disorienting for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 16.0,
+      "description": "The pedestrian is walking very close to the edge of the sidewalk, near the railing, which could be a tripping hazard if they lose balance or step off the sidewalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is walking on a narrow ledge next to a railing, which could be unstable and pose a tripping hazard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is walking on a ledge with graffiti, which may indicate wear or damage that could affect stability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "The sidewalk edge is uneven and close to the railing, posing a risk of falling.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The pedestrian is walking near a stone pillar on the bridge, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The pedestrian is walking on a bridge with a metal railing. The railing could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The pedestrian is walking on a bridge with a metal railing. There is a potential risk of vehicles or other pedestrians approaching from the side.",
+      "risk_level": "high"
+    }
+  ]
+}

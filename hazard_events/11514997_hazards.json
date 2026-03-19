@@ -1,0 +1,105 @@
+{
+  "video_id": 11514997,
+  "video_title": "a forest path on a misty morning",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11514997_960x540_sd.mp4",
+  "duration": 44,
+  "hazard_count": 16,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven and potentially slippery dirt path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven and potentially slippery forest path with visible roots and uneven terrain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Low visibility due to fog, which can obscure obstacles or changes in the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven and potentially slippery forest path with fallen branches and debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven and potentially slippery path due to mist and natural debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Narrow path with trees close to the walking area, increasing the risk of tripping or bumping into obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Uneven and potentially slippery path due to mist and natural debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Low visibility due to fog, making it difficult to see obstacles or changes in the path ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Narrow path with trees close to the walking area, increasing risk of tripping or bumping into obstacles",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Narrow path with trees close to the walking area, increasing risk of tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 26.0,
+      "description": "Uneven and potentially slippery path due to wet surface.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 26.0,
+      "description": "Low visibility due to fog, making it difficult to see obstacles or changes in the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Narrow path with trees close to the walking area, increasing risk of tripping or bumping into obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 36.0,
+      "description": "Uneven and potentially slippery path due to wet surface",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 36.0,
+      "description": "Low visibility due to fog, making it difficult to see obstacles or changes in the path",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "Narrow path with trees close to the walking area, increasing the risk of tripping or bumping into obstacles.",
+      "risk_level": "middle"
+    }
+  ]
+}

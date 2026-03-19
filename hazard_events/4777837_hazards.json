@@ -1,0 +1,111 @@
+{
+  "video_id": 4777837,
+  "video_title": "a man walking down the sidewalk next to a wall",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4777837_960x540_sd.mp4",
+  "duration": 21,
+  "hazard_count": 17,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A large concrete staircase with visible rust stains, which could be slippery or difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Two pedestrians walking near the edge of the path, potentially obstructing the walking path or moving unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Two people walking on the stairs, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A large set of stairs in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A pedestrian crossing the street, which could pose a risk if not noticed in time.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is holding hands with another person, which may affect their balance and ability to navigate obstacles.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A large concrete wall with steps, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A pedestrian crossing in front of the wall, which may not be clearly visible to a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A large concrete staircase with visible rust stains, which could be slippery or uneven.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A pedestrian bridge overhead, which could obstruct the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The pedestrian is holding hands with another person, which may affect their balance and ability to navigate obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A large set of concrete steps in front of the pedestrian, which they need to navigate carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Two people walking up the steps, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A large set of concrete steps in front of the pedestrian, which can be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A pedestrian bridge overhead, which could pose a risk if the pedestrian is not aware of its presence and accidentally walks into it.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A set of wide concrete steps in front of the pedestrian, which require careful navigation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A pedestrian bridge with potential vehicle traffic underneath, requiring caution when crossing.",
+      "risk_level": "high"
+    }
+  ]
+}

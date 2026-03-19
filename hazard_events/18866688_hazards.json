@@ -1,0 +1,45 @@
+{
+  "video_id": 18866688,
+  "video_title": "a city street with people walking on it",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/18866688_540x960_sd.mp4",
+  "duration": 15,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Low lighting conditions, making it difficult to see obstacles or changes in the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Crowded area with multiple pedestrians, increasing the risk of collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Approaching vehicles on the street, which pose a risk if crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street ahead, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Streetlights and traffic signals may be difficult to see in low light conditions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven or unclear pavement due to shadows and lighting.",
+      "risk_level": "low"
+    }
+  ]
+}

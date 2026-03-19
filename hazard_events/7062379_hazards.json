@@ -1,0 +1,45 @@
+{
+  "video_id": 7062379,
+  "video_title": "woman walking in the street at night",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7062379_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person is walking directly in front of the camera, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The area is dimly lit with bright, colorful lights, which can create visual distractions and make it difficult to see obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is walking on a sidewalk with potential for uneven pavement or obstacles not clearly visible in the frames.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.215541666666666,
+      "description": "The pedestrian is near a bus stop with bright lights and reflections, which can be disorienting and may obscure visibility of approaching vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.215541666666666,
+      "description": "A vehicle is parked on the left side of the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.215541666666666,
+      "description": "The sidewalk has a curb that may be difficult to detect for a low vision person, especially in low light conditions.",
+      "risk_level": "middle"
+    }
+  ]
+}

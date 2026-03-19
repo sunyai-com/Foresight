@@ -1,0 +1,27 @@
+{
+  "video_id": 5220213,
+  "video_title": "pedestrian traffic light at night",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5220213_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian signal is red, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian signal changes to green, indicating it is safe to cross the street.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian signal is illuminated, indicating it is safe to cross. However, ensure to check for oncoming traffic before proceeding.",
+      "risk_level": "middle"
+    }
+  ]
+}

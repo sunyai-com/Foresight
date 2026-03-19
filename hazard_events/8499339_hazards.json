@@ -1,0 +1,39 @@
+{
+  "video_id": 8499339,
+  "video_title": "person and dogs wearing raincoat while crossing",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8499339_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle approaching from the left side of the frame, which could pose a risk if it moves quickly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.458333333333334,
+      "description": "A wet pedestrian crossing with a dog and a person waiting to cross. The wet surface may be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing with potential vehicle traffic",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Vehicles approaching from the left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.458333333333334,
+      "description": "Pedestrian crossing with potential vehicle traffic",
+      "risk_level": "high"
+    }
+  ]
+}

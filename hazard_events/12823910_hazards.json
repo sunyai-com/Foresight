@@ -1,0 +1,33 @@
+{
+  "video_id": 12823910,
+  "video_title": "point of view of a person crossing a footbridge",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/12823910_960x540_sd.mp4",
+  "duration": 6,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The bridge has a significant height above the ground, and there is a risk of falling if the railing is not held properly or if the bridge surface becomes slippery.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.5065,
+      "description": "The pedestrian is on a suspension bridge with a metal grid surface, which can be slippery and unstable, especially if the bridge sways or if there are loose objects on it.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "The bridge has high sides with netting, which could be a tripping hazard if the pedestrian accidentally steps or leans on them.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.5065,
+      "description": "The bridge has a significant height drop on both sides, which poses a risk of falling if the person loses balance.",
+      "risk_level": "high"
+    }
+  ]
+}

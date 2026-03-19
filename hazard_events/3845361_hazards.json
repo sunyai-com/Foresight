@@ -1,0 +1,27 @@
+{
+  "video_id": 3845361,
+  "video_title": "holding two cups of a drink on one hand",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3845361_960x540_sd.mp4",
+  "duration": 6,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A large truck is parked on the side of the road, potentially obstructing the pedestrian's path and creating a tripping hazard if the pedestrian gets too close.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.375,
+      "description": "Several parked cars are visible on the right side of the path, which could pose a risk if a vehicle were to move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.375,
+      "description": "A person in an orange vest is walking across the path, potentially obstructing the pedestrian's way.",
+      "risk_level": "middle"
+    }
+  ]
+}

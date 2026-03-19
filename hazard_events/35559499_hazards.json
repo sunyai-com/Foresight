@@ -1,0 +1,57 @@
+{
+  "video_id": 35559499,
+  "video_title": "urban street scene with traffic and pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35559499_1920x1080_na.mp4",
+  "duration": 8,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A white car is driving on the road, potentially posing a risk if it turns or stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A motorbike is visible further down the road, which could approach quickly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrians walking on the sidewalk, which could obstruct the path or require awareness of their movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A motorcycle is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.742066666666666,
+      "description": "Vehicles on the road, including a car approaching from the left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.742066666666666,
+      "description": "Uneven pavement with raised curbs along the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.742066666666666,
+      "description": "Pedestrian crossing the street in the background.",
+      "risk_level": "middle"
+    }
+  ]
+}

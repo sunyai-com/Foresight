@@ -1,0 +1,39 @@
+{
+  "video_id": 6093814,
+  "video_title": "a busy street in london",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6093814_960x540_sd.mp4",
+  "duration": 29.662966666666666,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, vehicle, bicycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "High-risk objects detected: vehicle, car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 23.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

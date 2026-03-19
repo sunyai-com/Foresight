@@ -1,0 +1,21 @@
+{
+  "video_id": 19538563,
+  "video_title": "a group of people walking across a street in front of a building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19538563_960x540_sd.mp4",
+  "duration": 30.655624999999997,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

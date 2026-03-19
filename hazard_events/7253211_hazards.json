@@ -1,0 +1,51 @@
+{
+  "video_id": 7253211,
+  "video_title": "young woman walking down the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7253211_960x540_sd.mp4",
+  "duration": 18,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A person standing near the building entrance, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A small step or ledge near the building entrance that could be difficult to see.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A bollard near the walking path that could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A person standing near the walking path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Bollard in the walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Uneven cobblestone pavement with potential tripping risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.2,
+      "description": "A person standing near the building entrance, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    }
+  ]
+}

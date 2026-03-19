@@ -1,0 +1,33 @@
+{
+  "video_id": 5834186,
+  "video_title": "man standing by the cab and talking on mobile",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5834186_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A yellow taxi is parked on the street, which could pose a risk if the vehicle starts moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.01,
+      "description": "A person standing next to a parked yellow NYC taxi, potentially obstructing the pedestrian's path or the taxi's ability to move.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is near the edge of the sidewalk, which could be a tripping hazard if not careful.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is standing close to the taxi, which could be a distraction or obstacle.",
+      "risk_level": "middle"
+    }
+  ]
+}

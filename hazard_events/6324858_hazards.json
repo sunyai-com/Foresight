@@ -1,0 +1,75 @@
+{
+  "video_id": 6324858,
+  "video_title": "man crossing street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6324858_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street ahead of the walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven sidewalk with a curb near the edge of the frame.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Vehicles are present on the road, which could pose a danger if crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A pedestrian crossing signal showing a red hand, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A red fire hydrant is located near the edge of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A \"SHARED LANE\" sign indicating potential for vehicle and pedestrian interaction, requiring caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A parked bicycle is visible on the sidewalk, which could be an obstacle for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The presence of parked cars along the street indicates potential vehicle movement, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "A black metal fence runs along the sidewalk, which could obstruct the pedestrian's path or require navigating around it.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.01,
+      "description": "A person on a scooter is approaching from the left side of the frame, potentially crossing the pedestrian's path.",
+      "risk_level": "high"
+    }
+  ]
+}

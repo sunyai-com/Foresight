@@ -1,0 +1,27 @@
+{
+  "video_id": 6386600,
+  "video_title": "family walking together on sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6386600_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A person pushing a stroller ahead, which could slow down the walking pace and require attention to maintain a safe distance.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Snow piled on the right side of the sidewalk, which could obstruct the walking path and cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A person pushing a stroller is walking towards the pedestrian.",
+      "risk_level": "middle"
+    }
+  ]
+}

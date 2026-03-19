@@ -1,0 +1,51 @@
+{
+  "video_id": 7470194,
+  "video_title": "people walking on the streets",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7470194_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Bicycles parked on the right side of the path, potentially obstructing movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrians walking in various directions, which could lead to collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.385375,
+      "description": "Uneven cobblestone pavement, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking in the path, including a person in a bright orange jacket",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.385375,
+      "description": "Bicycles parked on the right side of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians walking in the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.385375,
+      "description": "Pedestrians walking in the path, including a child",
+      "risk_level": "middle"
+    }
+  ]
+}

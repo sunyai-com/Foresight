@@ -1,0 +1,15 @@
+{
+  "video_id": 28725290,
+  "video_title": "busy urban crosswalk scene with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/28725290_1440x2560_na.mp4",
+  "duration": 7.566666666666666,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 7.566666666666666,
+      "description": "High-risk objects detected: bus, car, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

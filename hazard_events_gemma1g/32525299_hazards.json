@@ -1,0 +1,15 @@
+{
+  "video_id": 32525299,
+  "video_title": "walking on a gravel road pov perspective",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32525299_1440x2560_na.mp4",
+  "duration": 9.066666666666666,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Obstacles in path: person",
+      "risk_level": "middle"
+    }
+  ]
+}

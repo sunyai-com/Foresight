@@ -1,0 +1,39 @@
+{
+  "video_id": 15920954,
+  "video_title": "a person in blue jeans walking on a cobblestone street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/15920954_960x540_sd.mp4",
+  "duration": 36,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Edge of a raised curb or platform nearby, potential tripping hazard",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 36.76,
+      "description": "Uneven cobblestone pavement with potential tripping risk",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Uneven cobblestone pavement with patches of moss, which can be slippery and difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Edge of a raised garden bed with potential tripping risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Edge of a raised curb or planter nearby, could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

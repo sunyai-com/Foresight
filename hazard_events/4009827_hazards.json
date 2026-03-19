@@ -1,0 +1,33 @@
+{
+  "video_id": 4009827,
+  "video_title": "cold snow people woman",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4009827_960x540_sd.mp4",
+  "duration": 13,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven snow-covered ground with possible hidden obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "description": "Snow-covered path with potential for slipping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Low visibility due to snow and potential obstacles like branches or rocks partially covered in snow.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "Snow-covered wooden railing that may be slippery and could pose a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

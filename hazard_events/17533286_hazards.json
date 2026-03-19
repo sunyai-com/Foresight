@@ -1,0 +1,189 @@
+{
+  "video_id": 17533286,
+  "video_title": "a woman walking down the street with cars and pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/17533286_540x960_sd.mp4",
+  "duration": 33,
+  "hazard_count": 30,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A silver car is stopped at the crosswalk, and pedestrians are crossing the street. The car may start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A pedestrian in a white dress is approaching the crosswalk and may not be easily visible to drivers.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrians are crossing the street in the background, which may create confusion or distraction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A silver car is turning right at the intersection, potentially obstructing the pedestrian crossing path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrian crossing the street without a clear signal, which may lead to unsafe crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pedestrian path near the curb, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrian crossing the street in front of the person, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white car is crossing the pedestrian crossing in front of the person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A green car is crossing the pedestrian crossing in front of the person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white van is crossing the pedestrian crossing in front of the person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles crossing the intersection, including a white van and multiple cars.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Pedestrians crossing the street from the opposite side, potentially obstructing the view.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Vehicles crossing the intersection, including a silver car, a blue car, and a black SUV.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles crossing the intersection, including a white car and a white van, pose a risk as they may obstruct the pedestrian's path or force them to wait longer.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians with luggage and backpacks are crossing the street, which may cause distractions or sudden movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Vehicles crossing the intersection, including a white van and a black car.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians crossing the street from the opposite side, potentially obstructing the view.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles approaching from the right side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Pedestrian crossing the street without a clear signal, potentially unsafe.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Vehicles approaching from the left and right, potentially obstructing the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "Pedestrian in a white dress standing at the crosswalk, possibly obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "Vehicles crossing the intersection, including a white van, a white car, a black car, and a yellow DHL van.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Pedestrian crossing the street without a clear signal, which may lead to unsafe crossing behavior.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Vehicles approaching and crossing the intersection, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Pedestrians crossing the street, which may obstruct the path or create confusion.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Vehicles crossing the intersection, potentially obstructing the pedestrian crossing path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Pedestrians with a stroller near the crosswalk, which may move unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Vehicles crossing the intersection, including a black SUV, a silver car, and a white car.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 33.299933333333335,
+      "description": "Pedestrians waiting to cross, which may obstruct the path or delay movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 33.299933333333335,
+      "description": "Vehicles crossing the intersection, including a white car, a silver car, a red car, and a blue car.",
+      "risk_level": "high"
+    }
+  ]
+}

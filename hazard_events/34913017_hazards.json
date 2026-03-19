@@ -1,0 +1,33 @@
+{
+  "video_id": 34913017,
+  "video_title": "walking on urban sidewalk in casual pants",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34913017_1440x2560_na.mp4",
+  "duration": 30,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "The pedestrian is approaching a curb with tactile paving, indicating a potential change in elevation or a street crossing ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Uneven pavement with visible gaps between tiles, which could cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "The tactile paving strip may indicate a curb or step ahead, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 30.4,
+      "description": "The pedestrian is approaching a tactile paving strip, which indicates a potential change in the walking surface or a crossing area. Low vision individuals should be cautious as the change in texture can signal a step or a curb ahead.",
+      "risk_level": "middle"
+    }
+  ]
+}

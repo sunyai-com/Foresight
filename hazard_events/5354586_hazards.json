@@ -1,0 +1,99 @@
+{
+  "video_id": 5354586,
+  "video_title": "walking on a pathway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5354586_960x540_sd.mp4",
+  "duration": 41,
+  "hazard_count": 15,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Large rocks on the sides of the path could be tripping hazards if stepped on.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven path with rocks and roots on both sides of the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Narrow path with trees close to the walking area.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven path with rocks and patches of grass.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Narrow path with potential for tripping over rocks.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Narrow path with potential for tripping over rocks",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 16.0,
+      "description": "Narrow path with trees on both sides, potentially obstructing vision.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 20.0,
+      "description": "Uneven path with rocks and patches of grass.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Narrow path with potential for tripping over tree roots or uneven ground.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 34.0,
+      "description": "Narrow path with potential for tripping over rocks.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 28.0,
+      "description": "Narrow path with potential tripping hazards",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Large rocks on the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Narrow path with potential for tripping over rocks",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 40.0,
+      "description": "Uneven path with rocks and roots",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Narrow path with potential for tripping over tree roots",
+      "risk_level": "middle"
+    }
+  ]
+}

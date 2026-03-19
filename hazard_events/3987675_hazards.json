@@ -1,0 +1,27 @@
+{
+  "video_id": 3987675,
+  "video_title": "people walking by stores in the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3987675_960x540_sd.mp4",
+  "duration": 9,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking on the sidewalk may suddenly step into the path of the person navigating, causing potential collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.541666666666666,
+      "description": "A bicycle parked on the sidewalk near the entrance of \"Madigan's\" could obstruct the path or be knocked over, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.541666666666666,
+      "description": "A person walking on the sidewalk, potentially moving unpredictably.",
+      "risk_level": "middle"
+    }
+  ]
+}

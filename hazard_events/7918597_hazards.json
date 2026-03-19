@@ -1,0 +1,57 @@
+{
+  "video_id": 7918597,
+  "video_title": "a problematic man crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7918597_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A red car is parked on the side of the road, potentially obstructing the pedestrian's path or creating a hazard if the car moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is crossing a street without a clear indication of oncoming traffic, which could be dangerous if a vehicle approaches.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A red car is parked on the side of the road, potentially obstructing the pedestrian's path or creating a hazard if the car moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A pedestrian crossing the street, potentially obstructing the path of a low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Vehicles parked close to the curb, which may pose a risk if a low vision person is not aware of their presence.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Vehicles (black SUV and red car) are present and may pose a risk if they move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.01,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.01,
+      "description": "A black car is parked on the right side of the street, which could pose a risk if it starts moving suddenly.",
+      "risk_level": "middle"
+    }
+  ]
+}

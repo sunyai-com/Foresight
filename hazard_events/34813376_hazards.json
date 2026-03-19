@@ -1,0 +1,51 @@
+{
+  "video_id": 34813376,
+  "video_title": "pov bicycle ride through urban nature pathway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34813376_1440x2560_na.mp4",
+  "duration": 13,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A bicycle is parked on the path ahead, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The path curves to the right, and visibility is reduced due to the sun glare, which could obscure approaching vehicles or pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A low wooden bridge ahead with a potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A white and red barrier gate that may obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The path is bordered by a wooden railing on the right side, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The path is shaded by trees, which may make it difficult to see obstacles or changes in the path surface.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The path appears to have a slight incline, which could be challenging for low vision individuals to navigate safely.",
+      "risk_level": "middle"
+    }
+  ]
+}

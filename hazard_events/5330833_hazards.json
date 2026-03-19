@@ -1,0 +1,153 @@
+{
+  "video_id": 5330833,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5330833_960x540_sd.mp4",
+  "duration": 19,
+  "hazard_count": 24,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A red double-decker bus is stopped on the right side of the road, potentially obstructing the path for pedestrians and cyclists.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black car is approaching from the opposite direction, which could be a hazard if the pedestrian is not aware.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is walking on a sidewalk with a curb, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A cyclist is riding in the road, which could pose a risk if the pedestrian is not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A red double-decker bus is stopped or moving slowly in the lane, posing a risk if it starts moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Multiple vehicles, including cars, are visible in the street, which could pose a risk if they move unpredictably or if a vehicle turns into the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians crossing the street, which may create a hazard if not noticed in time.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A red double-decker bus stopped at the curb, which may obstruct the pedestrian's path or create a blind spot.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A black vehicle approaching from the opposite direction, which could pose a risk if not noticed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The road surface near the curb may be uneven or have tactile paving, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrians are walking on the sidewalk, and some may step off unexpectedly into the path of the walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A black car is visible in the middle of the street, which could pose a risk if it starts moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 19.052366666666668,
+      "description": "A red double-decker bus is parked on the right side of the street, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The sidewalk is narrow, and pedestrians are walking close to the edge, which could lead to tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "Pedestrians are crossing the street, which may create a risk of collision if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A black car is approaching from the opposite direction, which could pose a risk if it does not stop or slow down.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A person is seen crossing the street from the right side, moving towards the left, which could be a hazard if not noticed by drivers.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A person riding a scooter is moving along the street, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A cyclist is visible further down the street, which could pose a risk if they enter the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A black vehicle is approaching from the opposite direction, which could be a hazard if it turns or stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 19.052366666666668,
+      "description": "Pedestrians walking on the sidewalk may be a distraction or obstacle for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.052366666666668,
+      "description": "A cyclist is riding in the bike lane, which could pose a risk if the bike lane is not clearly marked or if the cyclist moves unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.052366666666668,
+      "description": "A black vehicle is visible further down the street, which could pose a risk if it moves into the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.052366666666668,
+      "description": "There are construction barriers and workers on the right side of the street, indicating potential uneven surfaces or obstacles.",
+      "risk_level": "middle"
+    }
+  ]
+}

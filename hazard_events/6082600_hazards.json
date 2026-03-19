@@ -1,0 +1,87 @@
+{
+  "video_id": 6082600,
+  "video_title": "woman with books in hand crossing a busy road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6082600_540x960_sd.mp4",
+  "duration": 12,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A white van is passing by, potentially obstructing the view of oncoming traffic or pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven or unclear pedestrian crossing area with bollards, which may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing the street, potentially obstructing the path or causing distraction.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Approaching red vehicle, likely a fire truck, posing a collision risk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A cyclist is moving across the pedestrian's path, which could lead to a collision if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A bus is approaching in the crosswalk area, posing a risk if pedestrians are not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A bus is stopped in the crosswalk, and a pedestrian is crossing in front of it. Vehicles are approaching from the left.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A bus and a car are stopped at a crosswalk, and a pedestrian is crossing the street. Vehicles may start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A white vehicle is passing by quickly, which could obstruct the view or create a wind hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A bus is stopped on the right side of the street, which may pose a risk if it starts moving suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A pedestrian is crossing the street, which could pose a risk if they do not follow traffic signals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.011999999999999,
+      "description": "A white van is parked in the crosswalk, obstructing pedestrian movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 12.011999999999999,
+      "description": "A bus is stopped on the right side of the street, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    }
+  ]
+}

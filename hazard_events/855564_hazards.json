@@ -1,0 +1,63 @@
+{
+  "video_id": 855564,
+  "video_title": "video of people walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/855564_960x540_sd.mp4",
+  "duration": 19,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Potential for tripping or being bumped into by people in close proximity.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 19.18583333333333,
+      "description": "Crowded pedestrian area with people walking in multiple directions, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Potential for tripping over uneven surfaces or obstacles on the ground due to the crowded and possibly congested walkway.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Narrow walkway with high walls on both sides, which can make it difficult to navigate and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Potential for sudden movements or changes in direction from other pedestrians, increasing the risk of tripping or collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Narrow passageway with high walls, limited space for maneuvering.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Potential for tripping over objects or uneven surfaces due to crowded conditions.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Potential for sudden movements or changes in direction from other pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 19.18583333333333,
+      "description": "The presence of a person wearing a cap and scarf, which may obstruct their vision, potentially increasing the risk of collision.",
+      "risk_level": "middle"
+    }
+  ]
+}

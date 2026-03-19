@@ -1,0 +1,99 @@
+{
+  "video_id": 5034981,
+  "video_title": "a busy intersection in a time lapse video",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5034981_960x540_sd.mp4",
+  "duration": 20,
+  "hazard_count": 15,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "description": "Pedestrians are present near the crosswalk, which could obstruct the path or delay safe crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 18.0,
+      "description": "Vehicles approaching the crosswalk, including a black car and a white car, which pose a risk if pedestrians attempt to cross.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 10.0,
+      "description": "Uneven or wet pavement, which could cause slipping or difficulty in maintaining balance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven or unclear crosswalk markings, making it difficult to identify safe crossing points.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrian crossing signal is visible, but caution is needed as the signal may change, and vehicles may start moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven pavement and potential obstacles near the crosswalk area, such as curbs or raised sections.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Pedestrians are present in the vicinity, which may create additional hazards if they are not following traffic rules.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Street lights and traffic signals, which may be difficult to see in low light conditions, potentially leading to misjudgment of traffic signals.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "Pedestrians crossing the street, which may obstruct the path or create confusion for low vision walkers.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Uneven or unclear pedestrian path near the crosswalk, which could cause tripping or difficulty navigating.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Vehicles approaching and stopped at the intersection, posing a risk if they start moving suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.02,
+      "description": "Vehicles are present at the intersection, which may pose a risk if they are moving or if the pedestrian is crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.02,
+      "description": "The pedestrian crossing lines are visible, indicating a designated crossing area that should be used with caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.02,
+      "description": "There are multiple traffic lights, which indicate a controlled intersection that requires attention to ensure safe crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 20.02,
+      "description": "Pedestrians are visible in the vicinity, which may create additional hazards if they are not following traffic rules.",
+      "risk_level": "low"
+    }
+  ]
+}

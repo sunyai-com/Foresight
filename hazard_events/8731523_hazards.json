@@ -1,0 +1,33 @@
+{
+  "video_id": 8731523,
+  "video_title": "walking on rocky stairs",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8731523_960x506_sd.mp4",
+  "duration": 11,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Steep incline with rocks and potential for tripping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.543866666666666,
+      "description": "Uneven stone steps with potential for slipping, surrounded by vegetation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Dark, uneven path ahead with potential for tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.543866666666666,
+      "description": "Steep drop-off or cliff edge to the right, posing a risk of falling.",
+      "risk_level": "high"
+    }
+  ]
+}

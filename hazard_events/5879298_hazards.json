@@ -1,0 +1,57 @@
+{
+  "video_id": 5879298,
+  "video_title": "pedestrians crossing the road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5879298_960x540_sd.mp4",
+  "duration": 14,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicles approaching from the left side of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Metal fence on the right side, which could obstruct movement if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 12.0,
+      "description": "Vehicles approaching from the road, including a white van and a bus, which could pose a risk if they turn or cross in front of the pedestrian.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 12.0,
+      "description": "A person walking towards the pedestrian on the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A vehicle is approaching from the right side, potentially obstructing the path or requiring caution when crossing the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The sidewalk is bordered by a metal fence, which could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 14.1,
+      "description": "A person standing on the sidewalk near the edge, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 14.1,
+      "description": "A vehicle (white truck) approaching from the left side of the road, which could pose a risk if it turns or moves unexpectedly.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "video_id": 33126250,
+  "video_title": "casual city walk on public pathway",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33126250_1920x1080_na.mp4",
+  "duration": 7,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person in white pants and white shoes is standing near the parking area, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The word \"PARKING\" and an arrow are painted on the ground, indicating a parking area which may not be suitable for pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is walking in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is walking on a marked area that may indicate a restricted zone or a no-parking area, which could be a potential tripping hazard or area with restricted access.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement transition from asphalt to brick path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.48,
+      "description": "Potential tripping hazard at the edge of the pavement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.48,
+      "description": "Potted plants on the right side of the path could obstruct the walking path.",
+      "risk_level": "low"
+    }
+  ]
+}

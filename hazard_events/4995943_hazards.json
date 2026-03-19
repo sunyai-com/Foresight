@@ -1,0 +1,189 @@
+{
+  "video_id": 4995943,
+  "video_title": "Tram ride through a bustling city street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4995943_960x540_sd.mp4",
+  "duration": 32,
+  "hazard_count": 30,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A vehicle approaching from the left side of the frame, which could be a risk if not noticed.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Tram tracks running across the pedestrian path, which can be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrians crossing the street, which could pose a risk if not noticed in time.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement near the tram tracks, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Benches and sitting areas on the sidewalk, which could be obstacles if not detected.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Sudden changes in the path due to tram tracks, which may require adjustments in walking.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking close to the tram tracks, which could pose a tripping hazard or require sudden movement to avoid.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Tram tracks running down the middle of the street, which can be difficult to detect with low vision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Construction barriers and scaffolding on the right side, which could obstruct the walking path or require navigating around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians walking on both sides of the street, which could pose a risk if not noticed.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person walking across the tram tracks from the left side to the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person walking on the left side of the path, potentially crossing into the walking area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A person walking on the right side of the path, potentially crossing into the walking area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 22.0,
+      "description": "Tram tracks running across the pedestrian path, which can be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Pedestrians crossing the path, which may not be easily visible to a low vision person.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Benches and people sitting on the left side of the path, which could obstruct the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Pedestrians walking in the distance, which could require navigating around them.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Benches and trash bins on the sidewalk, which could be obstacles if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Pedestrians and cyclists in the distance, which could pose a risk if not seen in time.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Pedestrians walking close to the tram tracks.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A white car approaching from the right side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 31.6316,
+      "description": "Bicycles parked on the sidewalk near the tram tracks.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "White car parked close to the tram tracks, which could pose a risk if it moves suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Pedestrians standing and walking on the sidewalk, which could lead to unexpected movements into the walking path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 31.6316,
+      "description": "Tram tracks running down the middle of the street, which can be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A white car approaching from the right, which could pose a risk if it moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A raised curb that could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "A man walking across the path, potentially obstructing the pedestrian's route.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 31.6316,
+      "description": "Pedestrians walking in the same direction, which could lead to collisions if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 31.6316,
+      "description": "A parked car on the right side, which could be a hazard if vehicles are moving or if opening doors is a possibility.",
+      "risk_level": "middle"
+    }
+  ]
+}

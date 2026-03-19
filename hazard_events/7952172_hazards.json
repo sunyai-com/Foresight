@@ -1,0 +1,21 @@
+{
+  "video_id": 7952172,
+  "video_title": "man and woman crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7952172_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing signal is visible, indicating that the individuals are near a crosswalk. They should be cautious of oncoming traffic when the signal changes.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The individuals are walking close to a building corner, which could obstruct their view of oncoming traffic.",
+      "risk_level": "middle"
+    }
+  ]
+}

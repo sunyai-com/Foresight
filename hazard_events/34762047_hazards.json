@@ -1,0 +1,39 @@
+{
+  "video_id": 34762047,
+  "video_title": "bustling street scene in urban setting",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34762047_1440x2560_na.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Stairs to the left, potential tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.6,
+      "description": "Crowded area with people standing and walking, increasing risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person wearing earphones, which may reduce their awareness of their surroundings and increase the risk of accidents.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Presence of stairs in the background, potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 10.6,
+      "description": "Person in the foreground holding a shoe, which could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "video_id": 13805037,
+  "video_title": "back view of a woman walking on the sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13805037_960x540_sd.mp4",
+  "duration": 18,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A curb along the left side of the sidewalk, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 18.12,
+      "description": "A parked car on the right side of the sidewalk, which could obstruct the walking path or be a hazard if a vehicle approaches.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A black car parked on the right side of the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A pedestrian crossing sign ahead, indicating potential vehicle traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement with cobblestone sections, which could be difficult to navigate for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The pedestrian is extending their arms, which could obstruct their view or balance.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A no-parking sign with a red circle and diagonal line, indicating restricted parking zones which might change or have associated hazards.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A pole with a sign attached, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 18.12,
+      "description": "A potential vehicle approaching from the distance on the road, which could pose a danger if it turns or moves unexpectedly.",
+      "risk_level": "high"
+    }
+  ]
+}

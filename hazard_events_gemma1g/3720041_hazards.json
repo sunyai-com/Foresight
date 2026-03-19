@@ -1,0 +1,21 @@
+{
+  "video_id": 3720041,
+  "video_title": "people walking on a bridge",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3720041_960x540_sd.mp4",
+  "duration": 13.480133333333333,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 27700659,
+  "video_title": "pedestrians crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27700659_1920x1080_na.mp4",
+  "duration": 30.03,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 30.03,
+      "description": "High-risk objects detected: bicycle, car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

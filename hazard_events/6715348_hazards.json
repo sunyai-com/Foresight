@@ -1,0 +1,207 @@
+{
+  "video_id": 6715348,
+  "video_title": "road trip at night",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6715348_960x540_sd.mp4",
+  "duration": 42,
+  "hazard_count": 33,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Vehicle parked close to the sidewalk, reducing walking space.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Streetlights providing uneven lighting, creating shadows and glare.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Road intersection ahead with potential vehicle traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 42.04,
+      "description": "Snow-covered sidewalk with potential icy patches.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Streetlights and vehicle headlights creating glare, potentially reducing visibility.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Uneven and potentially slippery snow on the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Blurred motion indicating fast-moving vehicles nearby.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Streetlights providing illumination, but visibility may still be limited.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Low visibility due to motion blur and dim lighting.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Narrow path with obstacles on both sides.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Narrow path with limited visibility due to trees and low lighting.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "Approaching vehicle with headlights on, potentially obstructing vision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven, icy surface due to snow",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Narrow path with limited space for maneuvering",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "There are vehicles passing by on the adjacent road, which could pose a risk if they were to pull over or if visibility is poor.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The lighting is dim, and the visibility is low, making it difficult to see obstacles or changes in the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven snow on the path, causing potential tripping",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Narrow path with snowbanks on both sides",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Approaching vehicle with headlights on, potentially obstructing view",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Icy patches on the path due to snow and streetlights",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "Low visibility due to nighttime and snow, making it difficult to see obstacles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 28.0,
+      "description": "Bright lights and glare from streetlights and buildings, which can disorient a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Possible vehicles approaching from the left side, not clearly visible due to motion blur.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "A vehicle is approaching from the opposite direction on a narrow path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Road with moving vehicles, requiring caution.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 32.0,
+      "description": "Snow-covered path with pedestrians, potential for collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 36.0,
+      "description": "Streetlights providing limited visibility, creating shadows and glare.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "Narrow path with high walls on one side, limiting maneuverability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 38.0,
+      "description": "A vehicle approaching from the opposite direction on a narrow road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Streetlights and vehicle headlights creating glare.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 40.0,
+      "description": "Uneven and possibly icy snow on the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 42.04,
+      "description": "Approaching vehicles with headlights and taillights visible.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 40.0,
+      "time_end": 42.0,
+      "description": "The road surface appears wet, which could be slippery.",
+      "risk_level": "middle"
+    }
+  ]
+}

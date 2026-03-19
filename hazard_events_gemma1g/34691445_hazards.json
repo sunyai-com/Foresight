@@ -1,0 +1,33 @@
+{
+  "video_id": 34691445,
+  "video_title": "city crosswalk diverse people in urban setting",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34691445_1920x1080_na.mp4",
+  "duration": 15.0,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, motorcycle, skateboard, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Obstacles in path: person, trash can",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, motorcycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 15.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, motorcycle, vehicle, truck",
+      "risk_level": "high"
+    }
+  ]
+}

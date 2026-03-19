@@ -1,0 +1,33 @@
+{
+  "video_id": 19329370,
+  "video_title": "two men walking down a city street with a backpack",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19329370_960x540_sd.mp4",
+  "duration": 7,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians crossing the street ahead in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Potential vehicle traffic approaching from the left side of the frame.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.5,
+      "description": "Pedestrians crossing the street ahead, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.5,
+      "description": "Cyclist approaching from the left side of the frame, could be in the pedestrian's path.",
+      "risk_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "video_id": 32079242,
+  "video_title": "bustling city street with urban commuters",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/32079242_1080x1920_na.mp4",
+  "duration": 6,
+  "hazard_count": 3,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Approaching bus, which could pose a risk if it stops suddenly or moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.066666666666666,
+      "description": "Bicycles parked on the sidewalk, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.066666666666666,
+      "description": "Pedestrians crossing the street, which could pose a risk if not paying attention.",
+      "risk_level": "middle"
+    }
+  ]
+}

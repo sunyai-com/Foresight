@@ -1,0 +1,87 @@
+{
+  "video_id": 11790104,
+  "video_title": "an elderly man playing harmonica on street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11790104_960x540_sd.mp4",
+  "duration": 15,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing signal is showing a red hand, indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A person is sitting on a small stool on the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Two people walking in the distance, which could create a tripping hazard if they come closer.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Pedestrians walking in the path of a low vision walker, potentially obstructing their route.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.0,
+      "description": "Red traffic light indicating potential vehicle movement soon.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement near the seated person, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A wet surface near the seated person, which could be slippery.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "A person sitting on a small stool near the pedestrian path, potentially obstructing movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A vehicle is approaching in the background with its headlights on, which could pose a danger if it were to move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "The area is dimly lit, making it difficult for a low vision person to see obstacles or changes in the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.4,
+      "description": "A pedestrian is standing near the crosswalk, which may be in the path of oncoming traffic when the light changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.4,
+      "description": "Pedestrian standing near the edge of the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.4,
+      "description": "Uneven and wet pavement, which can be slippery.",
+      "risk_level": "middle"
+    }
+  ]
+}

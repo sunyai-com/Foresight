@@ -1,0 +1,39 @@
+{
+  "video_id": 4766157,
+  "video_title": "people protesting on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4766157_960x506_sd.mp4",
+  "duration": 12,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Low lighting conditions, making it difficult to see obstacles or changes in the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 11.625,
+      "description": "Crowded area with many people, which can obstruct vision and increase the risk of bumping into others.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Presence of a person in uniform, possibly a security officer, which may indicate a controlled or restricted area that requires caution.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Presence of a vehicle in the background, which could pose a risk if it moves unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 11.625,
+      "description": "Low lighting conditions, making it difficult to see obstacles or changes in the path.",
+      "risk_level": "high"
+    }
+  ]
+}

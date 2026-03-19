@@ -1,0 +1,15 @@
+{
+  "video_id": 35040213,
+  "video_title": "bustling street scene at historic building",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35040213_1920x1080_na.mp4",
+  "duration": 8.5085,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 5.0,
+      "description": "High-risk objects detected: person on scooter, person on bicycle",
+      "risk_level": "high"
+    }
+  ]
+}

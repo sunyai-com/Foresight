@@ -1,0 +1,39 @@
+{
+  "video_id": 5699953,
+  "video_title": "women in a queue walking towards a shop",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5699953_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person in a black jacket and jeans is approaching from the background, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Stanchions with retractable belts are set up near the entrance, which could be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A group of people walking in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The group is walking near a glass door entrance, which could be a tripping hazard if not careful.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The group is walking on a raised platform or step near the entrance, which could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

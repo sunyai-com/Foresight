@@ -1,0 +1,51 @@
+{
+  "video_id": 10190412,
+  "video_title": "punk walking with smoke bomb",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/10190412_960x506_sd.mp4",
+  "duration": 24,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The ground is wet and uneven, with debris scattered around, which could cause slipping or tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "A person holding a flaming object is walking through a wet, debris-filled area. The flames and smoke could obscure vision and pose a fire hazard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Debris scattered on the ground, which can cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Narrow path between concrete pillars, which could restrict movement and increase risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Uneven and debris-filled ground, which could cause tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Debris and scattered objects on the ground, which could cause tripping or injury.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A person holding a smoke flare, which could obstruct the pedestrian's view and create confusion.",
+      "risk_level": "middle"
+    }
+  ]
+}

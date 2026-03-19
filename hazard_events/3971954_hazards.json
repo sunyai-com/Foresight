@@ -1,0 +1,45 @@
+{
+  "video_id": 3971954,
+  "video_title": "a woman being careful in crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3971954_960x540_sd.mp4",
+  "duration": 5,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A pedestrian walking in the same direction, which could lead to a collision if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A parked car on the right side of the path, which could obstruct the walking path or be a hazard if a vehicle were to pull out.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A pedestrian walking in the opposite direction, which could require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The edge of the sidewalk may be uneven or have a curb, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.08,
+      "description": "A parked car directly in the walking path, requiring the pedestrian to navigate around it.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 5.08,
+      "description": "A potential vehicle approaching from the left side of the frame, which could pose a risk if it moves suddenly.",
+      "risk_level": "high"
+    }
+  ]
+}

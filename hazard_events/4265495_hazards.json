@@ -1,0 +1,39 @@
+{
+  "video_id": 4265495,
+  "video_title": "city lights pedestrian city light stop sign",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4265495_960x540_sd.mp4",
+  "duration": 14,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "The pedestrian signal is showing a red hand with a countdown timer, indicating that it is not safe to cross. A low vision person should wait until the signal changes to a walking figure before proceeding.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The pedestrian signal is showing a countdown from 9 seconds to 7 seconds, indicating that the walk signal is about to change. A low vision person should prepare to stop walking as the signal is about to turn red.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Busy urban environment with potential for vehicles and pedestrians.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "The pedestrian signal is showing a countdown of 3 seconds, indicating that the walk signal will end soon. The person should prepare to stop walking.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.1141,
+      "description": "Red hand signal indicating that it is not safe to cross the street.",
+      "risk_level": "high"
+    }
+  ]
+}

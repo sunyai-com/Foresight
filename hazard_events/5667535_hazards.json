@@ -1,0 +1,81 @@
+{
+  "video_id": 5667535,
+  "video_title": "pedestrian crossing on city avenue",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5667535_540x960_sd.mp4",
+  "duration": 20,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is approaching a crosswalk with a green light, but there are no visible vehicles. However, the crosswalk is wide and the pedestrian should be cautious of any sudden vehicle movements.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "There are motorcycles parked on the left side near the crosswalk. A low vision person should be aware of their presence to avoid collisions when turning or crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "The pedestrian crossing has faded and cracked paint, making it difficult to see the boundaries clearly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The traffic light is green for pedestrians, but vehicles may still be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrians crossing the street in the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 16.0,
+      "description": "Uneven and cracked pavement near the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A pedestrian is crossing the street from the right side, potentially obstructing the crosswalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Red painted crosswalk with faded markings",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Low stone wall with potential tripping hazard",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The traffic light is green, indicating it is safe to cross, but a low vision person should be cautious of oncoming traffic once they start crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "The pedestrian crossing has red painted lines, which may be difficult for a low vision person to see. Additionally, there is a tactile paving area near the curb that should be noted.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "The traffic light is changing from green to red, indicating that it is time to stop. A low vision person should be aware of the changing signal to avoid crossing when it's unsafe.",
+      "risk_level": "middle"
+    }
+  ]
+}

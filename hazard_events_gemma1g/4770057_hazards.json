@@ -1,0 +1,15 @@
+{
+  "video_id": 4770057,
+  "video_title": "video of people walking on street during daytime",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4770057_960x540_sd.mp4",
+  "duration": 16.5165,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 16.5165,
+      "description": "High-risk objects detected: bicycle, person on bicycle, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

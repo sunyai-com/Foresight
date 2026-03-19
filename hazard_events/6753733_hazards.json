@@ -1,0 +1,129 @@
+{
+  "video_id": 6753733,
+  "video_title": "inside a poor community",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6753733_960x540_sd.mp4",
+  "duration": 27,
+  "hazard_count": 20,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Numerous potted plants and objects along the sides of the path, which could obstruct movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 8.0,
+      "description": "Low-hanging wires and makeshift structures overhead, which could pose a tripping or collision hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 16.0,
+      "description": "Uneven and rocky ground with debris scattered throughout the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Bicycles and other objects near the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Narrow pathway with potential for tripping over objects or uneven ground.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Narrow path with closely packed buildings on both sides, limiting maneuverability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Numerous electrical wires are strung overhead, posing a risk of entanglement or electrocution if touched.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Blue barrels and various items are placed close to the walls on both sides, which could be obstacles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A motorcycle is parked in the middle of the narrow alley, obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The narrow path is flanked by closely packed buildings, reducing the space available for safe navigation.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 26.0,
+      "description": "The path is cluttered with various items such as buckets, containers, and debris, which could cause tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Blue barrels and containers on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.0,
+      "description": "Overhead wires and makeshift structures above the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Narrow path with obstacles on both sides, limiting maneuverability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 26.659966666666666,
+      "description": "Uneven and rocky ground with debris scattered throughout the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Narrow path with potential for tripping over uneven surfaces or objects.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Narrow alleyway with low clearance due to hanging clothes and structures.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Hanging clothes and fabrics that could potentially obstruct vision or get caught.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.659966666666666,
+      "description": "Narrow path with closely packed structures on both sides, limiting maneuverability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 26.659966666666666,
+      "description": "Uneven and potentially slippery ground surface, which could cause tripping or falling.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "video_id": 27988740,
+  "video_title": "people walking on city street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/27988740_1920x1080_na.mp4",
+  "duration": 36,
+  "hazard_count": 19,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Traffic lights showing red, indicating vehicles may be stopping or starting.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 36.0,
+      "description": "Pedestrians and strollers crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Traffic lights are yellow, indicating that they will soon change, which could lead to vehicles moving unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Traffic light changing to red, indicating potential oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Traffic lights are red, indicating that vehicles may soon start moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Red traffic light indicating vehicles may proceed, creating a risk if pedestrians start crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Uneven pedestrian path with potential tripping hazards due to the presence of various objects and people.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 20.0,
+      "description": "The traffic light is red, indicating that vehicles may be approaching soon, posing a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Traffic light is yellow, indicating that it will soon change to red, requiring caution.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Traffic light changing to red, vehicles may start moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Traffic lights are yellow, indicating that they will soon change to red, requiring caution.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Red traffic light indicating that vehicles may proceed, posing a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Traffic light showing red, indicating vehicles may proceed after the light changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Traffic light showing red, indicating vehicles may be stopped, but caution is needed as it may change.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Uneven pedestrian path with potential tripping hazards due to people walking around.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "Traffic lights showing red, indicating that vehicles may proceed soon.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.236200000000004,
+      "description": "Pedestrians crossing the street ahead",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.236200000000004,
+      "description": "Traffic light changing to red, vehicles may start moving",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 36.236200000000004,
+      "description": "Uneven pedestrian path with potential tripping hazards",
+      "risk_level": "middle"
+    }
+  ]
+}

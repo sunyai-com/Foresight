@@ -1,0 +1,87 @@
+{
+  "video_id": 5234973,
+  "video_title": "a person walking on the backyard",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5234973_960x540_sd.mp4",
+  "duration": 25,
+  "hazard_count": 13,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Concrete steps leading down, with no handrail on one side, could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven and worn steps may pose a tripping hazard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Rusty metal strip on the top step, potential slipping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A set of concrete steps leading up from the current path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A large trash bin on the right side of the path, close to the fence.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Concrete steps leading up to a door",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A narrow pathway with a low clearance between the wall and the fence, which could be a tripping hazard or restrict movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A row of large trash bins on the right side of the path, which could obstruct the walking path and pose a tripping risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven ground with a drop-off near the end of the pathway, which could be a tripping hazard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "The gate is partially open and may swing unexpectedly, posing a risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "The gate is made of wood with visible rust and damage, which could be unstable or splintered.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.774749999999997,
+      "description": "A narrow path between a fence and a parked vehicle, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 24.774749999999997,
+      "description": "A potential tripping hazard due to uneven or obstructed pavement near the fence.",
+      "risk_level": "middle"
+    }
+  ]
+}

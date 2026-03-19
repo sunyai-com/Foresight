@@ -1,0 +1,15 @@
+{
+  "video_id": 3205793,
+  "video_title": "woman walking outside a building of pillars",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3205793_960x540_sd.mp4",
+  "duration": 12.4,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 11.0,
+      "description": "High-risk objects detected: person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

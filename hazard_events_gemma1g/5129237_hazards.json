@@ -1,0 +1,21 @@
+{
+  "video_id": 5129237,
+  "video_title": "walking through the city",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5129237_960x540_sd.mp4",
+  "duration": 34.5345,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 24.0,
+      "time_end": 27.0,
+      "description": "High-risk objects detected: skateboard, person on scooter, bicycle, motorcycle, car, person on bicycle",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 27.0,
+      "description": "Obstacles in path: person, garbage bin, trash can",
+      "risk_level": "middle"
+    }
+  ]
+}

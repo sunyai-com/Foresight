@@ -1,0 +1,21 @@
+{
+  "video_id": 3989559,
+  "video_title": "person riding a vehicle",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/3989559_960x540_sd.mp4",
+  "duration": 39.13333333333333,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 32.0,
+      "time_end": 39.13333333333333,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.13333333333333,
+      "description": "Obstacles in path: garbage bin",
+      "risk_level": "middle"
+    }
+  ]
+}

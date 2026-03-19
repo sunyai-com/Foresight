@@ -1,0 +1,303 @@
+{
+  "video_id": 34782859,
+  "video_title": "rainy day street scene in pattaya thailand",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34782859_1920x1080_na.mp4",
+  "duration": 39,
+  "hazard_count": 49,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Low visibility due to overcast weather, which can make it harder to see obstacles or approaching vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Presence of a scooter, which could pose a collision risk if it moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Curb with red and white stripes, which may indicate a no-parking zone or a potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 18.0,
+      "description": "Wet road surface, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A blue pickup truck with a covered passenger area is parked on the street, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Curb with a red and white striped edge, indicating a potential change in elevation that could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Blue trash bins lined up on the sidewalk, which could be obstacles in the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Overhead power lines, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Approaching vehicles, including a white car and a yellow taxi, which pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Curb and steps at the entrance of buildings, which can be tripping hazards.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A person in a green raincoat is near the entrance of the restaurant, which could be an obstacle.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "A white van is parked on the left side of the path, potentially obstructing the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "A yellow and red taxi is parked on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Traffic cones and barricades indicating construction or restricted area ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Numerous overhead power lines could pose a risk if a low vision person is not aware of their presence.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A metal gate with a barrier arm across the path, which could obstruct movement if not noticed.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A white van is parked on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person with an umbrella walking on the right side, which could be a minor obstacle.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A manhole cover on the ground near the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A vehicle (car) is approaching from the left side of the frame, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The curb with red and white stripes may be difficult to detect for a low vision person, posing a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "A blue jeepney is moving quickly from left to right, posing a risk of collision or sudden movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "A parked motorcycle on the sidewalk near the curb, which could be a tripping hazard or obstruct the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "A red and white striped curb indicating no parking or stopping, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "A blue van parked on the street, which could pose a risk if vehicles are moving and require caution when crossing.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 32.0,
+      "description": "Wet pavement due to recent rain, which can increase the risk of slipping for low vision pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A blue pickup truck with a passenger compartment parked on the side of the road, potentially obstructing pedestrian movement and posing a risk if it moves suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person in a green raincoat walking along the edge of the road near parked vehicles, which could pose a risk of collision if they step off the curb unexpectedly.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Orange traffic cones placed near the edge of the restaurant, which could be tripping hazards for pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 26.0,
+      "description": "A white van parked on the side of the road, close to the pedestrian path, which could pose a risk if the vehicle moves suddenly or blocks the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Curb with red and white stripes, indicating a potential change in elevation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "Pedestrians with umbrellas, which may obstruct visibility or require extra caution when passing.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Motorcycles and vehicles passing by, which pose a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Curb with red and white stripes, which may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Motorcycles and scooters parked close to the pedestrian path, posing a risk if they move suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Low visibility due to overcast weather and wet conditions, making it harder to see obstacles or approaching vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 36.0,
+      "description": "Power lines overhead could be a tripping hazard if something were to fall.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "Orange traffic cones and a red and white striped barrier on the sidewalk, indicating a potential tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "A white van is parked near the building entrance, which could obstruct the path or be a potential hazard if it moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "A pedestrian crossing with yellow and white stripes is visible, and caution should be taken when crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "A curb with red and white stripes indicates a potential change in elevation or a hazard at the edge of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 36.0,
+      "description": "A black car is parked on the right side of the path, potentially obstructing the walking path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 39.7,
+      "description": "A wet and potentially slippery ground surface due to recent rain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Vehicles parked along the street, including cars and motorcycles, which could obstruct the pedestrian path or pose a risk if they start moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Curb with a speed bump, which could be difficult to navigate and may require caution to avoid tripping or falling.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 38.0,
+      "description": "Overhead power lines, which could be a hazard if they are low or damaged.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.7,
+      "description": "A parked bus partially obstructing the pedestrian path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.7,
+      "description": "Several parked motorcycles and scooters along the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 38.0,
+      "time_end": 39.7,
+      "description": "A curb step near the pedestrian path.",
+      "risk_level": "middle"
+    }
+  ]
+}

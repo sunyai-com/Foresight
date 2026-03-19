@@ -1,0 +1,75 @@
+{
+  "video_id": 7953653,
+  "video_title": "a person walking through a dark tunnel",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7953653_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with a noticeable step or drop at the entrance of the archway.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Sudden transition from dark to bright area at the archway, which may cause visual disorientation.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven stone pavement in the tunnel leading to a brighter area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Potential for tripping over small objects or cracks on the stone pavement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven stone pavement within the archway",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Potential vehicle or construction equipment in the open area ahead",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement with raised square tiles and manhole covers",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Low light conditions within the archway, potentially causing difficulty in seeing obstacles",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.876533333333333,
+      "description": "The path is bordered by a low stone wall on the left side, which could be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.876533333333333,
+      "description": "There are steps leading down to the waterfront area ahead, which may be hard to see.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 9.876533333333333,
+      "description": "The area is open and there may be boats or other objects moving in the water, posing a risk if not paying attention.",
+      "risk_level": "high"
+    }
+  ]
+}

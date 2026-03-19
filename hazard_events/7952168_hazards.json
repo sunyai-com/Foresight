@@ -1,0 +1,15 @@
+{
+  "video_id": 7952168,
+  "video_title": "a man walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7952168_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Cracked pavement in the walking path",
+      "risk_level": "middle"
+    }
+  ]
+}

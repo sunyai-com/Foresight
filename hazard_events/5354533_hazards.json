@@ -1,0 +1,33 @@
+{
+  "video_id": 5354533,
+  "video_title": "woman crossing the road",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5354533_960x540_sd.mp4",
+  "duration": 8,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "The pedestrian is holding a drink, which could be a distraction or cause them to lose balance.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A pedestrian is crossing the street, potentially obstructing the path of a low vision walker.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.049708333333333,
+      "description": "Pedestrian crossing signal showing a walking figure, indicating it is safe to cross, but be cautious of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.049708333333333,
+      "description": "A person in a red shirt running across the sidewalk, potentially moving unpredictably.",
+      "risk_level": "middle"
+    }
+  ]
+}

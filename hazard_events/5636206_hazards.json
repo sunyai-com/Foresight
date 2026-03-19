@@ -1,0 +1,39 @@
+{
+  "video_id": 5636206,
+  "video_title": "back view of man walking in street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5636206_960x540_sd.mp4",
+  "duration": 10,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A person is visible in the distance on the crosswalk, which may require attention to avoid collisions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 10.0,
+      "description": "A black car is parked on the right side of the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "A person on a bicycle is approaching from the right side of the frame, which could pose a risk if the pedestrian does not notice them.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A vehicle is approaching from the right side of the frame, potentially posing a risk if it turns or stops suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "There is a curb at the edge of the sidewalk which could be difficult to detect for a low vision person.",
+      "risk_level": "middle"
+    }
+  ]
+}

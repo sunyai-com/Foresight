@@ -1,0 +1,81 @@
+{
+  "video_id": 15539300,
+  "video_title": "people walking on the street with a sign that says walk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/15539300_960x540_sd.mp4",
+  "duration": 23,
+  "hazard_count": 12,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A large truck parked on the side of the road, which could pose a risk if vehicles are passing by or if the truck moves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A small van parked close to the pedestrian crossing, which could be a hazard if it starts moving suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 23.76,
+      "description": "A group of pedestrians crossing the street, which may obstruct the walking path and increase the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A large truck parked on the side of the road, which may obstruct visibility and create a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A vehicle (car) approaching from the left side, which poses a risk of collision if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "Some individuals are using their phones, which may distract them and increase the risk of accidents.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Presence of vehicles, including a truck, near the pedestrian crossing, posing a risk if vehicles move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Presence of a large vehicle (truck) parked on the side, which may obstruct the view or path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Presence of a vehicle (white van) parked close to the pedestrian area, posing a risk if it moves suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 18.0,
+      "description": "Presence of vehicles in the background, posing a risk if they are moving or if pedestrians suddenly cross the street.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Some individuals are wearing masks, which may limit their ability to communicate verbally, potentially causing misunderstandings or lack of warnings about obstacles.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 23.76,
+      "description": "Presence of vehicles in the background, posing a risk if pedestrians cross improperly.",
+      "risk_level": "high"
+    }
+  ]
+}

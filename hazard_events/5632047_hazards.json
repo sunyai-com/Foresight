@@ -1,0 +1,57 @@
+{
+  "video_id": 5632047,
+  "video_title": "person walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5632047_540x960_sd.mp4",
+  "duration": 8,
+  "hazard_count": 8,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A pedestrian crossing with a person walking across the street. Vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A black car is visible on the right side of the frame, potentially moving.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street without checking for oncoming traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Presence of a \"ONE WAY\" sign indicating traffic direction, which the pedestrian should be aware of.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is approaching a crosswalk with a \"DO NOT ENTER\" sign, indicating a potential hazard from oncoming traffic if they proceed incorrectly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is near a traffic signal, which may change, posing a risk if they do not pay attention to the signal changes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is approaching a crosswalk, and there may be traffic or vehicles approaching from the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is near a curb, which could be a tripping hazard if not navigated carefully.",
+      "risk_level": "middle"
+    }
+  ]
+}

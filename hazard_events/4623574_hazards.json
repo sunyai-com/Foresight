@@ -1,0 +1,75 @@
+{
+  "video_id": 4623574,
+  "video_title": "people holding placards and protesting",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4623574_960x540_sd.mp4",
+  "duration": 23,
+  "hazard_count": 11,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A parked car on the left side of the path, which could be a potential obstacle if not properly navigated around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A tree trunk on the right side of the path, which could be a tripping hazard if not carefully navigated around.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A group of pedestrians walking in the same direction, which may obstruct the path and make it difficult to navigate around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person holding a sign with a message, which could be a distraction.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement due to shadows and potential obstacles underfoot.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A group of people is walking in the pedestrian's path, potentially obstructing their way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A sign indicating \"NO DUMPING\" is visible, but it may not be easily readable for a low vision person.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A street with visible vehicle traffic is nearby, posing a risk if vehicles are approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 22.583333333333332,
+      "description": "A group of people is walking in the pedestrian's path, potentially obstructing their way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 20.0,
+      "description": "A person is standing on the grass near the edge of the sidewalk, close to the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.583333333333332,
+      "description": "A vehicle approaching from the right side of the road.",
+      "risk_level": "high"
+    }
+  ]
+}

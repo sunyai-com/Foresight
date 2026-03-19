@@ -1,0 +1,33 @@
+{
+  "video_id": 5636171,
+  "video_title": "person crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5636171_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Metal bollards in the pedestrian path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Crosswalk with potential vehicle traffic",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Pedestrian crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

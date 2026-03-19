@@ -1,0 +1,45 @@
+{
+  "video_id": 8394088,
+  "video_title": "person crossing the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8394088_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The intersection has a \"No Turn on Red\" sign, which may require extra attention to follow traffic rules.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A pedestrian in a red uniform is standing at the corner, potentially obstructing the view of oncoming traffic.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "The crosswalk markings are visible, indicating a pedestrian crossing area where vehicles may be present.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The pedestrian crossing area may have uneven pavement or markings that could be difficult to detect.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 10.01,
+      "description": "A pedestrian in a red outfit is crossing the street, potentially obstructing the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is crossing at an intersection with no visible traffic signals, which could be dangerous.",
+      "risk_level": "high"
+    }
+  ]
+}

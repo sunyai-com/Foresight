@@ -1,0 +1,63 @@
+{
+  "video_id": 33126249,
+  "video_title": "casual stroll on urban streets with textured ground",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/33126249_1920x1080_na.mp4",
+  "duration": 16,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is approaching a \"NO PARKING\" zone, which may indicate a restricted area or upcoming traffic changes.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "A person in a long dress is walking in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "The pedestrian is walking on a marked path, which may indicate a shared or restricted area with potential for other pedestrians or vehicles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The pedestrian crossing markings on the road may be difficult for a low vision person to see clearly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A person wearing a long, loose garment that could trip a low vision walker.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "The pedestrian is walking on a marked parking area, which may indicate a potential hazard if vehicles are nearby or if the area is not designated for pedestrian use.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "The pedestrian is walking on a surface with the word \"PUBLIC\" painted on it, indicating a potential change in surface material or texture, which could be a tripping hazard.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "The pedestrian's foot is near the edge of a different surface material, which could indicate a curb or step, posing a tripping risk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.96,
+      "description": "Text on the ground (\"PUBLIC\") which may be difficult to see for a low vision person",
+      "risk_level": "middle"
+    }
+  ]
+}

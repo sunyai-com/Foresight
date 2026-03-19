@@ -1,0 +1,33 @@
+{
+  "video_id": 7660022,
+  "video_title": "point view of person riding a chariot",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/7660022_960x540_sd.mp4",
+  "duration": 11,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Pedestrians are walking on the path, which may require navigating around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 11.28,
+      "description": "A horse-drawn carriage is on the left side of the path, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven pavement and narrow path may cause difficulty in navigation.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.28,
+      "description": "Pedestrians are walking close to the path, which could lead to collisions or sudden movements.",
+      "risk_level": "middle"
+    }
+  ]
+}

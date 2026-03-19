@@ -1,0 +1,21 @@
+{
+  "video_id": 34742120,
+  "video_title": "busy street scene with pedestrians in urban area",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34742120_1920x1080_na.mp4",
+  "duration": 5.071733333333333,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Minor hazards: dog",
+      "risk_level": "low"
+    }
+  ]
+}

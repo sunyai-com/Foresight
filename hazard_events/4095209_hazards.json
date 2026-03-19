@@ -1,0 +1,39 @@
+{
+  "video_id": 4095209,
+  "video_title": "people crossing the road using the pedestrian lane",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4095209_960x540_sd.mp4",
+  "duration": 5,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the street from the right side, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Vehicles, including a police car, are present and may move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 4.6,
+      "description": "Pedestrians crossing the street in front of the camera's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 4.6,
+      "description": "Vehicles stopped at the intersection, including a police car and a white sedan.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 4.6,
+      "description": "Bollards on the pedestrian crossing that could be obstacles.",
+      "risk_level": "middle"
+    }
+  ]
+}

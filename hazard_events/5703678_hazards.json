@@ -1,0 +1,69 @@
+{
+  "video_id": 5703678,
+  "video_title": "person walking on an empty street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5703678_960x540_sd.mp4",
+  "duration": 28,
+  "hazard_count": 10,
+  "hazards": [
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person is walking in the distance on the right side of the path, potentially approaching.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A person on a scooter is approaching from the distance in the alleyway.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person sitting on the ground near the wall, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "The uneven and textured stone wall on the right side could be a tripping hazard if the person gets too close.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "A red and white bollard is present on the right side of the path, which could obstruct the walking path or be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "The narrow path between buildings may limit maneuverability and increase the risk of collision with walls or doors.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "A red and white traffic cone is placed on the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "A person is walking ahead in the path, which could be a distraction or obstacle.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 28.32,
+      "description": "Uneven pavement with a manhole cover",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 28.32,
+      "description": "Red and white bollard near the wall",
+      "risk_level": "middle"
+    }
+  ]
+}

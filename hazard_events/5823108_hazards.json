@@ -1,0 +1,21 @@
+{
+  "video_id": 5823108,
+  "video_title": "woman walking in the nature",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5823108_960x540_sd.mp4",
+  "duration": 23,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Grass and vegetation encroaching on the path, which could cause tripping or difficulty navigating.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.56,
+      "description": "Uneven gravel path with small rocks and potential tripping hazards.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "video_id": 34206131,
+  "video_title": "urban street fashion walk with dynamic movement",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34206131_1920x1080_na.mp4",
+  "duration": 37,
+  "hazard_count": 20,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is on a marked pedestrian crossing, but there are vehicles nearby that could pose a risk if they move suddenly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 16.0,
+      "description": "A person is crossing the street in front of the pedestrian, potentially obstructing their path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "The pedestrian is approaching a crosswalk with yellow tactile paving, indicating a potential change in the walking surface or path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A vehicle is approaching from the right side, which could pose a risk if the pedestrian does not maintain awareness.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "Yellow and black striped markings on the road, indicating a potential hazard zone or caution area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 26.0,
+      "description": "Vehicles are visible in the background, approaching the intersection, posing a risk if the pedestrian does not maintain awareness.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The pedestrian is walking on a patterned pavement with raised circles, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "The pedestrian is near a curb with a yellow tactile paving strip, indicating a potential change in elevation that could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "A person is kneeling on the crosswalk, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "The pedestrian is walking on a patterned pavement with raised circles, which could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 24.0,
+      "description": "The pedestrian is raising their arm, which could obstruct their view or balance, requiring extra attention to maintain stability.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A person with an arm raised, potentially obstructing the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Blue painted circles on the ground, which may indicate a designated area or path that could be confusing.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 30.0,
+      "description": "A person wearing a red hat and light-colored clothing is crossing the path, potentially obstructing the pedestrian's way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 30.0,
+      "description": "The pedestrian is walking on a textured surface with circular patterns, which may be slippery or uneven.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 32.0,
+      "description": "The pedestrian is approaching a crosswalk with vehicles nearby, which could pose a risk if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 36.0,
+      "description": "A person with an outstretched arm is in the pedestrian's path, potentially obstructing their way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 32.0,
+      "time_end": 34.0,
+      "description": "The pedestrian is walking on a patterned pavement with circular markings, which may be visually confusing.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 34.0,
+      "time_end": 37.8,
+      "description": "A raised circular platform in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 36.0,
+      "time_end": 37.8,
+      "description": "Approaching vehicles on the street.",
+      "risk_level": "high"
+    }
+  ]
+}

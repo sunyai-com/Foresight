@@ -1,0 +1,39 @@
+{
+  "video_id": 34793285,
+  "video_title": "busy indoor shopping passage with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/34793285_1920x1080_na.mp4",
+  "duration": 8,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "Wet floor near the vending machine, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 8.0,
+      "description": "Crowded pedestrian area with people walking in multiple directions, increasing the risk of collision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Uneven floor tiles and tactile paving strip, which may cause tripping or difficulty in navigation for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.7,
+      "description": "A person with a suitcase is walking in the pedestrian path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 8.7,
+      "description": "A yellow tactile paving strip on the floor, indicating a potential change in the walking surface or a boundary.",
+      "risk_level": "middle"
+    }
+  ]
+}

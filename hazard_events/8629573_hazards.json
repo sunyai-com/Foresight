@@ -1,0 +1,51 @@
+{
+  "video_id": 8629573,
+  "video_title": "a couple crossing the street with their dog",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8629573_506x960_sd.mp4",
+  "duration": 7,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The curb on the right side of the path may be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A pedestrian crossing with people and a dog is present, and vehicles may be approaching.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A small object on the road near the pedestrian crossing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A pigeon is crossing the street in the middle of the pedestrian lane.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "The road has a slight incline, which may require extra caution when walking.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.8,
+      "description": "A pedestrian crossing with yellow and white stripes is visible, and there is a small object (possibly a bird) on the road near the crosswalk.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.8,
+      "description": "A pedestrian is walking on the right sidewalk, which could be a hazard if they step off the curb unexpectedly.",
+      "risk_level": "middle"
+    }
+  ]
+}

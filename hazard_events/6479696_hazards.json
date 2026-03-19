@@ -1,0 +1,33 @@
+{
+  "video_id": 6479696,
+  "video_title": "foggy forest path",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6479696_960x540_sd.mp4",
+  "duration": 16,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Low wooden bench on the path that could be tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Uneven and potentially slippery path with grass and mud.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven and potentially slippery path with a wooden log obstacle in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Narrow, muddy path that may be difficult to navigate, especially for low vision individuals.",
+      "risk_level": "middle"
+    }
+  ]
+}

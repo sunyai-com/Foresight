@@ -1,0 +1,33 @@
+{
+  "video_id": 8996301,
+  "video_title": "Someone walking along a tree-lined sidewalk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/8996301_540x960_sd.mp4",
+  "duration": 12,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A yellow fire hydrant on the sidewalk, which could be an obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A road with vehicles on the left side, which could pose a danger if not cautious.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.733333333333333,
+      "description": "Uneven pavement with a slight elevation change near the curb.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 11.733333333333333,
+      "description": "Tree branches overhanging the path, which could obstruct vision or require careful navigation.",
+      "risk_level": "low"
+    }
+  ]
+}

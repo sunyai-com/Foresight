@@ -1,0 +1,123 @@
+{
+  "video_id": 5327690,
+  "video_title": "heavy rain",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5327690_960x540_sd.mp4",
+  "duration": 32,
+  "hazard_count": 19,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A cyclist is riding a bicycle in the walking path, and another cyclist is approaching from the opposite direction.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven and potentially muddy path due to rain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 32.19883333333333,
+      "description": "Wet and potentially slippery road surface due to rain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A child on a bicycle is riding in the path of the pedestrian.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven and possibly muddy path due to rain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Low visibility due to overcast weather and rain.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A narrow path with limited space for maneuvering, especially in wet conditions.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 10.0,
+      "description": "Overgrown vegetation on the right side of the path, which could obstruct movement or hide obstacles.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 14.0,
+      "description": "A motorcycle is approaching from the left side of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "The road is wet, which can be slippery and increase the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "A person riding a bicycle is approaching from the left side of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Uneven and possibly muddy path ahead.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 20.0,
+      "description": "Narrow path with vegetation on the right side, which could obstruct movement.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Steps ahead in the path, which may be difficult to see and could cause tripping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Uneven and possibly muddy path with puddles.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "Low visibility due to overcast weather and surrounding foliage.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A narrow path with limited space for maneuvering, especially in wet conditions.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 32.19883333333333,
+      "description": "Overgrown vegetation on the right side of the path, which could obstruct movement or hide obstacles.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Low visibility due to overcast weather and rain, which could make it difficult to see approaching vehicles or obstacles.",
+      "risk_level": "middle"
+    }
+  ]
+}

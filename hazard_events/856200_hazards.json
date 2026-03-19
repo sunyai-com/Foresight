@@ -1,0 +1,33 @@
+{
+  "video_id": 856200,
+  "video_title": "bicycle wheel",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/856200_960x540_sd.mp4",
+  "duration": 14,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "There is a curb with a small step that could be difficult to navigate for a low vision person.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 13.68,
+      "description": "A bicycle is parked very close to the edge of the sidewalk, potentially obstructing the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A cyclist is approaching from behind, which could pose a risk if they need to maneuver around the parked bicycle.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A cyclist in a bright green outfit is approaching from the background, which could pose a risk if they veer off course.",
+      "risk_level": "high"
+    }
+  ]
+}

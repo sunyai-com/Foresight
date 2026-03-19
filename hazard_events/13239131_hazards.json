@@ -1,0 +1,135 @@
+{
+  "video_id": 13239131,
+  "video_title": "zebra crossing on junction",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/13239131_960x540_sd.mp4",
+  "duration": 31,
+  "hazard_count": 21,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Several scooters and motorcycles are stopped at the crosswalk, posing a risk of sudden movement or honking.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrians crossing the street, including a person with a bag, may obstruct the path or move unpredictably.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Pedestrians are crossing the street, and low vision individuals should be cautious of their movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement at the edge of the crosswalk may cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 18.0,
+      "description": "Several scooters and motorcycles are stopped at the crosswalk, posing a risk of sudden movement or collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The crosswalk markings may be difficult to see, increasing the risk of misjudging the safe crossing area.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Pedestrians are crossing the street, and their movement could be unpredictable.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Vehicles, including cars and taxis, are present and may move unexpectedly.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A cyclist is riding across the crosswalk, which could pose a risk if they swerve or stop suddenly.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 18.0,
+      "description": "Pedestrians are crossing the street, which could result in unexpected movements from vehicles or bikes.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A pedestrian in light-colored clothing is crossing from right to left, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 18.0,
+      "description": "Vehicles, including cars and taxis, are present and may move unexpectedly, increasing the risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 22.0,
+      "description": "Pedestrians crossing the street in the background, which could obstruct the path or cause distractions.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 18.0,
+      "time_end": 24.0,
+      "description": "Several scooters and motorcycles are stopped at the crosswalk, posing a risk of sudden movement or honking.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 22.0,
+      "description": "Vehicles, including cars and taxis, are visible in the background, indicating potential traffic movement.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "The crosswalk markings are visible, but caution is needed as vehicles may not always stop fully for pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 30.0,
+      "description": "Pedestrians are crossing the street, which could result in unexpected movements from other pedestrians or vehicles.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.0,
+      "description": "Several scooters and a bicycle are stopped at the crosswalk, posing a risk of sudden movement or collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 30.0,
+      "description": "Multiple scooters and motorcycles moving in the crosswalk area, posing a risk of collision.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 31.84,
+      "description": "Approaching motorbikes and cars at the crosswalk.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 30.0,
+      "time_end": 31.84,
+      "description": "Pedestrians crossing the street, potentially obstructing the path.",
+      "risk_level": "middle"
+    }
+  ]
+}

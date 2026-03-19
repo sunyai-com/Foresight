@@ -1,0 +1,33 @@
+{
+  "video_id": 6532083,
+  "video_title": "a woman walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6532083_960x506_sd.mp4",
+  "duration": 20,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "The pedestrian is walking near large cylindrical columns which could obstruct their view of oncoming traffic or other pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Bollards with red tops are present on the right side of the path, which could be obstacles to watch for.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "The pedestrian is walking near large cylindrical columns which could obstruct their view of oncoming traffic or other pedestrians.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "There is a red and silver bollard on the right side of the path which could be an obstacle if not noticed.",
+      "risk_level": "low"
+    }
+  ]
+}

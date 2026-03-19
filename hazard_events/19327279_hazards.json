@@ -1,0 +1,45 @@
+{
+  "video_id": 19327279,
+  "video_title": "a person standing on a sidewalk with leaves on the ground",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/19327279_540x960_sd.mp4",
+  "duration": 13,
+  "hazard_count": 6,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Uneven pavement covered with fallen leaves, which can cause slipping or tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Potential for hidden obstacles under the leaves, such as cracks or holes in the pavement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "The path is covered with fallen leaves, which can make the surface slippery and difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Pile of fallen leaves on the path, which can obscure the walking path and cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.233333333333333,
+      "description": "Uneven pavement with a tactile paving strip, potentially slippery due to fallen leaves.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 13.233333333333333,
+      "description": "Scattered leaves on the ground, which can be slippery when stepped on.",
+      "risk_level": "low"
+    }
+  ]
+}

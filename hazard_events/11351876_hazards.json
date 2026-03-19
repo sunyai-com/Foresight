@@ -1,0 +1,117 @@
+{
+  "video_id": 11351876,
+  "video_title": "man walking on street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11351876_960x540_sd.mp4",
+  "duration": 27,
+  "hazard_count": 18,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "School buses parked on the left side of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Potential vehicle or scooter approaching from the right side",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "Pedestrian approaching directly from the path ahead",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "School buses and vehicles in the background, potential traffic hazard.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "A curb on the right side with people standing near palm trees, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 8.0,
+      "description": "A vehicle approaching from the opposite direction in the middle of the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 12.0,
+      "description": "Two parked yellow buses on the left side of the path, which could obstruct the walking path or require caution when passing.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "A group of people gathered on the right side near the curb, which could be a tripping hazard or cause obstruction if they move into the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "A person on a scooter approaching from the center of the path, which could pose a collision risk if they move unpredictably.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "A curb on the right side of the path, which could be a tripping hazard or require stepping up/down.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A vehicle is approaching from the opposite direction on the same path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 16.0,
+      "description": "A group of people is standing on the right side near the curb, which could obstruct the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "A three-wheeled vehicle (auto-rickshaw) is approaching from the opposite direction on the road.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "A vehicle (ATV) is approaching directly from the front.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 26.860166666666665,
+      "description": "A row of parked school buses on the left side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 20.0,
+      "time_end": 26.0,
+      "description": "A group of people standing near the curb on the right, which could be a distraction or obstacle.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "A curb on the right side of the path, which could be a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 26.860166666666665,
+      "description": "People sitting on the raised curb on the right side, which could be a tripping hazard if they move suddenly.",
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "video_id": 35567186,
+  "video_title": "bustling dhaka city intersection pov walk",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35567186_1920x1080_na.mp4",
+  "duration": 6.2,
+  "hazard_count": 1,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 6.2,
+      "description": "High-risk objects detected: motorcycle, person on bicycle, car, person on scooter",
+      "risk_level": "high"
+    }
+  ]
+}

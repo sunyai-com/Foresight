@@ -1,0 +1,39 @@
+{
+  "video_id": 5684029,
+  "video_title": "people walking on the sidewalk talking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5684029_960x540_sd.mp4",
+  "duration": 15,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven cobblestone pavement",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Bollards with chains on the right side of the path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Potential for vehicles or other pedestrians approaching from the background",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Uneven pavement with a small step or curb in the walking path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Bollards lined up along the sidewalk, which could be obstacles.",
+      "risk_level": "middle"
+    }
+  ]
+}

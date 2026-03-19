@@ -1,0 +1,63 @@
+{
+  "video_id": 4334559,
+  "video_title": "a man walking up the rocky mountain bare footed",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/4334559_960x540_sd.mp4",
+  "duration": 14,
+  "hazard_count": 9,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Presence of small debris or objects on the ground, which can cause tripping.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 14.333333333333334,
+      "description": "Wet and uneven ground, which can cause slipping.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven and potentially slippery surface with visible debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Small green plants growing in cracks, which could cause tripping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Wet and muddy surface, increasing the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Deep crevices and holes in the rock surface that could cause tripping or falling.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Uneven and potentially unstable footing due to the natural, rugged terrain.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Puddles of water on the rock surface, increasing the risk of slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 14.333333333333334,
+      "description": "Small puddle on the path, which could cause slipping.",
+      "risk_level": "middle"
+    }
+  ]
+}

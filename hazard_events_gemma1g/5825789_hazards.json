@@ -1,0 +1,33 @@
+{
+  "video_id": 5825789,
+  "video_title": "crosswalk in downtown",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5825789_540x960_sd.mp4",
+  "duration": 10.01,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "High-risk objects detected: car, person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "Obstacles in path: garbage bin, person, trash can, chair, hydrant",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "High-risk objects detected: person on bicycle, person on scooter",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 9.0,
+      "description": "Obstacles in path: garbage bin, person, trash can, chair, hydrant",
+      "risk_level": "middle"
+    }
+  ]
+}

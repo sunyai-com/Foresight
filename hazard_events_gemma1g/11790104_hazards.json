@@ -1,0 +1,111 @@
+{
+  "video_id": 11790104,
+  "video_title": "an elderly man playing harmonica on street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/11790104_960x540_sd.mp4",
+  "duration": 15.4,
+  "hazard_count": 17,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "person blocking the pedestrian\u2019s path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "chair obstructing the pedestrian\u2019s path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 5.0,
+      "description": "raised curb in center of walking path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 7.0,
+      "description": "person blocking the pedestrian\u2019s path",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "chair obstructing the pedestrian\u2019s view",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.0,
+      "description": "uneven pavement with loose gravel",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 11.0,
+      "description": "",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 13.0,
+      "description": "The chair is positioned close to the pedestrian\u2019s path, creating a tripping hazard.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "car unexpectedly crossing the path of the person",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "person on bicycle unexpectedly moving into the path of the person",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "chair obstructing the path of the person",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "dog running toward the person",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 15.0,
+      "description": "raised curb in the center of the walkway",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.4,
+      "description": "car unexpectedly crossing the street from right",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.4,
+      "description": "bicycle on intercept course from left",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 15.4,
+      "description": "dog running toward the pedestrian",
+      "risk_level": "high"
+    }
+  ]
+}

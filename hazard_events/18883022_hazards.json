@@ -1,0 +1,147 @@
+{
+  "video_id": 18883022,
+  "video_title": "wide angle shot of an auto rikshaw driver on roads of delhi india",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/18883022_960x540_sd.mp4",
+  "duration": 28,
+  "hazard_count": 23,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "A red auto-rickshaw is parked very close to the left side of the walking path, potentially obstructing movement.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 6.0,
+      "description": "Multiple vehicles, including green and yellow auto-rickshaws, are visible in the road ahead, indicating potential traffic.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Potential for sudden stops or turns by the auto-rickshaw driver.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "Uneven or narrow path within the auto-rickshaw, affecting balance.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 6.0,
+      "description": "Approaching vehicle (red auto-rickshaw) directly in front of the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "Approaching vehicles, including a car and a bicycle, from the right side.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 8.0,
+      "description": "A red rickshaw parked on the right side of the road, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Uneven or potentially slippery road surface with visible patches and debris.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 12.0,
+      "description": "Pedestrians crossing the street near the vehicle's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 14.0,
+      "description": "Approaching vehicles, including cars and auto-rickshaws, from multiple directions at an intersection.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 10.0,
+      "time_end": 12.0,
+      "description": "Uneven pavement and potential obstacles on the roadside.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 12.0,
+      "time_end": 14.0,
+      "description": "A person standing near the edge of the sidewalk, potentially obstructing the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Approaching auto-rickshaw with a driver, potentially obstructing the pedestrian's path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Vehicles parked along the roadside, which could pose a risk if they start moving or if the pedestrian needs to navigate around them.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 16.0,
+      "description": "Uneven and potentially wet pavement near the roadside, which could cause slipping.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "Approaching vehicles on the road ahead, including cars and other auto-rickshaws.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 22.0,
+      "description": "Curbs and uneven pavement on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A person walking on the right side of the road, potentially crossing the path of the auto-rickshaw.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 22.0,
+      "time_end": 24.0,
+      "description": "A parked auto-rickshaw on the left side of the road, which could obstruct the path or be a potential hazard if moving.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 26.0,
+      "description": "Curbs and uneven pavement on the right side of the path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 24.0,
+      "time_end": 28.7287,
+      "description": "Approaching auto-rickshaws and vehicles on the road ahead.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 28.0,
+      "description": "Curbs and a narrow path on the right side of the road, which could be difficult to navigate.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 28.0,
+      "time_end": 28.7287,
+      "description": "The edge of the road with a curb and greenery on the right side, which could be a tripping hazard.",
+      "risk_level": "middle"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "video_id": 10069577,
+  "video_title": "low angle view on man walking in city",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/10069577_960x506_sd.mp4",
+  "duration": 6,
+  "hazard_count": 4,
+  "hazards": [
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A person is walking in the pedestrian's path, potentially obstructing their way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 4.0,
+      "description": "A street lamp is visible, which could be a potential tripping hazard if not properly maintained.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.172833333333333,
+      "description": "A street lamp is hanging low from a building, potentially obstructing the pedestrian's path or vision.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 6.172833333333333,
+      "description": "A vehicle is partially visible on the right side of the frame, which could pose a risk if it moves suddenly.",
+      "risk_level": "high"
+    }
+  ]
+}

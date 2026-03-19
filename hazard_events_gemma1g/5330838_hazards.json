@@ -1,0 +1,39 @@
+{
+  "video_id": 5330838,
+  "video_title": "people walking on the street",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/5330838_960x540_sd.mp4",
+  "duration": 20.854166666666668,
+  "hazard_count": 5,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bicycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 3.0,
+      "description": "Obstacles in path: traffic cone, trash can, person, garbage bin, bench",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 17.0,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, bicycle, truck",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 14.0,
+      "time_end": 17.0,
+      "description": "Obstacles in path: traffic cone, trash can, person, garbage bin, bench",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 16.0,
+      "time_end": 20.854166666666668,
+      "description": "High-risk objects detected: car, person on scooter, person on bicycle, bus, bicycle, truck",
+      "risk_level": "high"
+    }
+  ]
+}

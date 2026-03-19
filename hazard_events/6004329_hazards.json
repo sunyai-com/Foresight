@@ -1,0 +1,21 @@
+{
+  "video_id": 6004329,
+  "video_title": "man wearing backpack walking",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/6004329_540x960_sd.mp4",
+  "duration": 10,
+  "hazard_count": 2,
+  "hazards": [
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "Pedestrians and cyclists approaching from the opposite direction on a narrow path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 8.0,
+      "time_end": 10.0,
+      "description": "The path is enclosed by a railing, which could pose a tripping hazard if not navigated carefully.",
+      "risk_level": "low"
+    }
+  ]
+}

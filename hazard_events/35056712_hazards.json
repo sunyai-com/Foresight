@@ -1,0 +1,51 @@
+{
+  "video_id": 35056712,
+  "video_title": "busy street in izmir turkey with pedestrians",
+  "video_path": "/mnt/hdd-p2/sitgenai/pexels_video/pedestrian_egocentric_video/35056712_1920x1080_na.mp4",
+  "duration": 7,
+  "hazard_count": 7,
+  "hazards": [
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Uneven pavement with tactile paving.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 2.0,
+      "description": "Pedestrians walking in the path.",
+      "risk_level": "low"
+    },
+    {
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "description": "A manhole cover on the sidewalk.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 6.0,
+      "description": "A person in a yellow jacket is walking in the pedestrian path, potentially obstructing the way.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 2.0,
+      "time_end": 7.9245833333333335,
+      "description": "Vehicles are parked and moving along the street adjacent to the pedestrian path, posing a risk if someone steps off the path.",
+      "risk_level": "high"
+    },
+    {
+      "time_start": 4.0,
+      "time_end": 7.9245833333333335,
+      "description": "A person in a yellow jacket walking towards the pedestrian's path.",
+      "risk_level": "middle"
+    },
+    {
+      "time_start": 6.0,
+      "time_end": 7.9245833333333335,
+      "description": "A person with a bicycle cart is standing near the sidewalk edge, which could obstruct movement.",
+      "risk_level": "middle"
+    }
+  ]
+}
